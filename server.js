@@ -220,12 +220,12 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
     catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf8'));
   }
   let pdfMap = {};
-  const pdfMapPath = getCourseDataPath(ACTIVE_COURSE, 'pdf_map', lang);
+  const pdfMapPath = getCourseDataPath(ACTIVE_COURSE, 'pdf_map', lang, ACTIVE_DEMO);
   if (fs.existsSync(pdfMapPath)) {
     pdfMap = JSON.parse(fs.readFileSync(pdfMapPath, 'utf8'));
   }
   let durations = {};
-  const durationsPath = getCourseDataPath(ACTIVE_COURSE, 'durations', lang);
+  const durationsPath = getCourseDataPath(ACTIVE_COURSE, 'durations', lang, ACTIVE_DEMO);
   if (fs.existsSync(durationsPath)) {
     durations = JSON.parse(fs.readFileSync(durationsPath, 'utf8'));
   }
@@ -432,8 +432,10 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
         // Modo demonstração (sem arquivos locais de mídia — ex.: clone do GitHub)
         const resumosMem = fs.existsSync(RESUMOS_PATH) ? JSON.parse(fs.readFileSync(RESUMOS_PATH, 'utf8')) : {};
         const prefix = d.pasta + '/';
+        const modulos = Array.isArray(d.modulos) ? d.modulos : [];
         const keys = Object.keys(resumosMem).filter(k => k.startsWith(prefix)).sort();
-        const modCounts = {};
+        const modVideoCounts = {};
+        const modPodCounts = {};
         let pIdx = 0;
         for (const k of keys) {
           const rest = k.slice(prefix.length);
@@ -441,20 +443,41 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
           const fn = parts.pop();
           const modName = parts.length ? parts.join(' / ') : 'Geral';
           const ext = path.extname(fn).toLowerCase();
+          const matchedMod = modulos.find(m => normalizeModKey(m.titulo) === normalizeModKey(modName));
           if (ext === '.mp4' || ext === '.mp3') {
-            modCounts[modName] = (modCounts[modName] || 0) + 1;
-            const n = modCounts[modName];
-            videos.push({
-              id: k,
-              modulo: modName,
-              titulo: ext === '.mp3' ? `${modName} - Podcast` : `${modName} - Aula ${String(n).padStart(2, '0')}`,
-              arquivo: fn,
-              url: '',
-              tamanho: 0,
-              duracao: durations[k] || 0,
-              hasMedia: false,
-              tipo: ext === '.mp3' ? 'audio' : 'video'
-            });
+            if (ext === '.mp3') {
+              modPodCounts[modName] = (modPodCounts[modName] || 0) + 1;
+              const pn = modPodCounts[modName];
+              const podItems = (matchedMod?.itens || []).filter(it => /podcast/i.test(it));
+              const podTitle = podItems[pn - 1] || `${modName} - Podcast ${String(pn).padStart(2, '0')}`;
+              videos.push({
+                id: k,
+                modulo: modName,
+                titulo: podTitle,
+                arquivo: fn,
+                url: '',
+                tamanho: 0,
+                duracao: durations[k] || 0,
+                hasMedia: false,
+                tipo: 'audio'
+              });
+            } else {
+              modVideoCounts[modName] = (modVideoCounts[modName] || 0) + 1;
+              const vn = modVideoCounts[modName];
+              const modAulas = matchedMod ? getVideoAulas(matchedMod) : [];
+              const vidTitle = modAulas[vn - 1] || `${modName} - Aula ${String(vn).padStart(2, '0')}`;
+              videos.push({
+                id: k,
+                modulo: modName,
+                titulo: vidTitle,
+                arquivo: fn,
+                url: '',
+                tamanho: 0,
+                duracao: durations[k] || 0,
+                hasMedia: false,
+                tipo: 'video'
+              });
+            }
           } else if (ext === '.pdf') {
             const pm = pdfMap[fn];
             const title = (pm && pm.titulo) ? pm.titulo : fn.replace(/\.pdf$/i, '');
