@@ -48,6 +48,9 @@
     'Tamanho da legenda dos vídeos': 'Video caption size',
     'Identificar arquivos por hash (mesmo se renomear)': 'Match files by hash (even if renamed)',
     'Forçar Modo Demonstração (ocultar mídias locais)': 'Force Demo Mode (hide local media)',
+    '📖 Modo Demonstração (sem mídia local) — dê': '📖 Demo Mode (no local media) — press',
+    'ou clique na': 'or click on',
+    'para simular.': 'to simulate.',
     'Atualização automática da pasta cursos': 'Auto-watch courses folder',
     'Intervalo de verificação (segundos)': 'Check interval (seconds)',
     'Certificado / Diploma': 'Certificate / Diploma',
@@ -216,6 +219,9 @@
     'Tamanho da legenda dos vídeos': 'Tamaño de subtítulos de video',
     'Identificar arquivos por hash (mesmo se renomear)': 'Identificar archivos por hash (aunque se renombren)',
     'Forçar Modo Demonstração (ocultar mídias locais)': 'Forzar Modo Demostración (ocultar medios locales)',
+    '📖 Modo Demonstração (sem mídia local) — dê': '📖 Modo Demostración (sin archivos locales) — pulsa',
+    'ou clique na': 'o haz clic en',
+    'para simular.': 'para simular.',
     'Atualização automática da pasta cursos': 'Actualización automática de la carpeta cursos',
     'Intervalo de verificação (segundos)': 'Intervalo de verificación (segundos)',
     'Certificado / Diploma': 'Certificado / Diploma',
@@ -510,6 +516,12 @@
     {
       date: '20/12/2026',
       items: [
+        {
+          time: '17:45',
+          pt: '<strong>Tradução do aviso de simulação no Modo Demo</strong> — texto de dica do player simulado traduzido em PT, EN e ES.',
+          en: '<strong>Demo Mode simulation notice translation</strong> — simulated player hint text translated across PT, EN, and ES.',
+          es: '<strong>Traducción del aviso de simulación en Modo Demo</strong> — texto de ayuda del reproductor simulado traducido a PT, EN y ES.'
+        },
         {
           time: '16:55',
           pt: '<strong>Ordenação pela Ementa no Modo Demonstração</strong> — módulos no Modo Demo agora seguem exatamente a ordem definida na Ementa (<code>d.modulos</code>) em vez de ordem alfabética.',
