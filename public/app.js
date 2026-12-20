@@ -154,6 +154,12 @@ function applyTheme() {
   if (lyricsWordInput) lyricsWordInput.checked = state.theme.lyricsWordMode !== false;
   const demoModeInput = document.getElementById('input-demo-mode');
   if (demoModeInput) demoModeInput.checked = !!state.theme.forceDemoMode;
+  const autoWatchInput = document.getElementById('input-auto-watch-courses');
+  if (autoWatchInput) autoWatchInput.checked = state.theme.autoWatchCourses !== false;
+  const autoWatchIntInput = document.getElementById('input-auto-watch-interval');
+  if (autoWatchIntInput) autoWatchIntInput.value = Math.max(1, Number(state.theme.autoWatchIntervalSec) || 1);
+  const autoWatchRow = document.getElementById('auto-watch-interval-row');
+  if (autoWatchRow) autoWatchRow.style.opacity = state.theme.autoWatchCourses !== false ? '1' : '0.45';
   const hashInput = document.getElementById('input-match-by-hash');
   if (hashInput) hashInput.checked = !!state.theme.matchByHash;
   const wBold = !!state.theme.wordBold;
@@ -317,6 +323,12 @@ function openDiscipline(disc, fromPopState = false) {
   if (lyricsWordInput) lyricsWordInput.checked = state.theme.lyricsWordMode !== false;
   const demoModeInput = document.getElementById('input-demo-mode');
   if (demoModeInput) demoModeInput.checked = !!state.theme.forceDemoMode;
+  const autoWatchInput = document.getElementById('input-auto-watch-courses');
+  if (autoWatchInput) autoWatchInput.checked = state.theme.autoWatchCourses !== false;
+  const autoWatchIntInput = document.getElementById('input-auto-watch-interval');
+  if (autoWatchIntInput) autoWatchIntInput.value = Math.max(1, Number(state.theme.autoWatchIntervalSec) || 1);
+  const autoWatchRow = document.getElementById('auto-watch-interval-row');
+  if (autoWatchRow) autoWatchRow.style.opacity = state.theme.autoWatchCourses !== false ? '1' : '0.45';
   const hashInput = document.getElementById('input-match-by-hash');
   if (hashInput) hashInput.checked = !!state.theme.matchByHash;
   const wBold = !!state.theme.wordBold;
@@ -3949,6 +3961,44 @@ document.getElementById('input-demo-mode')?.addEventListener('change', async e =
   }
 });
 
+let _courseWatcherTimer = null;
+function startCourseAutoWatcher() {
+  if (_courseWatcherTimer) {
+    clearInterval(_courseWatcherTimer);
+    _courseWatcherTimer = null;
+  }
+  if (state.theme.autoWatchCourses === false) return;
+  const sec = Math.max(1, Math.min(3600, parseInt(state.theme.autoWatchIntervalSec, 10) || 1));
+  _courseWatcherTimer = setInterval(async () => {
+    if (document.hidden || state.theme.forceDemoMode) return;
+    try {
+      const res = await fetch('/api/cursos', { cache: 'no-store' });
+      if (!res.ok) return;
+      const data = await res.json();
+      const next = Array.isArray(data.cursos) ? data.cursos : [];
+      if (JSON.stringify(next) !== JSON.stringify(availableCourses)) {
+        await reloadCoursesAndLessons();
+      }
+    } catch {}
+  }, sec * 1000);
+}
+
+document.getElementById('input-auto-watch-courses')?.addEventListener('change', e => {
+  state.theme.autoWatchCourses = e.target.checked;
+  saveTheme();
+  const row = document.getElementById('auto-watch-interval-row');
+  if (row) row.style.opacity = e.target.checked ? '1' : '0.45';
+  startCourseAutoWatcher();
+});
+
+document.getElementById('input-auto-watch-interval')?.addEventListener('change', e => {
+  const val = Math.max(1, Math.min(3600, parseInt(e.target.value, 10) || 1));
+  e.target.value = val;
+  state.theme.autoWatchIntervalSec = val;
+  saveTheme();
+  startCourseAutoWatcher();
+});
+
 document.getElementById('input-lyrics-word-mode')?.addEventListener('change', e => {
   state.theme.lyricsWordMode = e.target.checked;
   saveTheme();
@@ -4573,10 +4623,12 @@ async function init() {
         grid.innerHTML = `<div class="course-empty-banner"><strong>Nenhum curso encontrado</strong>Adicione uma pasta de curso dentro de <code>cursos/</code> para começar.<div style="margin-top:14px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"><button type="button" class="pill-btn tonal" onclick="reloadCoursesAndLessons()">↻ Recarregar cursos</button>${demoBtnHtml}</div></div>`;
       }
       _restoringHash = false;
+      startCourseAutoWatcher();
       return;
     }
     await loadCourseCatalog(initialCourse);
     await applyRouteFromHash(initialHash);
+    startCourseAutoWatcher();
     if (!savedCourse && availableCourses.length > 1) {
       document.getElementById('course-dropdown')?.classList.remove('hidden');
     }
