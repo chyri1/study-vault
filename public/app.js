@@ -690,8 +690,65 @@ function showRestartToast() {
   }
 }
 
+const demoSim = { active: false, isAudio: false, playing: false, time: 0, duration: 0, timer: null, lastTick: 0 };
+function demoSimStop() {
+  if (demoSim.timer) { clearInterval(demoSim.timer); demoSim.timer = null; }
+  demoSim.active = false;
+  demoSim.playing = false;
+  document.getElementById('audio-wave')?.classList.remove('playing');
+}
+function demoSimSyncUI() {
+  if (!demoSim.active) return;
+  const dur = Math.max(1, demoSim.duration || 1);
+  const pct = Math.min(100, Math.max(0, (demoSim.time / dur) * 100));
+  if (demoSim.isAudio) {
+    if (acSeek) acSeek.value = pct;
+    if (acCur) acCur.textContent = fmtTime(demoSim.time);
+    if (acDur) acDur.textContent = fmtTime(dur);
+    if (acPlay) acPlay.textContent = demoSim.playing ? '⏸' : '▶';
+    document.getElementById('audio-wave')?.classList.toggle('playing', demoSim.playing);
+    if (typeof updateAudioLyricsAt === 'function') updateAudioLyricsAt(demoSim.time);
+  } else {
+    if (ctrlSeek) {
+      ctrlSeek.value = pct;
+      ctrlSeek.style.setProperty('--seek-pct', `${pct}%`);
+    }
+    if (ctrlTime) ctrlTime.textContent = `${fmtTime(demoSim.time)} / ${fmtTime(dur)}`;
+    if (ctrlPlay) ctrlPlay.innerHTML = demoSim.playing ? ICONS.pause : ICONS.play;
+    updateVideoCaptionAt(demoSim.time);
+  }
+}
+function demoSimSetPlaying(play) {
+  if (!demoSim.active) return;
+  demoSim.playing = !!play;
+  if (demoSim.timer) { clearInterval(demoSim.timer); demoSim.timer = null; }
+  if (demoSim.playing) {
+    demoSim.lastTick = performance.now();
+    demoSim.timer = setInterval(() => {
+      if (!demoSim.active || !demoSim.playing) return;
+      const now = performance.now();
+      const dt = (now - demoSim.lastTick) / 1000;
+      demoSim.lastTick = now;
+      demoSim.time += dt * (currentPlaybackRate || 1);
+      if (demoSim.time >= demoSim.duration) {
+        demoSim.time = demoSim.duration;
+        demoSimSetPlaying(false);
+      }
+      demoSimSyncUI();
+    }, 100);
+  }
+  demoSimSyncUI();
+}
+function demoSimSeek(t, autoPlay = false) {
+  if (!demoSim.active) return;
+  demoSim.time = Math.max(0, Math.min(demoSim.duration || 1, t));
+  if (autoPlay) demoSimSetPlaying(true);
+  else demoSimSyncUI();
+}
+
 function playVideo(idx, autoStart) {
   if (!currentDiscipline || idx < 0 || idx >= currentDiscipline.videos.length) return;
+  demoSimStop();
   hideRestartToast();
   currentVideoIndex = idx;
   const vid = currentDiscipline.videos[idx];
@@ -717,6 +774,12 @@ function playVideo(idx, autoStart) {
     audioEl.pause();
     audioEl.removeAttribute('src');
 
+    demoSim.active = true;
+    demoSim.isAudio = isAudio;
+    demoSim.time = 0;
+    demoSim.duration = vid.duracao || 300;
+    demoSim.playing = false;
+
     if (isAudio) {
       videoEmptyEl?.classList.add('hidden');
       videoShell.classList.add('is-audio');
@@ -725,14 +788,25 @@ function playVideo(idx, autoStart) {
       document.getElementById('audio-subtitle').textContent = `${currentDiscipline?.titulo || ''} • Modo Demonstração (sem áudio local)`;
       document.getElementById('audio-transcript-btn')?.classList.add('hidden');
       const ac = document.getElementById('custom-audio-controls');
-      if (ac) { ac.style.opacity = '0.5'; ac.style.pointerEvents = 'none'; }
+      if (ac) { ac.style.opacity = ''; ac.style.pointerEvents = ''; }
       const lyricsBox = document.getElementById('audio-lyrics-box');
       const renderDemoLyrics = (tr) => {
         if (!lyricsBox) return;
         if (tr && Array.isArray(tr.cues) && tr.cues.length) {
+          const lastEnd = tr.cues[tr.cues.length - 1]?.end || tr.cues[tr.cues.length - 1]?.start || 0;
+          if (!vid.duracao && lastEnd > 10) demoSim.duration = Math.ceil(lastEnd + 2);
+          activeLyricsMeta = { mode: 'cues', cues: tr.cues, wordMode: state.theme.lyricsWordMode !== false, lastIdx: -1, lastWordIdx: -1 };
           lyricsBox.innerHTML = tr.cues.map((c, i) => `<div class="lyric-line" data-lidx="${i}">${c.text}</div>`).join('');
+          lyricsBox.querySelectorAll('.lyric-line').forEach(el => {
+            el.addEventListener('click', () => {
+              const li = parseInt(el.dataset.lidx, 10);
+              if (tr.cues[li]) demoSimSeek(tr.cues[li].start, true);
+            });
+          });
           lyricsBox.classList.remove('hidden');
+          demoSimSyncUI();
         } else {
+          activeLyricsMeta = null;
           lyricsBox.innerHTML = '';
           lyricsBox.classList.add('hidden');
         }
@@ -745,13 +819,16 @@ function playVideo(idx, autoStart) {
       } else {
         renderDemoLyrics(trData);
       }
+      demoSimSyncUI();
     } else {
       audioShell.classList.add('hidden');
       videoShell.classList.remove('is-audio');
+      videoShell.classList.add('controls-visible');
       if (videoEmptyEl) {
-        videoEmptyEl.innerHTML = '<span>📖 Modo Demonstração (sem mídia local) — consulte o <strong>Resumo IA (✨)</strong> e a <strong>Transcrição</strong> abaixo.</span>';
+        videoEmptyEl.innerHTML = '<span>📖 Modo Demonstração (sem mídia local) — dê <strong>Play ▶</strong> ou clique na <strong>Transcrição</strong> para simular.</span>';
         videoEmptyEl.classList.remove('hidden');
       }
+      demoSimSyncUI();
     }
 
     if (typeof setupLessonSummary === 'function') setupLessonSummary(vid);
@@ -1220,6 +1297,10 @@ function revealControls() {
 }
 
 function togglePlayVideo() {
+  if (demoSim.active && !demoSim.isAudio) {
+    demoSimSetPlaying(!demoSim.playing);
+    return;
+  }
   if (player.paused) player.play().catch(() => {});
   else player.pause();
 }
@@ -1317,6 +1398,10 @@ if (ctrlPlay) {
   });
 
   ctrlSeek?.addEventListener('input', () => {
+    if (demoSim.active && !demoSim.isAudio) {
+      demoSimSeek((parseFloat(ctrlSeek.value) / 100) * demoSim.duration);
+      return;
+    }
     if (player.duration) {
       player.currentTime = (parseFloat(ctrlSeek.value) / 100) * player.duration;
     }
@@ -1333,10 +1418,9 @@ if (ctrlPlay) {
   });
 }
 
-audioPlayer.addEventListener('timeupdate', () => {
+function updateAudioLyricsAt(t) {
   if (!activeLyricsMeta) return;
   let curIdx = -1;
-  const t = audioPlayer.currentTime;
   if (activeLyricsMeta.mode === 'cues') {
     const cues = activeLyricsMeta.cues;
     for (let i = cues.length - 1; i >= 0; i--) {
@@ -1398,7 +1482,9 @@ audioPlayer.addEventListener('timeupdate', () => {
       }
     }
   }
-});
+}
+
+audioPlayer.addEventListener('timeupdate', () => updateAudioLyricsAt(audioPlayer.currentTime));
 
 audioPlayer.addEventListener('play', () => {
   document.getElementById('audio-wave')?.classList.add('playing');
@@ -1450,6 +1536,7 @@ function renderVideoTranscriptBox() {
         e.stopPropagation();
         const ws = parseFloat(el.dataset.wstart);
         if (!isNaN(ws)) {
+          if (demoSim.active) { demoSimSeek(ws, true); return; }
           player.currentTime = ws;
           player.play().catch(() => {});
         }
@@ -1460,6 +1547,7 @@ function renderVideoTranscriptBox() {
     el.addEventListener('click', () => {
       const idxL = parseInt(el.dataset.lidx, 10);
       if (!activeVideoCaptions?.cues[idxL]) return;
+      if (demoSim.active) { demoSimSeek(activeVideoCaptions.cues[idxL].start, true); return; }
       player.currentTime = activeVideoCaptions.cues[idxL].start;
       player.play().catch(() => {});
     });
@@ -2296,17 +2384,24 @@ const acSpeed = document.getElementById('ac-speed');
 const AC_SPEEDS = [1, 1.25, 1.5, 1.75, 2];
 
 acPlay?.addEventListener('click', () => {
+  if (demoSim.active && demoSim.isAudio) { demoSimSetPlaying(!demoSim.playing); return; }
   if (audioPlayer.paused) audioPlayer.play().catch(() => {});
   else audioPlayer.pause();
 });
 document.getElementById('ac-rew')?.addEventListener('click', () => {
+  if (demoSim.active && demoSim.isAudio) { demoSimSeek(demoSim.time - 10); return; }
   audioPlayer.currentTime = Math.max(0, audioPlayer.currentTime - 10);
 });
 document.getElementById('ac-fwd')?.addEventListener('click', () => {
+  if (demoSim.active && demoSim.isAudio) { demoSimSeek(demoSim.time + 10); return; }
   const dur = audioPlayer.duration || 0;
   audioPlayer.currentTime = dur ? Math.min(dur, audioPlayer.currentTime + 10) : audioPlayer.currentTime + 10;
 });
 acSeek?.addEventListener('input', () => {
+  if (demoSim.active && demoSim.isAudio) {
+    demoSimSeek((parseFloat(acSeek.value) / 100) * demoSim.duration);
+    return;
+  }
   if (audioPlayer.duration) {
     audioPlayer.currentTime = (parseFloat(acSeek.value) / 100) * audioPlayer.duration;
   }
@@ -2411,6 +2506,7 @@ function syncRouteHash() {
 });
 
 function goHome(fromPopState = false) {
+  demoSimStop();
   hideRestartToast();
   const videoPlaying = !player.paused && !player.ended && !!player.src;
   const audioPlaying = !audioPlayer.paused && !audioPlayer.ended && !!audioPlayer.src;
