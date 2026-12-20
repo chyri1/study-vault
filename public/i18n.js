@@ -508,6 +508,29 @@
 
   const CHANGELOG_DATA = [
     {
+      date: '20/12/2026',
+      items: [
+        {
+          time: '08:50',
+          pt: '<strong>Reprodução simulada interativa no Modo Demonstração</strong> — barra de progresso, tempo, legendas CC, destaque palavra por palavra na transcrição e clique para pular funcionam ao vivo em vídeos e podcasts mesmo sem mídia local.',
+          en: '<strong>Interactive simulated playback in Demo Mode</strong> — seek bar, timer, live CC captions, word-by-word transcript highlighting, and click-to-seek now work on videos and podcasts even without local media.',
+          es: '<strong>Reproducción simulada interactiva en Modo Demostración</strong> — barra de progreso, tiempo, subtítulos CC, resaltado palabra por palabra y clic para saltar funcionan en vivo en videos y podcasts sin archivos locales.'
+        },
+        {
+          time: '08:30',
+          pt: '<strong>Monitoramento automático da pasta <code>cursos/</code> (Configurável)</strong> — verifica automaticamente a pasta <code>cursos/</code> a cada 1 segundo (ou intervalo personalizado; <code>0</code> desativa) sem precisar recarregar manualmente.',
+          en: '<strong>Configurable auto-watch for <code>cursos/</code> folder</strong> — automatically checks <code>cursos/</code> every 1 second (or custom interval; <code>0</code> disables) without manual reloads.',
+          es: '<strong>Monitoreo automático de la carpeta <code>cursos/</code> (Configurable)</strong> — revisa automáticamente <code>cursos/</code> cada 1 segundo (o intervalo personalizado; <code>0</code> desactiva) sin recargar manualmente.'
+        },
+        {
+          time: '08:05',
+          pt: '<strong>Curso Demo embutido em <code>demo/</code> + Botão <em>Ativar Modo Demonstração</em></strong> — JSONs de exemplo (títulos reais, minutagens, 378 transcrições, 559 resumos IA e 13 provas) incluídos sem mídia local, tela inicial limpa sem citar curso específico e transição suave ao alternar Modo Demo.',
+          en: '<strong>Built-in <code>demo/</code> dataset + <em>Enable Demo Mode</em> button</strong> — sample JSONs (real titles, durations, 378 transcripts, 559 AI summaries, and 13 assessments) bundled with zero media files, clean empty-courses screen, and smooth Demo Mode toggle transitions.',
+          es: '<strong>Curso Demo integrado en <code>demo/</code> + Botón <em>Activar Modo Demostración</em></strong> — JSONs de ejemplo (títulos reales, duraciones, 378 transcripciones, 559 resúmenes IA y 13 exámenes) incluidos sin archivos multimedia, pantalla inicial limpia y transición fluida al alternar el Modo Demo.'
+        }
+      ]
+    },
+    {
       date: '19/12/2026',
       items: [
         {
