@@ -60,6 +60,11 @@
     'Aulas e Podcasts': 'Lessons & Podcasts',
     'Provas': 'Exams',
     'Transcrições': 'Transcripts',
+    'Aula': 'Lesson',
+    'Professor': 'Professor',
+    'Nenhum resultado encontrado para "': 'No results found for "',
+    'Nenhum resultado encontrado em': 'No results found in',
+    'para "': 'for "',
     'Atualização automática da pasta cursos': 'Auto-watch courses folder',
     'Intervalo de verificação (segundos)': 'Check interval (seconds)',
     'Certificado / Diploma': 'Certificate / Diploma',
@@ -243,6 +248,11 @@
     'Aulas e Podcasts': 'Clases y Podcasts',
     'Provas': 'Exámenes',
     'Transcrições': 'Transcripciones',
+    'Aula': 'Clase',
+    'Professor': 'Profesor',
+    'Nenhum resultado encontrado para "': 'No se encontraron resultados para "',
+    'Nenhum resultado encontrado em': 'No se encontraron resultados en',
+    'para "': 'para "',
     'Atualização automática da pasta cursos': 'Actualización automática de la carpeta cursos',
     'Intervalo de verificação (segundos)': 'Intervalo de verificación (segundos)',
     'Certificado / Diploma': 'Certificado / Diploma',
@@ -573,6 +583,12 @@
     {
       date: '20/12/2026',
       items: [
+        {
+          time: '18:00',
+          pt: '<strong>Polimento final de i18n (Busca, Provas e carregamento inicial)</strong> — badges <em>Aula/Professor</em> e <em>Nenhum resultado encontrado</em> traduzidos, terminologia <em>Exam/Examen</em> padronizada e removido o flash inicial de <em>Carregando disciplinas...</em>.',
+          en: '<strong>Final i18n polish (Search, Exams &amp; initial load)</strong> — translated <em>Lesson/Professor</em> badges and <em>No results found</em>, normalized <em>Exam</em> terminology, and removed the initial Portuguese loading flash.',
+          es: '<strong>Pulido final de i18n (Búsqueda, Exámenes y carga inicial)</strong> — traducidas etiquetas <em>Clase/Profesor</em> y <em>No se encontraron resultados</em>, estandarizado <em>Examen</em> y eliminado el parpadeo inicial de carga.'
+        },
         {
           time: '17:50',
           pt: '<strong>Tradução 100% na Busca Global (PT / EN / ES)</strong> — abas de categoria (<em>Todos, Matérias, Professores, Aulas e Podcasts, Provas, Transcrições</em>), botão <em>⇅ Ordem</em>, painel de ordenação e badges traduzidos.',
