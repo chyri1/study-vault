@@ -156,7 +156,10 @@
     'Resumo IA do PDF': 'AI PDF Summary',
     'Coloque um arquivo Certificado.pdf na pasta do curso e ele aparecerá aqui.': 'Place a Certificate.pdf or Diploma.pdf file in the course folder and it will appear here.',
     'Certificados e diplomas ficam ocultos no Modo Demonstração.': 'Certificates and diplomas are hidden in Demo Mode.',
-    'Avaliação da Disciplina': 'Subject Assessment',
+    'Avaliação da Disciplina': 'Course Exam',
+    'QUIZ': 'EXAM',
+    'Abrir Quiz / PDF': 'Open Exam / PDF',
+    'Carregando disciplinas...': 'Loading disciplines...',
     '← Anterior': '← Previous',
     'Próxima →': 'Next →',
     'Finalizar': 'Finish',
@@ -336,7 +339,10 @@
     'Resumo IA do PDF': 'Resumen IA del PDF',
     'Coloque um arquivo Certificado.pdf na pasta do curso e ele aparecerá aqui.': 'Coloca un archivo Certificado.pdf o Diploma.pdf en la carpeta del curso y aparecerá aquí.',
     'Certificados e diplomas ficam ocultos no Modo Demonstração.': 'Los certificados y diplomas están ocultos en el Modo Demostración.',
-    'Avaliação da Disciplina': 'Evaluación de la Materia',
+    'Avaliação da Disciplina': 'Examen de la Materia',
+    'QUIZ': 'EXAMEN',
+    'Abrir Quiz / PDF': 'Abrir Examen / PDF',
+    'Carregando disciplinas...': 'Cargando materias...',
     '← Anterior': '← Anterior',
     'Próxima →': 'Siguiente →',
     'Finalizar': 'Finalizar',
@@ -413,13 +419,13 @@
     }
     const mAval = key.match(/^Avaliação\s*—\s*(.+)$/);
     if (mAval) {
-      if (currentLang === 'en') return `Assessment — ${mAval[1]}`;
-      if (currentLang === 'es') return `Evaluación — ${mAval[1]}`;
+      if (currentLang === 'en') return `Exam — ${mAval[1]}`;
+      if (currentLang === 'es') return `Examen — ${mAval[1]}`;
     }
     const mAbrirQuiz = key.match(/^Abrir Quiz\s*\/\s*PDF\s*\((.+)\)$/i);
     if (mAbrirQuiz) {
-      if (currentLang === 'en') return `Open Quiz / PDF (${mAbrirQuiz[1]})`;
-      if (currentLang === 'es') return `Abrir Quiz / PDF (${mAbrirQuiz[1]})`;
+      if (currentLang === 'en') return `Open Exam / PDF (${mAbrirQuiz[1]})`;
+      if (currentLang === 'es') return `Abrir Examen / PDF (${mAbrirQuiz[1]})`;
     }
     const mQuest = key.match(/^Questão\s+(\d+)\s+de\s+(\d+)$/i);
     if (mQuest) {
