@@ -481,6 +481,16 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
               });
             }
           } else if (ext === '.pdf') {
+            if (/avalia/i.test(fn) || /avalia/i.test(modName)) {
+              avaliacoes.push({
+                titulo: 'Avaliação da Disciplina',
+                arquivo: fn,
+                url: `#demo-pdf:${encodeURIComponent(k)}`,
+                tamanho: 0,
+                hasMedia: false
+              });
+              continue;
+            }
             const pm = pdfMap[fn];
             const title = (pm && pm.titulo) ? pm.titulo : fn.replace(/\.pdf$/i, '');
             pdfs.push({
@@ -493,6 +503,21 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
             });
             pIdx++;
           }
+        }
+        if (!avaliacoes.length && fs.existsSync(AVALIACOES_PATH)) {
+          try {
+            const avJson = JSON.parse(fs.readFileSync(AVALIACOES_PATH, 'utf8'));
+            const avMap = avJson.avaliacoes || avJson || {};
+            if (avMap[d.pasta] || avMap[d.titulo]) {
+              avaliacoes.push({
+                titulo: 'Avaliação da Disciplina',
+                arquivo: 'avaliacao.json',
+                url: '#demo-avaliacao',
+                tamanho: 0,
+                hasMedia: false
+              });
+            }
+          } catch {}
         }
         pdfs.sort((a, b) => a.ordem - b.ordem);
       }
