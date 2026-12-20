@@ -448,8 +448,9 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
             if (ext === '.mp3') {
               modPodCounts[modName] = (modPodCounts[modName] || 0) + 1;
               const pn = modPodCounts[modName];
-              const podItems = (matchedMod?.itens || []).filter(it => /podcast/i.test(it));
-              const podTitle = podItems[pn - 1] || `${modName} - Podcast ${String(pn).padStart(2, '0')}`;
+              const podItems = (matchedMod?.itens || []).filter(it => /podcast/i.test(typeof it === 'string' ? it : (it?.titulo || '')));
+              const rawPod = podItems[pn - 1];
+              const podTitle = (typeof rawPod === 'string' ? rawPod : rawPod?.titulo) || `${modName} - Podcast ${String(pn).padStart(2, '0')}`;
               videos.push({
                 id: k,
                 modulo: modName,
@@ -465,7 +466,8 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
               modVideoCounts[modName] = (modVideoCounts[modName] || 0) + 1;
               const vn = modVideoCounts[modName];
               const modAulas = matchedMod ? getVideoAulas(matchedMod) : [];
-              const vidTitle = modAulas[vn - 1] || `${modName} - Aula ${String(vn).padStart(2, '0')}`;
+              const rawVid = modAulas[vn - 1];
+              const vidTitle = (typeof rawVid === 'string' ? rawVid : rawVid?.titulo) || `${modName} - Aula ${String(vn).padStart(2, '0')}`;
               videos.push({
                 id: k,
                 modulo: modName,
