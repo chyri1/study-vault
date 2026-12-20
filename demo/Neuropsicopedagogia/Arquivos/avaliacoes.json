@@ -1,0 +1,810 @@
+{
+  "avaliacoes": {
+    "Abordagens da Neuropsicopedagogia clínica e Institucional": [
+      {
+        "enunciado": "Criada pelo psicopedagogo argentino Jorge Visca (1935-2000), é uma linha teórica que propõe um trabalho clínico, e apresenta uma dimensão clássica de clínica, propondo diagnóstico, tratamento corretor e prevenção. Esta abordagem utiliza-se da confluência de três linhas teóricas: a Psicogenética (Piaget); a Psicanálise (Freud); e a Psicologia Social (Enrique Pichon Riviere). Trata-se de qual abordagem?",
+        "opcoes": ["O socio-interacionismo.", "Competências e habilidades.", "Nenhuma das anteriores.", "O ensino tradicional.", "A epistemologia convergente."],
+        "correta": 4,
+        "comentario": "A epistemologia convergente está intimamente ligada à psicopedagogia, abordando as vertentes do fenômeno da aprendizagem."
+      },
+      {
+        "enunciado": "O fracasso escolar pode ocorrer como resultado de variáveis que serão identificadas pelo neuropsicopedagogo institucional. São elas:",
+        "opcoes": ["Excesso de videogame e falta de realização de atividades culturais pela família.", "Incapacidade de cumprir padrões estabelecidos pela escola, distúrbios de aprendizagem e problemas emocionais e de saúde mental.", "Desistência de concluir os estudos, excesso de videogame, contexto familiar fora dos padrões.", "Falta de vontade de aprender, dificuldade em somente realizar cálculos matemáticos.", "Baixa renda, falta de motivação e desistência de concluir os estudos, baseados no histórico familiar."],
+        "correta": 1,
+        "comentario": "O fracasso escolar pode ocorrer como resultado de problemas emocionais, problemas de saúde mental, distúrbios de aprendizagem e incapacidade de cumprir os padrões estabelecidos pela escola."
+      },
+      {
+        "enunciado": "A avaliação Neuropsicopedagógica é a __________ do processo de aprendizagem do aprendente, com foco no entendimento da __________ da dificuldade apresentada. O profissional deverá adotar qual o modelo de __________ seguir e definir o modelo de atendimento, buscando __________ como o indivíduo aprende e quais desvios podem estar ocorrendo nesse percurso.",
+        "opcoes": ["Investigação; origem; avaliação; compreender.", "Complexidade; origem; avaliação; dificuldades.", "Investigação; complexidade; terapia; compreender.", "Avaliação; reação; terapia; dificuldades.", "Reação; complexidade; terapia; isolar."],
+        "correta": 0,
+        "comentario": "A avaliação neuropsicopedagógica é a investigação do processo de aprendizagem, com foco na origem da dificuldade, adotando o modelo de avaliação para compreender como o indivíduo aprende."
+      },
+      {
+        "enunciado": "O TDAH (Transtorno de Déficit de Atenção e Hiperatividade) está presente em todas as salas de aula das escolas. Podemos dizer que o pior efeito colateral do TDAH é a __________ e o __________ decorrente dele. As __________ de conhecimento sobre o tema e o __________ de pais, educadores e profissionais da saúde para identificar os primeiros sinais, diagnosticar e lidar com o transtorno.",
+        "opcoes": ["Desinformação; preconceito; limitações; despreparo.", "Instrução; comportamento; habilidades; despreparo.", "Investigação; instrução; possibilidades; conhecimento.", "Agitação; desenvolvimento; habilidades; conhecimento.", "Informação; conhecimento; desinformações; desespero."],
+        "correta": 0,
+        "comentario": "O pior efeito colateral do TDAH é a desinformação e o preconceito decorrentes dele, somados às limitações de conhecimento e ao despreparo."
+      },
+      {
+        "enunciado": "Associe as colunas sobre desenvolvimento infantil: I. Coordenação motora fina | II. Equilíbrio | III. Coordenação global — A. Manutenção e sustentação do corpo em uma mesma posição por determinado tempo | B. Requer múltiplos movimentos ao mesmo tempo, mediante equilíbrio postural | C. Movimentos caracterizados por meio da preensão (mãos e dedos) em contato direto com o objeto ou instrumento.",
+        "opcoes": ["I-A; II-C; III-B", "I-C; II-B; III-A.", "I-B; II-A; III-C", "I-B; II-C; III-A.", "I-C; II-A; III-B."],
+        "correta": 4,
+        "comentario": "I-C (Coordenação motora fina = preensão mãos/dedos); II-A (Equilíbrio = sustentação do corpo); III-B (Coordenação global = múltiplos movimentos)."
+      },
+      {
+        "enunciado": "O relatório neuropsicopedagógico é uma apresentação __________ e __________ acerca de __________ ou das condições voltadas para os problemas de __________ relatados pelos pais ou professores. O relatório deverá conter de 2 a 3 páginas.",
+        "opcoes": ["Breve; evolutiva; relações; psicológicos.", "Curta; informativa; problemas; comportamento.", "Longa; evolutiva; problemas; sala de aula.", "Descritiva; informativa; situações; aprendizagem.", "Rápida; assertiva; dificuldades; comportamento."],
+        "correta": 3,
+        "comentario": "O relatório neuropsicopedagógico é uma apresentação descritiva e informativa acerca de situações voltadas para os problemas de aprendizagem."
+      },
+      {
+        "enunciado": "Analise as afirmativas sobre avaliação neuropsicopedagógica com V ou F: ( ) Poderá aplicar testes de inteligência como o WISC. ( ) Deverá avaliar leitura, escrita, compreensão e intelecção de texto. ( ) Poderá realizar investigação na área da matemática, como aritmética. ( ) Realizará investigação de transtornos de humor, psicóticos e alimentares. ( ) Buscará compreender dificuldades nas funções executivas.",
+        "opcoes": ["V – V – F – F – V.", "V – F – V – F – V.", "F – V – V – F – V.", "F – V – F – V – F.", "V – F – V – F – F."],
+        "correta": 2,
+        "comentario": "A 2ª, 3ª e 5ª são verdadeiras. O WISC é exclusivo de psicólogos, e transtornos de humor/psicóticos/alimentares são exclusivos de psicólogos e psiquiatras."
+      },
+      {
+        "enunciado": "Sobre as características do neuropsicopedagogo, identifique as corretas: I. Paciência, pois crianças com déficit cognitivo tendem a ter raciocínio mais lento. II. Não é necessário lançar mão de diferentes didáticas. III. Deve ter responsabilidade, sensatez e seriedade. IV. Não é preciso vontade constante de aprender. V. Poderá atuar em escolas e clínicas.",
+        "opcoes": ["Todas as alternativas estão corretas", "II e V, apenas.", "I, II e III, apenas.", "I, III e V, apenas.", "II, III e IV, apenas."],
+        "correta": 3,
+        "comentario": "I, III e V são verdadeiras. II é incorreta (didáticas diferenciadas são fundamentais) e IV é incorreta (atualização constante é necessária)."
+      },
+      {
+        "enunciado": "É a partir de suas próprias experiências, das repetições, das diferenças que se apresentam que a criança se torna capaz de distinguir e reconhecer o que está de acordo ou não com suas expectativas e necessidades, o que, consequentemente, a leva ao aprendizado. O autor dessa frase é:",
+        "opcoes": ["Wallon.", "Paulo Freire.", "L. S. Vygotsky.", "Jean Piaget.", "S. Freud."],
+        "correta": 0,
+        "comentario": "Segundo a teoria psicogenética de Wallon, a gênese da inteligência é genética e organicamente social."
+      },
+      {
+        "enunciado": "A avaliação neuropsicopedagógica está pautada nos princípios da Neuropsicopedagogia, entendendo que esta é uma ciência transdisciplinar fundamentada na neurociência aplicada à educação. Quais são as interfaces da Neuropsicopedagogia?",
+        "opcoes": ["Pedagogia, apenas.", "Pedagogia e Psicopedagogia.", "Pedagogia Comportamental.", "Pedagogia e Psicologia Comportamental.", "Pedagogia e Psicologia Cognitiva."],
+        "correta": 4,
+        "comentario": "Com interfaces da Pedagogia e da Psicologia Cognitiva, a avaliação Neuropsicopedagógica avalia como, por que e a forma que o sujeito aprende."
+      }
+    ],
+    "Aquisição da linguagem e escrita": [
+      {
+        "enunciado": "Sobre linguagem oral e escrita, classifique em V ou F: ( ) Oralidade e escrita são habilidades distintas que juntas contemplam a plena comunicação. ( ) A linguagem oral precisa ser sistemática e formal. ( ) A linguagem escrita é sistemática e informal. ( ) Oralidade e escrita exigem o mesmo tipo de aprendizado. ( ) A linguagem oral é entendida pelo gerativismo como inata (Gramática Universal).",
+        "opcoes": ["V – F – F – V – F.", "V – F – F – F – V.", "V – F – F – F – F.", "V – V – F – F – V.", "F – F – F – F – F."],
+        "correta": 1,
+        "comentario": "A 1ª e a 5ª são verdadeiras. A linguagem oral é inata/natural e a escrita é sistemática e formal."
+      },
+      {
+        "enunciado": "Sobre teorias da aprendizagem, identifique as corretas: I. No behaviorismo, a linguagem independe de estímulos e respostas. II. No gerativismo, a linguagem é biológica, inata e depende da Gramática Universal. III. No construtivismo, a ZDP é o que o indivíduo pode adquirir. IV. No conexionismo, os estudos voltam-se aos neurônios e plasticidade do córtex. V. No sociointeracionismo, o erro é potencializador do conhecimento.",
+        "opcoes": ["I e IV, apenas.", "II e IV, apenas.", "I, II e IV, apenas.", "II, IV e V, apenas.", "III e V, apenas."],
+        "correta": 1,
+        "comentario": "II (gerativismo) e IV (conexionismo) estão corretas. ZDP é do sociointeracionismo (Vygotsky) e o erro como análise/reflexão é do construtivismo (Piaget)."
+      },
+      {
+        "enunciado": "Sobre estímulos para a oralidade, assinale V ou F: ( ) Nos primeiros anos o contato com livros é secundário. ( ) Estímulo à criatividade/imaginação com brinquedos simbólicos é essencial. ( ) Canções de roda, adivinhas e trava-línguas fortalecem a consciência fonológica. ( ) Contato visual e reconhecer o próprio nome só importam nos primeiros meses. ( ) Nomear grupos de palavras não tem relação com a linguagem.",
+        "opcoes": ["V – F – F – V – F.", "F – V – V – F – F.", "F – V – V – V – V.", "F – V – F – F – F.", "F – F – V – V – F."],
+        "correta": 1,
+        "comentario": "Apenas a 2ª e a 3ª assertivas são verdadeiras."
+      },
+      {
+        "enunciado": "Sobre a dislexia, analise: I. É uma dificuldade de aprendizagem, distinta de distúrbio. II. Está estritamente relacionada a práticas de alfabetização malsucedidas. III. O diagnóstico deve ser feito assim que a criança ingressa na escola. IV. A lentidão para copiar textos é um dos sinais, analisado em conjunto. V. O professor deve ofertar estímulos diferenciados mesmo antes do diagnóstico.",
+        "opcoes": ["II, IV e V, apenas.", "III e IV, apenas.", "I e III, apenas.", "III, IV e V apenas.", "IV e V, apenas."],
+        "correta": 4,
+        "comentario": "IV e V são verdadeiras. A dislexia é um distúrbio genético/biológico (DSM-5) e o diagnóstico é feito a partir dos 9 anos."
+      },
+      {
+        "enunciado": "Sobre os tipos de linguagem, assinale a alternativa correta.",
+        "opcoes": ["A linguagem verbal utiliza a classe verbal dos verbos.", "A linguagem mista utiliza mais de um gênero textual.", "A linguagem mista utiliza tanto a linguagem verbal como a linguagem não verbal em sua composição.", "A linguagem não verbal é encontrada em poemas com rima.", "A linguagem verbal utiliza, além de palavras, imagens e gestos."],
+        "correta": 2,
+        "comentario": "A linguagem mista traz a mescla entre a linguagem verbal (palavras) e a linguagem não verbal (símbolos, imagens)."
+      },
+      {
+        "enunciado": "Associe: A. Letramento | B. Alfabetização | C. Sistema de escrita alfabético — I. Representa a nossa Língua Portuguesa e seus princípios | II. Apropriação de habilidades como relação grafofonêmica e ortografia | III. Uso da leitura e escrita nas práticas sociais e pessoais.",
+        "opcoes": ["I-C; II-A; III-B.", "I-A; II-B; III-C.", "I-B; II-A; III-C.", "I-C; II-B; III-A.", "I-B; II-C; III-A."],
+        "correta": 3,
+        "comentario": "I-C (Sistema de escrita alfabética), II-B (Alfabetização), III-A (Letramento)."
+      },
+      {
+        "enunciado": "_____________________ são de origem interna, ________ e genética, nascem com a criança e se caracterizam por apresentarem um desenvolvimento ______________ em determinadas áreas do conhecimento.",
+        "opcoes": ["Os transtornos do neurodesenvolvimento; biológica; típico.", "Os transtornos do neurodesenvolvimento; social; atípico.", "As dificuldades de aprendizagem; biológica; atípico.", "Os transtornos do neurodesenvolvimento; biológica; atípico.", "As dificuldades de aprendizagem; biológica; típico."],
+        "correta": 3,
+        "comentario": "Os transtornos do neurodesenvolvimento são de origem interna, biológica e genética, com desenvolvimento atípico."
+      },
+      {
+        "enunciado": "Associe: A. Intervenção precoce | B. Atraso de fala | C. Atraso de linguagem — I. Não consegue se comunicar nem compreender a fala ou montar frases | II. Estímulo de habilidades consolidadas antes da leitura e escrita | III. Dificuldades de pronúncia/troca de fonemas ('tasa' para 'casa').",
+        "opcoes": ["I-C; II-A; III-B.", "I-C; II-B; III-C.", "I-B; II-C; III-A.", "I-B; II-A; III-C.", "I-A; II-C; III-B."],
+        "correta": 0,
+        "comentario": "I-C (Atraso de linguagem), II-A (Intervenção precoce), III-B (Atraso de fala)."
+      },
+      {
+        "enunciado": "Sobre a BNCC para alfabetização, assinale V ou F: ( ) Competências e habilidades relacionam-se à Taxonomia de Bloom. ( ) Busca aprimoramento dos eixos cognitivo, afetivo e psicomotor. ( ) O desenvolvimento afetivo diz respeito aos movimentos corporais. ( ) Leitura e escrita devem ser garantidas até o final do 2º ano. ( ) Reforça que o aprendiz é um ser integral.",
+        "opcoes": ["V – V – V – V – V.", "F – V – F – F – V.", "F – V – V – V – F.", "F – F – V – V – F.", "V – V – F – V – V."],
+        "correta": 4,
+        "comentario": "Apenas a 3ª é falsa, pois o desenvolvimento afetivo relaciona-se às habilidades socioemocionais."
+      },
+      {
+        "enunciado": "Sobre dificuldades e distúrbios de aprendizagem, assinale V ou F: ( ) Dificuldades podem conectar-se a fatores externos. ( ) Dificuldades são lacunas específicas em determinado momento. ( ) Distúrbios estão relacionados a fatores externos. ( ) O TEA é um dos transtornos mais comuns de leitura e escrita. ( ) Ambos podem ser sanados por atividades propostas.",
+        "opcoes": ["V – V – F – V – V.", "F – F – V – V – F.", "V – V – F – F – V.", "F – V – V – V – F.", "V – V – F – F – F."],
+        "correta": 4,
+        "comentario": "Apenas a 1ª e a 2ª são verdadeiras. Distúrbios são internos, o mais comum em leitura/escrita é a dislexia, e distúrbios não são 'sanados' apenas com atividades."
+      }
+    ],
+    "Bases morfológicas e funcionais do sistema nervoso": [
+      {
+        "enunciado": "Associe as colunas: I. Sistema nervoso simpático | II. Nervos motores (eferentes) | III. Sistema nervoso parassimpático — A. Libera acetilcolina para redução da pressão sanguínea e ritmo cardíaco | B. Libera noradrenalina, adrenalina ou acetilcolina para resposta ao estresse | C. Carregam impulsos dos centros nervosos para os órgãos efetuadores.",
+        "opcoes": ["I – B; II – C; III – A.", "I – A; II – C; III – B.", "I – C; II – A; III – B.", "I – B; II – A; III – C.", "I – A; II – B; III – C."],
+        "correta": 0,
+        "comentario": "I-B (Simpático = resposta ao estresse), II-C (Nervos motores = centros para órgãos), III-A (Parassimpático = redução da pressão/ritmo)."
+      },
+      {
+        "enunciado": "Sobre a doença de Parkinson, analise: I. Falta de serotonina na substância negra. II. Falta de dopamina na substância negra provoca tremor de repouso que desaparece com ato motor voluntário. III. Não existem medicamentos eficazes. IV. Não existem exames complementares. V. Sem comprovação de tratamento eficaz.",
+        "opcoes": ["I, II, III, IV e V.", "IV e V apenas.", "I e II apenas.", "II apenas.", "I, III e IV apenas."],
+        "correta": 3,
+        "comentario": "Apenas II é correta (dopamina na substância negra e tremor de repouso). Existem medicamentos, exames (SPECT) e tratamento multidisciplinar."
+      },
+      {
+        "enunciado": "Entre a porção final do axônio e a superfície da célula seguinte, existem espaços onde os neurotransmissores são lançados e ocorre a passagem do impulso. Qual o nome correto desses pequenos espaços?",
+        "opcoes": ["Dendrito.", "Fenda sináptica.", "Célula de Schwann.", "Axônio.", "Mielina."],
+        "correta": 1,
+        "comentario": "Os neurônios comunicam-se através de sinapses, lançando neurotransmissores na fenda sináptica."
+      },
+      {
+        "enunciado": "Sobre a estrutura dos neurônios, assinale V ou F: ( ) Dendritos garantem a recepção dos estímulos em direção ao corpo celular. ( ) Corpo celular é envolto por oligodendrócitos/Schwann. ( ) Cada neurônio possui apenas um axônio, geralmente mais longo que os dendritos. ( ) Axônios conduzem o potencial de repouso. ( ) O espaço entre bainhas de mielina chama-se oligodendrócitos.",
+        "opcoes": ["F – V – V – F – F.", "V – V – F – V – F.", "F – V – V – F – V.", "V – F – F – F – V.", "V – F – V – F – F."],
+        "correta": 4,
+        "comentario": "Apenas a 1ª e a 3ª são verdadeiras. A bainha de mielina é produzida por oligodendrócitos/Schwann, axônios conduzem potencial de ação, e o espaço é o nodo de Ranvier."
+      },
+      {
+        "enunciado": "Associe os lobos cerebrais: I. Lobo temporal | II. Lobo frontal | III. Lobo parietal — A. Cálculo, escrita, orientação, lateralidade | B. Planejamento de ações e pensamento abstrato | C. Percepção auditiva, linguagem receptiva, memória declarativa e emoção.",
+        "opcoes": ["I – C; II – B; III – A.", "I – B; II – A; III – C.", "I – A; II – C; III – B.", "I – A; II – B; III – C.", "I – B; II – C; III – A."],
+        "correta": 0,
+        "comentario": "I-C (Temporal), II-B (Frontal), III-A (Parietal)."
+      },
+      {
+        "enunciado": "O sistema nervoso autônomo simpático e parassimpático caracteriza-se por enviar o quê?",
+        "opcoes": ["Impulsos elétricos de ação antagônica.", "Mediadores químicos de ação somatória.", "Impulsos elétricos de ação sensitiva.", "Mediadores químicos de ação antagônica.", "Mediadores químicos de ação sensitiva."],
+        "correta": 3,
+        "comentario": "Enviam mediadores químicos de ação antagônica: noradrenalina (excitatória) no simpático e acetilcolina (repouso) no parassimpático."
+      },
+      {
+        "enunciado": "Assinale a alternativa que apresenta a formação do sistema nervoso periférico.",
+        "opcoes": ["Nervos cranianos e encéfalo.", "Nervos raquidianos e gânglios.", "Medula espinhal e nervos cranianos.", "Encéfalo e nervos raquidianos.", "Gânglios e medula espinhal."],
+        "correta": 1,
+        "comentario": "O SNP é formado por nervos cranianos, nervos espinais (raquidianos), gânglios nervosos e terminações nervosas livres."
+      },
+      {
+        "enunciado": "Um anestésico local bloqueia a propagação de potenciais de ação. Os potenciais de ação excitatórios são gerados por qual mecanismo?",
+        "opcoes": ["Fechamento de canais de K (potássio).", "Fechamento de canais de Ca2 (cálcio).", "Abertura de canais de Ca2 (cálcio).", "Abertura de canais de Na (sódio).", "Abertura de canais de K (potássio)."],
+        "correta": 3,
+        "comentario": "O potencial de ação é gerado pela abertura de canais de Na+ voltagem-dependentes."
+      },
+      {
+        "enunciado": "Associe: I. Fenda sináptica | II. Plasticidade | III. Células gliais — A. Garantem a manutenção do funcionamento sináptico adequado | B. Espaço entre os componentes do neurônio nas sinapses | C. Modificações funcionais em neurônios sinapticamente interligados.",
+        "opcoes": ["I – C; II – A; III – B.", "I – B; II – A; III – C.", "I – A; II – C; III – B.", "I – A; II – B; III – C.", "I – B; II – C; III – A."],
+        "correta": 4,
+        "comentario": "I-B (Fenda sináptica), II-C (Plasticidade), III-A (Células gliais)."
+      },
+      {
+        "enunciado": "Sobre o sistema límbico, assinale a alternativa correta.",
+        "opcoes": ["É responsável pela seleção dos estímulos segundo tonalidade visuoespacial.", "A porção orbitária do lobo frontal planifica a conduta motora.", "O lobo límbico é formado pelo giro do cíngulo, amígdalas, cerebelo e córtex.", "Sistema límbico se diferencia de lobo límbico: o sistema límbico é a unidade responsável pelas emoções e comportamentos sociais, e o lobo límbico é uma região cortical que o compõe.", "Participa de memória, aprendizagem e motricidade."],
+        "correta": 3,
+        "comentario": "O sistema límbico processa emoções e comportamentos sociais; o lobo límbico é uma região cortical em forma de anel que compõe esse sistema."
+      }
+    ],
+    "Desenvolvimento do pensamento lógico-matemático": [
+      {
+        "enunciado": "Associe os subtipos de acalculia: I. Afásica | II. Aléxica | III. Disexecutiva — A. Dificuldades nas operações mentais ou sucessivas | B. Dificuldades na compreensão de números e símbolos matemáticos | C. Dificuldades na leitura numérica e escrita de operações matemáticas.",
+        "opcoes": ["I-C; II-A; III-B.", "I-B; II-A; III-C.", "I-C; II-B; III-A.", "I-B; II-C; III-A.", "I-A; II-C; III-B."],
+        "correta": 3,
+        "comentario": "I-B (Afásica), II-C (Aléxica), III-A (Disexecutiva)."
+      },
+      {
+        "enunciado": "Os pensamentos __________ e __________ estão relacionados ao hemisfério esquerdo do cérebro. O primeiro nos ajuda a compreender e aplicar conceitos __________ e matemáticos para resolver problemas. Já o segundo é importante para cálculo e __________ analítica.",
+        "opcoes": ["Geométrico; algébrico; filosóficos; visão.", "Lógico-matemático; algébrico; lógicos; geometria.", "Geométrico; algébrico; lógico; visão.", "Geométrico; algébrico; filosóficos; lógica.", "Lógico-matemático; algébrico; geométricos; visão."],
+        "correta": 1,
+        "comentario": "Lógico-matemático; algébrico; lógicos; geometria (analítica)."
+      },
+      {
+        "enunciado": "Associe as Tendências em Educação Matemática: I. Etnomatemática | II. Modelagem Matemática | III. Tecnologia da Informação e da Comunicação — A. Conhecimentos matemáticos em diferentes culturas e contextos históricos | B. Papel importante na geração interativa | C. Usabilidade da Matemática na resolução de problemas práticos (previsões de tempo, mercado).",
+        "opcoes": ["I-B; II-C; III-A.", "I-C; II-A; III-B.", "I-A; II-B; III-C.", "I-A; II-C; III-B.", "I-C; II-B; III-A."],
+        "correta": 3,
+        "comentario": "I-A (Etnomatemática), II-C (Modelagem Matemática), III-B (TIC)."
+      },
+      {
+        "enunciado": "Segundo Sara Paín (1985), sobre os fatores orgânicos que afetam o aprendizado, assinale a alternativa correta.",
+        "opcoes": ["Estão relacionados diretamente à aprendizagem e são derivados de transtornos neurológicos.", "São relacionados à junção de causas ambientais e orgânicas (traumas e conflitos internos).", "Estão relacionados com as interferências do ambiente sobre o sujeito.", "Nos fatores orgânicos, os fatores emocionais afetam a concentração.", "Os fatores orgânicos são aqueles que se relacionam com questões biológicas ou físicas e podem interferir na aprendizagem."],
+        "correta": 4,
+        "comentario": "Os fatores orgânicos relacionam-se a questões biológicas ou físicas (lesões cerebrais, deficiências, doenças/distúrbios neurológicos)."
+      },
+      {
+        "enunciado": "Sobre as etapas da Sequência Fedathi, identifique as corretas: I. Tomada de posição: apresentação da situação-problema. II. Maturação: alunos em grupos desafiados a encontrar a área. III. Solução: experimentam maneiras e compartilham descobertas. IV. Prova: grupos apresentam soluções explicando o raciocínio. V. Prova: alunos refletem como se sentiram.",
+        "opcoes": ["I, II, III e IV, apenas.", "I, III e IV, apenas.", "III e IV, apenas.", "IV e V, apenas.", "II, IV e V, apenas."],
+        "correta": 0,
+        "comentario": "I, II, III e IV estão corretas. A V está incorreta pois a prova equivale à apresentação das resoluções."
+      },
+      {
+        "enunciado": "Sobre os objetivos do Desenho Universal para Aprendizagem (DUA), assinale a alternativa correta.",
+        "opcoes": ["Não permite ao professor adequar as práticas em sala de aula.", "Serve para padronizar a forma como a matemática é ensinada.", "É uma metodologia que visa o incentivo à diversidade e à inclusão na educação matemática.", "Promove a exclusão dos alunos com dificuldades.", "Reduz a qualidade do ensino de matemática."],
+        "correta": 2,
+        "comentario": "O DUA torna o ensino mais inclusivo, valorizando a diversidade dos alunos com ambientes flexíveis e adaptáveis."
+      },
+      {
+        "enunciado": "Associe as teorias: I. Teoria Cognitivista | II. Teoria Sociointeracionista | III. Teoria da Aprendizagem Significativa — A. Contexto social na construção do conhecimento | B. Conexão entre conteúdo e conhecimento prévio | C. Enfatiza a importância da cognição.",
+        "opcoes": ["I-C; II-B; III-A.", "I-A; II-C; III-B.", "I-B; II-A; III-C.", "I-B; II-C; III-A.", "I-C; II-A; III-B."],
+        "correta": 4,
+        "comentario": "I-C (Cognitivista), II-A (Sociointeracionista), III-B (Aprendizagem Significativa)."
+      },
+      {
+        "enunciado": "Sobre a relação professor-aluno na didática da matemática, identifique as corretas: I. Não é importante para o ensino-aprendizagem. II. Leva em consideração apenas os alunos que mais se sobressaem. III. A formação de professores deve contemplar didática específica. IV. Nem sempre a contextualização é importante. V. Deve enfatizar a participação ativa do aluno.",
+        "opcoes": ["V e IV, apenas.", "III e V, apenas.", "II e IV, apenas.", "I, II e IV, apenas.", "I, III e V, apenas."],
+        "correta": 1,
+        "comentario": "Apenas III e V são corretas."
+      },
+      {
+        "enunciado": "Para Gardner, a inteligência _______________ é a capacidade de pensar de forma lógica, analítica e abstrata, além da habilidade para resolver problemas _______________. Ele afirma que a _______________ é fundamental para a compreensão de _______________ matemáticos.",
+        "opcoes": ["lógico-matemática; matemáticos; inteligência; conceitos.", "lógico-matemática; matemáticos; pensamentos; preceitos.", "linguística; físicos; inteligência; conceitos.", "linguística; físicos; pensamentos; preceitos.", "linguística; matemáticos; pensamentos; conceitos."],
+        "correta": 0,
+        "comentario": "lógico-matemática; matemáticos; inteligência; conceitos."
+      },
+      {
+        "enunciado": "Sobre a contribuição da Filosofia para a formação de indivíduos críticos e racionais no ensino de Matemática, assinale a alternativa correta:",
+        "opcoes": ["Ajuda os estudantes a desenvolver habilidades lógico-matemáticas, críticas e racionais, como questionar pressupostos, argumentos e resolver problemas de forma criativa.", "Ajuda os estudantes a desenvolver habilidades críticas e racionais, como a capacidade de questionar pressupostos e argumentos.", "Ajuda a desenvolver apenas habilidades lógico-matemáticas.", "Ajuda a aprender a realizar cálculos mentais rápidos.", "Não é importante para o ensino de matemática."],
+        "correta": 1,
+        "comentario": "A alternativa B destaca a importância da Filosofia para o desenvolvimento de habilidades críticas e racionais no ensino de Matemática."
+      }
+    ],
+    "Fundamentos da Neuropsicopedagogia ética e Atuação Profissional": [
+      {
+        "enunciado": "Em uma perspectiva neurobiológica, entende-se sobre a aprendizagem que:",
+        "opcoes": ["Os fatores externos não são tão importantes desde que haja condições biológicas.", "A aprendizagem é algo individual e deve ser observada de forma única.", "Aprender é interagir independentemente de fatores internos.", "Aprender é repetir, conhecer, falar, memorizar, explicar independentemente de processos internos.", "A aprendizagem em uma perspectiva neurobiológica compreende que esse fenômeno depende de fatores tanto internos quanto externos para que ocorra de maneira satisfatória."],
+        "correta": 4,
+        "comentario": "A aprendizagem resulta de inúmeras interações do sujeito com o ambiente externo e das estruturas cognitivas internas."
+      },
+      {
+        "enunciado": "Sobre a atuação ética do neuropsicopedagogo, assinale V ou F: ( ) O código de ética norteia as práticas. ( ) Deve pautar-se por princípios humanos e de direitos. ( ) Profissionais experientes não precisam consultar o código. ( ) Deve ser revisto a cada dois anos. ( ) Para atuar em contexto clínico precisa elaborar TCC.",
+        "opcoes": ["V – V – F – V – F.", "V – V – V – F – V.", "F – F – F – F – V.", "F – V – V – F – F.", "F – F – F – V – V."],
+        "correta": 0,
+        "comentario": "1ª, 2ª e 4ª são verdadeiras. O profissional deve sempre consultar o código, e o TCC segue a proposta pedagógica do curso (Resolução CNE nº 1/2018)."
+      },
+      {
+        "enunciado": "Assinale V ou F sobre os neurônios: ( ) São responsáveis pela comunicação de informações no sistema nervoso. ( ) Comunicam-se em regiões denominadas dendritos e axônios. ( ) É composto por núcleo, membrana, dendritos, axônios, ramificações dendríticas e bainha de mielina. ( ) Comunicam-se em regiões denominadas sinapses. ( ) O cérebro pode apresentar falhas de funcionamento.",
+        "opcoes": ["V – V – F – V – V.", "V – V – F – V – F.", "F – V – F – V – F.", "F – F – F – V – V.", "V – F – V – V – V."],
+        "correta": 4,
+        "comentario": "Apenas a 2ª é falsa: a região de comunicação entre neurônios denomina-se área sináptica (sinapses)."
+      },
+      {
+        "enunciado": "Sobre atuação institucional e clínica do neuropsicopedagogo, assinale V ou F: ( ) A atuação é multiprofissional, inter e transdisciplinar. ( ) Pode atuar em contexto clínico inclusive emitindo laudos médicos. ( ) Pode atuar em empresas para fomentar conflitos. ( ) Em ambiente hospitalar atua com jogos lúdicos e brincadeiras. ( ) A avaliação é qualitativa usando testes padronizados e estruturados.",
+        "opcoes": ["V – V – F – V – F.", "F – V – F – V – F.", "F – F – V – V – F.", "V – F – F – V – V.", "V – V – V – F – F."],
+        "correta": 3,
+        "comentario": "1ª, 4ª e 5ª são verdadeiras. Laudo médico é exclusivo de médicos, e em empresas visa à resolução (não fomento) de conflitos."
+      },
+      {
+        "enunciado": "Relacione as colunas: I. Sociedade Brasileira de Neuropsicopedagogia | II. Código de ética profissional do neuropsicopedagogo | III. Neuropsicopedagogia — A. Resolução nº 05/2021 com normas, princípios e diretrizes | B. Regulamenta e orienta o trabalho do profissional | C. Ciência transdisciplinar sobre sistema nervoso e aprendizagem humana.",
+        "opcoes": ["I – B; II – C; III – A.", "I – A; II – C; III – B.", "I – A; II – B; III – C.", "I – B; II – A; III – C.", "I – B; II – C; III – B."],
+        "correta": 3,
+        "comentario": "I-B (SBNPp regulamenta e orienta), II-A (Código de Ética = Resolução nº 05/2021), III-C (Neuropsicopedagogia = ciência transdisciplinar)."
+      },
+      {
+        "enunciado": "O neuropsicopedagogo pode atuar intervindo no desenvolvimento da _________ e em aspectos neuropsicomotores, __________ e sociais. Faz encaminhamentos que auxiliam no processo de __________. Sua atuação liga-se a planejar novas __________ de ensino.",
+        "opcoes": ["Linguagem; cognitivos; aprendizagem; estratégias.", "Psique; altruísmo; amadurecimento; vias.", "Maturidade; cognitivos; aprendizagem; apostilas.", "Escolarização; globais; ensino; metodologias.", "Fala; intelectuais; ensino; habilidades."],
+        "correta": 0,
+        "comentario": "Linguagem; cognitivos; aprendizagem; estratégias."
+      },
+      {
+        "enunciado": "Relacione: I. Sinapse | II. Neurociência | III. Plasticidade — A. Capacidade dos neurônios estabelecerem novas conexões e reorganizarem informações | B. Conexões entre um neurônio e outro em áreas sinápticas | C. Multidisciplinar, aproximada da educação para estratégias de ensino.",
+        "opcoes": ["I – B; II – C; III – A.", "I – B; II – A; III – C.", "I – C; II – B; III – A.", "I – A; II – C; III – B.", "I – C; II – A; III – B."],
+        "correta": 0,
+        "comentario": "I-B (Sinapse), II-C (Neurociência), III-A (Plasticidade)."
+      },
+      {
+        "enunciado": "Sobre as diferenças entre a neuropsicopedagogia e a psicopedagogia, assinale a alternativa correta.",
+        "opcoes": ["Não diferem.", "A neuropsicopedagogia fundamenta-se na psicologia e a psicopedagogia na pedagogia.", "São áreas distintas apenas nas técnicas de ensino.", "A neuropsicopedagogia fundamenta-se na psicologia comportamental.", "A neuropsicopedagogia tem como linha de pesquisa os estudos da psicologia cognitiva e neurociência, enquanto a psicopedagogia se fundamenta na pedagogia e nos estudos da psicanálise."],
+        "correta": 4,
+        "comentario": "Neuropsicopedagogia baseia-se em neurociência, pedagogia e psicologia cognitiva; psicopedagogia fundamenta-se na pedagogia e psicanálise."
+      },
+      {
+        "enunciado": "Sobre o surgimento da neurociência e as transformações no campo das ciências, assinale a alternativa correta.",
+        "opcoes": ["Trouxe novo entendimento sobre processos psicomotores.", "Não ocorreram grandes avanços.", "A neurociência surgiu aproximadamente na década de 1970, trazendo um novo entendimento sobre o sistema nervoso e suas implicações para a aprendizagem e o desenvolvimento humano.", "Surgiu após os anos 2000 com aparelhos eletrônicos.", "Surgiu na década de 1970 modificando apenas teorias da psicologia."],
+        "correta": 2,
+        "comentario": "Surgiu aproximadamente na década de 1970, trazendo novo entendimento sobre o sistema nervoso e suas implicações para a aprendizagem."
+      },
+      {
+        "enunciado": "Sobre transtornos e dificuldades de aprendizagem, identifique as corretas: I. Dislexia é dificuldade e não transtorno. II. Discalculia do desenvolvimento é transtorno específico de matemática. III. Dificuldades sempre decorrem de falta de esforço. IV. Transtorno específico pode afetar diferentes áreas. V. Transtornos do neurodesenvolvimento perduram durante toda a vida.",
+        "opcoes": ["I, III e V, apenas.", "II, IV e V, apenas.", "I, II e III, apenas.", "III, IV e V, apenas.", "II, III e IV, apenas."],
+        "correta": 1,
+        "comentario": "II, IV e V são corretas. Dislexia é transtorno, e dificuldades decorrem de fatores externos (pedagógicos, emocionais etc.)."
+      }
+    ],
+    "Funções cognitivas no processo de aprendizagem": [
+      {
+        "enunciado": "__________ consiste na falha no processamento de leitura e escrita, com dificuldade de traduzir sons em símbolos gráficos e compreender material __________. Pode ser subclassificada como __________, com comprometimento do lobo occipital; fonológica (lobo temporal); e mista, com diversos __________.",
+        "opcoes": ["Dislexia; ditado; visual; lobos.", "Dislexia; ditado; auditiva; lobos.", "Disgrafia; escrito; atencional; órgãos.", "Déficit; falado; fonológica; lobos.", "Discalculia; ouvido; mista; órgãos."],
+        "correta": 0,
+        "comentario": "Dislexia; ditado; visual; lobos."
+      },
+      {
+        "enunciado": "Associe as três unidades funcionais de Luria: I. Primeira unidade funcional | II. Segunda unidade funcional | III. Terceira unidade funcional — A. Recebimento, processamento e armazenamento (parte posterior do córtex) | B. Programar, regular e verificar atividade mental (lobo frontal) | C. Tronco encefálico, na base da cabeça.",
+        "opcoes": ["I – B; II – A; III – C.", "I – A; II – B; III – C.", "I – C; II – B; III – A.", "I – B; II – C; III – A.", "I – C; II – A; III – B."],
+        "correta": 4,
+        "comentario": "I-C (Tronco encefálico), II-A (Parte posterior do córtex), III-B (Lobo frontal)."
+      },
+      {
+        "enunciado": "Associe os transtornos: I. Afasia de Wernicke | II. Negligência espacial unilateral | III. Agnosia visual — A. Podem ver, mas falham em responder aos estímulos vistos | B. Acuidade visual normal, mas incapazes de reconhecer objetos comuns | C. Fala fluente, mas pobre em significado.",
+        "opcoes": ["I – C; II – A; III – B.", "I – B; II – A; III – C.", "I – A; II – B; III – C.", "I – C; II – B; III – A.", "I – B; II – C; III – A."],
+        "correta": 0,
+        "comentario": "I-C (Afasia de Wernicke), II-A (Negligência espacial unilateral), III-B (Agnosia visual)."
+      },
+      {
+        "enunciado": "Diferentemente do que acontece com pacientes com blindsight, no indivíduo com negligência espacial unilateral eles podem ver, mas:",
+        "opcoes": ["Falham em responder aos estímulos vistos.", "Não reconhecem rostos.", "Enxergam de modo inconsciente.", "Possuem um problema de atenção.", "Na realidade, não enxergam."],
+        "correta": 0,
+        "comentario": "Possuem acuidade visual normal, mas falham em responder aos estímulos vistos em determinado lado do campo visual."
+      },
+      {
+        "enunciado": "O termo __________ significa não conhecimento. Pacientes com __________ visual possuem memória, __________, inteligência e acuidade visual em bom funcionamento, mas não reconhecem objetos. É um prejuízo do processamento __________ superior.",
+        "opcoes": ["Prosopagnosia; prosopagnosia; auditivo; auditivo.", "Blindsight; blindsight; parietal; parietal.", "Agnosia; agnosia; linguagem; visual.", "Agnosia; prosopagnosia; visual; agnosia.", "Prosopagnosia; agnosia; visual; gustativo."],
+        "correta": 2,
+        "comentario": "Agnosia; agnosia; linguagem; visual."
+      },
+      {
+        "enunciado": "O córtex é dividido em quatro lobos, além da __________, localizada na fissura __________. O lobo __________ relaciona-se ao planejamento de ações e fala. Já o lobo __________ liga-se à audição, memória e emoções.",
+        "opcoes": ["Ínsula; silviana; frontal; temporal.", "Silviana; ínsula; parietal; occipital.", "Silviana; parietal; temporal; parietal.", "Ínsula; silviana; temporal; parietal.", "Ínsula; parietal; frontal; occipital."],
+        "correta": 0,
+        "comentario": "Ínsula; silviana; frontal; temporal."
+      },
+      {
+        "enunciado": "Sobre transtornos cognitivos, identifique as verdadeiras: I. Prosopagnosia é desordem no reconhecimento de faces. II. Afasia global envolve distúrbios em todas as funções de linguagem. III. Amnésia orgânica liga-se à repressão de traumas. IV. Amnésias orgânicas são mais severas. V. Injúrias no lobo frontal causam mudanças de comportamento.",
+        "opcoes": ["I, II e IV, apenas.", "I, II, IV e V, apenas.", "I, II, III e V, apenas.", "I e V, apenas.", "III e IV, apenas."],
+        "correta": 1,
+        "comentario": "I, II, IV e V são verdadeiras. A III refere-se à amnésia psicogênica, não orgânica."
+      },
+      {
+        "enunciado": "Associe os circuitos do córtex pré-frontal: I. Dorsolateral | II. Lateral orbitofrontal | III. Cíngulo anterior — A. Processamento emocional, empatia e controle inibitório | B. Motivação, controle da atenção e seleção de respostas | C. Planejamento, solução de problemas, memória operacional e flexibilidade cognitiva.",
+        "opcoes": ["I – B; II – C; III – A.", "I – B; II – A; III – C.", "I – C; II – B; III – A.", "I – C; II – A; III – B.", "I – A; II – B; III – C."],
+        "correta": 3,
+        "comentario": "I-C (Dorsolateral), II-A (Lateral orbitofrontal), III-B (Cíngulo anterior)."
+      },
+      {
+        "enunciado": "Alexander __________, em Fundamentos de __________, aprimorou modelos de funções cognitivas. __________ e Broca buscavam localizar funções em regiões restritas. O unitarismo propunha hierarquia __________.",
+        "opcoes": ["Gall; Pedagogia; Wernicke; estrutural.", "Luria; Neuropsicologia; Wernicke; funcional.", "Luria; Neurologia; Wernicke; estrutural.", "Luria; Pedagogia; Broca; funcional.", "Alexander; Neuropsicologia; Florens; estrutural."],
+        "correta": 1,
+        "comentario": "Luria; Neuropsicologia; Wernicke; funcional."
+      },
+      {
+        "enunciado": "Sobre o aparato humano de comunicação com o ambiente, é correto afirmar que:",
+        "opcoes": ["A linguagem simbólica faz parte das habilidades humanas e é importante para a transmissão do conhecimento.", "Inclui os olhos e os ouvidos, apenas.", "Inclui apenas os olhos.", "O cérebro é o único órgão responsável pelo processamento.", "O cérebro não faz parte da comunicação com o meio externo."],
+        "correta": 0,
+        "comentario": "A linguagem simbólica humana permite transmitir conhecimentos acumulados de geração para geração."
+      }
+    ],
+    "Inteligência Artificial - Conceitos, Ferramentas e Aplicações": [
+      {
+        "enunciado": "Qual técnica pode ser usada para reduzir a dimensionalidade dos dados?",
+        "opcoes": ["Regressão linear.", "K-means.", "Análise de Componentes Principais (PCA).", "Árvores de decisão.", "Redes neurais."],
+        "correta": 2,
+        "comentario": "PCA transforma variáveis originais em componentes principais, reduzindo dimensionalidade e evitando overfitting."
+      },
+      {
+        "enunciado": "Qual das alternativas a seguir é um exemplo de aprendizado supervisionado?",
+        "opcoes": ["Identificação de fraudes financeiras com base em transações rotuladas como fraudulentas ou legítimas.", "Detecção de anomalias em dados sem rótulos.", "Redução de dimensionalidade com dados não rotulados.", "Segmentação de mercado sem informações prévias.", "Agrupamento de clientes por padrões de compra."],
+        "correta": 0,
+        "comentario": "Aprendizado supervisionado utiliza dados rotulados (ex: transações rotuladas como fraudulentas ou legítimas)."
+      },
+      {
+        "enunciado": "Como uma empresa pode proteger um modelo de IA contra ataques adversariais?",
+        "opcoes": ["Implementando treinamento adversarial e detectando anomalias nos dados de entrada.", "Usando algoritmos mais simples.", "Utilizando redes neurais menos complexas.", "Substituindo os dados por dados sintéticos de GANs.", "Limitando o acesso apenas a usuários autenticados."],
+        "correta": 0,
+        "comentario": "Treinamento adversarial e detecção de anomalias nas entradas aumentam a resiliência do modelo."
+      },
+      {
+        "enunciado": "Qual foi o nome do teste proposto por Alan Turing em 1950 para avaliar a inteligência de uma máquina?",
+        "opcoes": ["Teste de Nyquist.", "Teste de raciocínio lógico.", "Teste de Turing.", "Teste de Simulação.", "Teste de Aprendizado de Máquina."],
+        "correta": 2,
+        "comentario": "O Teste de Turing avalia se uma máquina exibe comportamento inteligente indistinguível de um ser humano."
+      },
+      {
+        "enunciado": "Qual é o principal componente de uma rede neural?",
+        "opcoes": ["Unidade de Controle.", "Kernel.", "Memória.", "Processador.", "Neurônio Artificial."],
+        "correta": 4,
+        "comentario": "As redes neurais são formadas por neurônios artificiais que processam entradas e transmitem saídas."
+      },
+      {
+        "enunciado": "Qual é a principal diferença entre Machine Learning e Deep Learning?",
+        "opcoes": ["Machine Learning lida com grandes volumes e Deep Learning apenas dados estruturados.", "Machine Learning usa algoritmos estatísticos simples, enquanto Deep Learning utiliza redes neurais profundas.", "Machine Learning é mais avançado que Deep Learning.", "Machine Learning é supervisionado e Deep Learning não supervisionado.", "Machine Learning é só classificação e Deep Learning só regressão."],
+        "correta": 1,
+        "comentario": "Deep Learning é uma subárea de Machine Learning que usa redes neurais profundas com múltiplas camadas."
+      },
+      {
+        "enunciado": "Qual das áreas abaixo faz parte da Inteligência Artificial (IA)?",
+        "opcoes": ["Astronomia.", "Biologia Molecular.", "Educação.", "Engenharia Civil.", "Redes Neurais."],
+        "correta": 4,
+        "comentario": "Redes Neurais são modelos computacionais que fazem parte da IA."
+      },
+      {
+        "enunciado": "O que é Deep Learning?",
+        "opcoes": ["Técnica que substitui redes neurais pelo processamento tradicional.", "Um subconjunto do Machine Learning que utiliza redes neurais profundas para modelar padrões complexos.", "Subconjunto da IA que usa redes complexas apenas para processar dados.", "Abordagem que depende exclusivamente de algoritmos genéticos.", "Algoritmo usado apenas para otimizar tarefas financeiras."],
+        "correta": 1,
+        "comentario": "Deep Learning é um subconjunto do Machine Learning baseado em redes neurais profundas."
+      },
+      {
+        "enunciado": "Por que é importante realizar a análise de viabilidade antes de iniciar um projeto de IA?",
+        "opcoes": ["Para assegurar que programadores tenham software recente.", "Para avaliar impacto ambiental.", "Para garantir que algoritmos funcionem automaticamente.", "Para garantir funcionamento apenas em dispositivos locais.", "Para verificar se há dados suficientes, tecnologia disponível, orçamento e tempo para o projeto."],
+        "correta": 4,
+        "comentario": "A análise de viabilidade verifica dados, tecnologia, orçamento e tempo antes de iniciar o projeto."
+      },
+      {
+        "enunciado": "O que é um KPI?",
+        "opcoes": ["Um sistema de segurança de dados.", "Um tipo de rede neural.", "Um indicador-chave de desempenho.", "Uma ferramenta de análise preditiva.", "Um método de coleta de dados."],
+        "correta": 2,
+        "comentario": "KPI (Key Performance Indicator) é um indicador-chave de desempenho usado para medir o sucesso de um projeto."
+      }
+    ],
+    "Neurociências e o processo de aprendizagem": [
+      {
+        "enunciado": "Sobre a Teoria Sociocultural de Vygotsky, identifique as corretas: I. Funções psicológicas baseiam-se nas biológicas, relações sociais e contextos históricos. II. O sujeito pode resolver sozinho ou com ajuda (ZDP). III. A criança não precisa interagir socialmente. IV. A criança absorve conhecimentos de gerações anteriores. V. Não se deve focar no processo.",
+        "opcoes": ["III, apenas.", "I, II e IV, apenas.", "II, apenas.", "I e III, apenas.", "II e III, apenas."],
+        "correta": 1,
+        "comentario": "I, II e IV são corretas. A interação social e o foco no processo são essenciais na teoria sociocultural."
+      },
+      {
+        "enunciado": "Sobre a Síndrome de Irlen, assinale a alternativa correta:",
+        "opcoes": ["Na escola, o aluno terá aprendizagem adequada sem alterações.", "Devido à restrição do foco, limita a abrangência visual e reduz o número de letras apreendidas.", "Livros didáticos com folhas brancas são os mais indicados.", "Óculos coloridos são desnecessários em áreas externas.", "Não causa sensibilidade extrema à luz."],
+        "correta": 1,
+        "comentario": "A Síndrome de Irlen causa sensibilidade extrema à luz e restrição do foco visual, exigindo overlay ou óculos com lentes especiais."
+      },
+      {
+        "enunciado": "Sobre os lobos cerebrais, identifique as corretas: I. Lobo frontal: movimentos voluntários, pensamento, linguagem, tomada de decisões. II. Lobo parietal: percepção sensorial, lógica matemática e percepção espacial. III. Lobo frontal: processamento de memórias. IV. Lobo temporal: percepção auditiva, memórias, afetos e linguagem. V. Lobo parietal: informações visuais e auditivas.",
+        "opcoes": ["Todas as alternativas estão corretas.", "I, III e V apenas.", "I, II e III apenas.", "I, II e IV apenas.", "I, III, IV apenas."],
+        "correta": 3,
+        "comentario": "I, II e IV são corretas."
+      },
+      {
+        "enunciado": "Quando o reforço é _________, o sujeito tende a fazer a ação novamente. Nos experimentos do Behaviorismo em _________ recebiam reforços positivos e negativos por meio de _________ choques elétricos, que _________ as ações do rato.",
+        "opcoes": ["Negativo; ratinhos de laboratório; pequenos; ensinavam.", "Positivo; cães; pequenos; ensinavam.", "Positivo; ratinhos de laboratório; pequenos; adestravam.", "Negativo; cães; pequenos; ensinavam.", "Negativo; ratinhos de laboratório; pequenos; adestravam."],
+        "correta": 2,
+        "comentario": "Positivo; ratinhos de laboratório; pequenos; adestravam."
+      },
+      {
+        "enunciado": "Sobre transtornos e síndromes na aprendizagem, identifique as corretas: I. A disgrafia não está no DSM como TEAp. II. O TOC pode causar dificuldades por baixa atenção/foco. III. No DPAC há dificuldade de contato visual e déficits sociais. IV. No TDAH, atenção e memória de trabalho falham. V. O DPAC é alteração ocular.",
+        "opcoes": ["III e IV, apenas.", "I, II e IV, apenas.", "II e IV, apenas.", "I e IV, apenas.", "V, apenas."],
+        "correta": 1,
+        "comentario": "I, II e IV são corretas. III descreve TEA, e DPAC é alteração no processamento auditivo (não ocular)."
+      },
+      {
+        "enunciado": "Transtorno _________ Compulsivo (TOC) pode causar _________ de aprendizagem devido aos baixos índices de _________, concentração e foco, podendo causar releituras _________.",
+        "opcoes": ["Obsessivo; dificuldades; atenção; excessivas.", "Opositor; dificuldades; atenção; excessivas.", "Obsessivo; distúrbios; autoestima; excessivas.", "Obsessivo; distúrbios; atenção; deficitárias.", "Opositor; dificuldades; autoestima; deficitárias."],
+        "correta": 0,
+        "comentario": "Obsessivo; dificuldades; atenção; excessivas."
+      },
+      {
+        "enunciado": "Sobre o desenvolvimento do sistema nervoso, assinale a alternativa correta.",
+        "opcoes": ["Organiza-se igual em todos apenas por fatores genéticos.", "Nas primeiras semanas é um tubo de neurônios e glia.", "Depois de organizadas em seus devidos lugares, tem início a formação de axônios e dendritos e a sinaptogênese, base para diversas tarefas.", "O cérebro do bebê cresce porque produz mais neurônios no 1º ano.", "Nascemos com todas as capacidades desenvolvidas."],
+        "correta": 2,
+        "comentario": "Depois que as células se organizam no tubo neural, inicia-se a formação de axônios, dendritos e sinaptogênese."
+      },
+      {
+        "enunciado": "Associe: I. Neurônios | II. Células da Glia | III. Neurotransmissores — A. Sinais químicos liberados na fenda sináptica | B. Células especializadas que propagam impulsos nervosos | C. Agregam e sustentam os neurônios, regulam íons e protegem.",
+        "opcoes": ["I-C; II-A; III-B.", "I-A; II-C; III-B.", "I-B; II-C; III-A.", "I-A; II-B; III-C.", "I-B; II-A; III-C."],
+        "correta": 2,
+        "comentario": "I-B (Neurônios), II-C (Células da Glia), III-A (Neurotransmissores)."
+      },
+      {
+        "enunciado": "Sobre a contribuição da neurociência para a educação, assinale V ou F: ( ) Neurociência, Pedagogia e Psicologia formam a Neuroeducação. ( ) Traz novos métodos pedagógicos. ( ) Ambiente seguro e estimulante favorece a aprendizagem. ( ) Artes e esportes ajudam na fixação. ( ) Depois da primeira infância o cérebro não se desenvolve mais.",
+        "opcoes": ["V – F – F – V – V.", "V – V – V – V – F.", "F – V – V – F – F.", "V – V – F – F – V.", "F – V – F – V – F."],
+        "correta": 1,
+        "comentario": "A 1ª, 3ª e 4ª são verdadeiras (gabarito oficial da prova: B; a neurociência auxilia a entender a aprendizagem, e o cérebro continua se desenvolvendo após a primeira infância)."
+      },
+      {
+        "enunciado": "Associe os tipos de TEAp: I. Dislexia | II. Discalculia | III. Disortografia — A. Verbal, practognóstica, léxica, gráfica, ideognóstica e operacional | B. Auditiva, visual e mista | C. Temporal, perceptivo-cinestésica, cinética, visuoespacial, dinâmica, semântica, cultural.",
+        "opcoes": ["I-A; II-B; III-C.", "I-B; II-C; III-A.", "I-B; II-A; III-C.", "I-C; II-A; III-B.", "I-A; II-C; III-V."],
+        "correta": 2,
+        "comentario": "I-B (Dislexia), II-A (Discalculia), III-C (Disortografia)."
+      }
+    ],
+    "Neurodidática": [
+      {
+        "enunciado": "Sobre as Tecnologias da Informação e Comunicação (TICs) e Tecnologias Assistivas, é correto afirmar que:",
+        "opcoes": ["Um plano pedagógico adequado é fundamental para que os usos de tecnologias de fato tragam benefícios educacionais.", "TIC e Tecnologias Assistivas são abordagens concorrentes.", "O professor não precisa estar familiarizado com os recursos.", "TICs não facilitam a aprendizagem de pessoas com deficiência.", "Tecnologias Assistivas não permitem acesso a tecnologias."],
+        "correta": 0,
+        "comentario": "É fundamental um plano pedagógico adequado e familiaridade do educador com o equipamento tecnológico."
+      },
+      {
+        "enunciado": "Sobre as Tecnologias de Informação e Comunicação é correto afirmar que:",
+        "opcoes": ["Tornaram-se menos presentes com o avanço da internet.", "Todas as alternativas estão corretas.", "Não têm sido inseridas no contexto educacional.", "Não podem ser utilizadas com diversas finalidades.", "A sigla de abreviação é TIC."],
+        "correta": 4,
+        "comentario": "Diversas tecnologias da informação e comunicação são abreviadas como TICs."
+      },
+      {
+        "enunciado": "A _________________ foi utilizada de modo __________ no passado. Hoje pode ser __________ em casos de depressão refratária grave, aplicada com ____________ em ambiente médico controlado.",
+        "opcoes": ["Eletroconvulsoterapia; indevido; benéfico; anestesia.", "Terapia; devido; benéfico; anestesia.", "Magnetoterapia; devido; benéfico; terapia.", "Magnetoterapia; indevido; maléfico; terapia.", "Eletroconvulsoterapia; devido; maléfico; anestesia."],
+        "correta": 0,
+        "comentario": "Eletroconvulsoterapia; indevido; benéfico; anestesia."
+      },
+      {
+        "enunciado": "Associe: I. Desenvolvimento social | II. Desenvolvimento motor | III. Desenvolvimento de linguagem — A. Levar as mãos aos objetos e sentir-se apreensivo com estranhos | B. Inicia-se com a lalação aos seis meses | C. Sustentar a cabeça, sentar e ficar em pé.",
+        "opcoes": ["I-B; II-A; III-C.", "II-B; I-C; III-A.", "I-A; II-C; III-B.", "I-C; II-A; III-B.", "II-C; III-B; I-A."],
+        "correta": 2,
+        "comentario": "I-A (Social), II-C (Motor), III-B (Linguagem)."
+      },
+      {
+        "enunciado": "A sigla TIC significa:",
+        "opcoes": ["Tarifa Inter Continental.", "Tecnologias da Informação e Comunicação.", "Tarifa Interna da Comunicação.", "Técnicas de Informática e Computação.", "Tecnologias da Informática e Computação."],
+        "correta": 1,
+        "comentario": "Tecnologias da Informação e Comunicação."
+      },
+      {
+        "enunciado": "A ___________ consiste na capacidade de atribuir sentido à informação. Após percebidos, a ____________ dos estímulos é armazenada na ____________ e podemos utilizar ____________ para resolver __________ atuais.",
+        "opcoes": ["Percepção; estimulação; sinapse; aprendizagem; problemas.", "Sinapse; informação; aprendizagem; memória; soluções.", "Percepção; informação; memória; lembranças; problemas.", "Percepção; estimulação; sinapse; memória; problemas.", "Emoção; informação; aprendizagem; amnésia; soluções."],
+        "correta": 2,
+        "comentario": "Percepção; informação; memória; lembranças; problemas."
+      },
+      {
+        "enunciado": "Sobre habilidades por faixa etária, assinale V ou F: ( ) Dividem-se em 4 categorias: social, motor, linguagem e desenho. ( ) Ficar em pé com cerca de 4 meses. ( ) Linguagem inicia com lalação aos 6 meses. ( ) Aos 2 anos realiza rabiscos. ( ) Sustentar a cabeça ocorre antes de ficar em pé sem apoio.",
+        "opcoes": ["F – V – F – V – F.", "V – F – V – V – V.", "V – V – V – V – V.", "F – F – F – F – F.", "V – V – F – V – F."],
+        "correta": 1,
+        "comentario": "Apenas a 2ª é falsa: a criança fica em pé com apoio por volta dos 10 meses e sem apoio aos 18 meses."
+      },
+      {
+        "enunciado": "Para a inclusão de crianças com atraso neuropsicomotor, destaca-se a _____________ profissional, monitores preparados, ____________ apropriada. O poder __________, família e sociedade devem envolver-se na inclusão __________.",
+        "opcoes": ["Qualificação; arquitetura; público; familiar.", "Quantificação; infraestrutura; privado; social.", "Inadequação; infraestrutura; privado; social.", "Qualificação; infraestrutura; público; social.", "Quantificação; arquitetura; privado; familiar."],
+        "correta": 3,
+        "comentario": "Qualificação; infraestrutura; público; social."
+      },
+      {
+        "enunciado": "Sobre os sentidos sensoriais é correto afirmar que:",
+        "opcoes": ["O olfato não capta estímulos.", "O cérebro não participa da percepção.", "O olho não capta estímulos.", "A presença dos órgãos garante a percepção.", "São cinco, sendo: olfato, audição, tato, gustação e visão."],
+        "correta": 4,
+        "comentario": "São cinco os sentidos humanos: olfato, audição, tato, gustação e visão."
+      },
+      {
+        "enunciado": "Associe: I. TIC | II. Tecnologias Assistivas | III. Políticas públicas brasileiras — A. Visa promover funcionalidade de pessoas com deficiência | B. Incentivam programas de capacitação e laboratórios de informática | C. Recursos tecnológicos usados na indústria, comércio, saúde e educação.",
+        "opcoes": ["II-C; III-B; I-A.", "II-B; I-C; III-A.", "I-A; II-C; III-B.", "I-B; II-A; III-C.", "I-C; II-A; III-B."],
+        "correta": 4,
+        "comentario": "I-C (TIC), II-A (Tecnologias Assistivas), III-B (Políticas públicas brasileiras)."
+      }
+    ],
+    "Neuropsicofarmacologia": [
+      {
+        "enunciado": "Associe o neurotransmissor ao efeito: 1. Dopamina | 2. Norepinefrina | 3. Serotonina | 4. Glutamato — A. Humor, sono e função cognitiva | B. Excitatório na plasticidade sináptica e memória | C. Resposta de luta ou fuga, atenção e estresse | D. Motivação, recompensa, atenção e memórias de longo prazo.",
+        "opcoes": ["1-D; 2-A; 3-B; 4-C.", "1-D; 2-C; 3-A; 4-B.", "1-B; 2-A; 3-D; 4-C.", "1-C; 2-B; 3-D; 4-A.", "1-A; 2-B; 3-C; 4-D."],
+        "correta": 1,
+        "comentario": "1-D (Dopamina), 2-C (Norepinefrina), 3-A (Serotonina), 4-B (Glutamato)."
+      },
+      {
+        "enunciado": "Qual neurotransmissor está intimamente ligado aos processos de motivação, recompensa e atenção, sendo crucial para a aprendizagem de novas habilidades e formação de memórias de longo prazo?",
+        "opcoes": ["Glutamato.", "Dopamina.", "Norepinefrina.", "Acetilcolina.", "Serotonina."],
+        "correta": 1,
+        "comentario": "A dopamina é crucial para motivação, recompensa e reforço de comportamentos na aprendizagem."
+      },
+      {
+        "enunciado": "A personalização das intervenções neuropsicopedagógicas considera estudantes que utilizam psicofármacos para o manejo de condições como ________, ________ e ________.",
+        "opcoes": ["Ansiedade; bipolaridade; Alzheimer.", "TDAH; ansiedade; depressão.", "Dislexia; ansiedade; epilepsia.", "Depressão; autismo; Parkinson.", "TDAH; autismo; esquizofrenia."],
+        "correta": 1,
+        "comentario": "TDAH, ansiedade e depressão são frequentemente tratados com psicofármacos e impactam diretamente a aprendizagem."
+      },
+      {
+        "enunciado": "Segundo Hetrick et al. (2021), a eficácia dos antidepressivos ISRS em adolescentes tende a ser ________, em especial pelas ________ e ________ que ocorrem naturalmente nessa fase.",
+        "opcoes": ["Maior; mudanças cognitivas; sociais.", "Variável; mudanças físicas; psicológicas.", "Menor; alterações hormonais; emocionais.", "Estável; flutuações de humor; comportamentais.", "Insignificante; dificuldades acadêmicas; sociais."],
+        "correta": 2,
+        "comentario": "Menor; alterações hormonais; emocionais."
+      },
+      {
+        "enunciado": "Sobre transtornos que afetam a aprendizagem, identifique as corretas: 1. TDAH pode apresentar comorbidades como TOD. 2. TEA é caracterizado por dificuldades na coordenação motora. 3. Dispraxia afeta comunicação verbal/não verbal. 4. Transtornos psiquiátricos afetam humor, pensamento e comportamento. 5. TDAH envolve fatores genéticos e neurobiológicos.",
+        "opcoes": ["1, 3 e 5, apenas.", "1, 4 e 5, apenas.", "2, 3 e 4, apenas.", "1, 2 e 3, apenas.", "1, 2, 4 e 5, apenas."],
+        "correta": 1,
+        "comentario": "1, 4 e 5 estão corretas. A 2 e a 3 inverteram as características de TEA e Dispraxia."
+      },
+      {
+        "enunciado": "A __________ é crucial para regulação do humor e sono, enquanto a __________ está associada à recompensa e motivação. Já a __________ atua como neuro-hormônio liberado em situações de estresse.",
+        "opcoes": ["Serotonina; dopamina; epinefrina.", "Epinefrina; dopamina; serotonina.", "Dopamina; serotonina; noradrenalina.", "Noradrenalina; serotonina; epinefrina.", "Serotonina; noradrenalina; dopamina."],
+        "correta": 0,
+        "comentario": "Serotonina; dopamina; epinefrina."
+      },
+      {
+        "enunciado": "Sobre psicoestimulantes na cognição, identifique as corretas: 1. Metilfenidato é amplamente usado em transtornos que afetam desempenho acadêmico. 2. Crianças com TDAH que tomam psicoestimulantes têm piores notas. 3. Melhoram atenção sustentada, controle inibitório e memória de trabalho. 4. Em adultos melhoram foco e produtividade. 5. Uso prolongado não apresenta risco de efeitos colaterais.",
+        "opcoes": ["1, 3 e 4, apenas.", "3, 4 e 5, apenas.", "1, 2 e 3, apenas.", "1, 4 e 5, apenas.", "2, 4 e 5, apenas."],
+        "correta": 0,
+        "comentario": "1, 3 e 4 são corretas."
+      },
+      {
+        "enunciado": "Associe psicofármacos e grupos: 1. Sertralina/citalopram aumentam produtividade | 2. Psicoestimulantes reduzem impulsividade | 3. Fluoxetina/escitalopram + TCC | 4. ISRS influenciam neuroplasticidade | 5. Antipsicóticos bloqueiam dopamina — A. Crianças/adolescentes com TDAH | B. Adolescentes com depressão maior | C. Adultos | D. Cérebro em desenvolvimento | E. Crianças e adolescentes.",
+        "opcoes": ["1-A; 2-D; 3-B; 4-D; 5-C.", "1-A; 2-B; 3-C; 4-D; 5-E.", "1-B; 2-A; 3-A; 4-D; 5-C.", "1-C; 2-A; 3-B; 4-D; 5-E.", "1-A; 2-C; 3-D; 4-D; 5-A."],
+        "correta": 3,
+        "comentario": "1-C, 2-A, 3-B, 4-D, 5-E."
+      },
+      {
+        "enunciado": "Sobre antidepressivos na cognição, assinale V ou F: ( ) Podem melhorar memória verbal e velocidade de processamento na depressão. ( ) Em não deprimidos, uso prolongado sempre melhora cognição. ( ) Tricíclicos (ATCs) têm perfil cognitivo mais favorável que ISRSs. ( ) IRSNs (venlafaxina) podem ser mais eficazes na depressão severa. ( ) Uso em adolescentes deve ser monitorado.",
+        "opcoes": ["V – F – F – V – V.", "F – V – V – F – V.", "F – F – F – V – V.", "V – F – V – F – F.", "V – V – F – F – V."],
+        "correta": 0,
+        "comentario": "V – F – F – V – V."
+      },
+      {
+        "enunciado": "Os _________ modulam o humor combatendo depressão. Incluem os _________, que inibem recaptação de serotonina, e os _________, que bloqueiam a ação da enzima monoaminoxidase.",
+        "opcoes": ["Ansiolíticos; ISRS; ATCs.", "Antipsicóticos; IMAOs; ISRS.", "Antipsicóticos; ISRSN; ATCs.", "Antidepressivos; ISRS; IMAOs.", "Psicoestimulantes; ATCs; ISRSN."],
+        "correta": 3,
+        "comentario": "Antidepressivos; ISRS; IMAOs."
+      }
+    ],
+    "Problemas e distúrbios de aprendizagem": [
+      {
+        "enunciado": "Sobre o TDAH, identifique as corretas: I. Crianças podem apresentar problemas de memória devido à baixa concentração. II. Deixa pessoas mais ansiosas, tendendo a não seguir rotina. III. O tempo de resolução de atividades pode ser igual ao dos demais. IV. Na lousa, manter apenas informações relevantes e usar mapas mentais. V. Informações densas e sem segmentação são ideais.",
+        "opcoes": ["I, II e IV, apenas.", "I e IV, apenas.", "I, III e V, apenas.", "I e II, apenas.", "II e V, apenas."],
+        "correta": 0,
+        "comentario": "I, II e IV são corretas. Deve-se conceder tempo maior e segmentar as informações."
+      },
+      {
+        "enunciado": "Associe sintomas de discalculia por ciclo: I. Educação infantil | II. Ensino fundamental | III. Ensino médio — A. Lembrar fatos, identificar sinais, contar com os dedos | B. Entender valores, escrever/ordenar números, acompanhar pontuação | C. Aprender contagem, reconhecer padrões e símbolos numéricos.",
+        "opcoes": ["I-A; II-B; III-C.", "I-C; II-B; III-A.", "I-A; II-C; III-B.", "I-B; II-A; III-C.", "I-C; II-A; III-B."],
+        "correta": 4,
+        "comentario": "I-C (Educação infantil), II-A (Ensino fundamental), III-B (Ensino médio)."
+      },
+      {
+        "enunciado": "“[...] ausência de neurônios ou falta de junção entre eles na área _________ do córtex cerebral, que engloba os lobos _________, temporal e occipital, responsáveis pelo processamento do raciocínio _________ e pela noção de _________ e espaço.”",
+        "opcoes": ["Terciária; parietal; matemático; lateralidade.", "Secundária; parietal; linguístico; tempo.", "Terciária; frontal; matemático; tempo.", "Terciária; parietal; matemático; tempo.", "Secundária; frontal; linguístico; lateralidade."],
+        "correta": 3,
+        "comentario": "Terciária; parietal; matemático; tempo."
+      },
+      {
+        "enunciado": "Sobre estratégias para amenizar a disortografia, assinale V ou F: ( ) Incentivar percepção e memória visual. ( ) Elogiar produções para motivação e autoestima. ( ) Pouca necessidade de observar trocas de letras. ( ) Trabalhar com lúdico, brincadeiras e música ajuda. ( ) Relacionar conteúdo novo com anteriores é ineficaz.",
+        "opcoes": ["F – V – F – V – F.", "V – F – F – V – F.", "V – V – V – V – F.", "F – F – F – V – F.", "V – V – F – V – F."],
+        "correta": 4,
+        "comentario": "1ª, 2ª e 4ª são verdadeiras."
+      },
+      {
+        "enunciado": "A respeito das características do TEAp, assinale a correta:",
+        "opcoes": ["É comumente confundido com transtorno mental.", "O problema de comportamento influencia o transtorno.", "É causado por fatores sociais e emocionais.", "A metodologia utilizada pelo professor pode causar o transtorno.", "É decorrente de atraso cognitivo e deficiência mental."],
+        "correta": 0,
+        "comentario": "O TEAp é comumente confundido com transtorno mental, mas refere-se a um problema neurológico no funcionamento cerebral."
+      },
+      {
+        "enunciado": "Sobre os tipos de discalculia, identifique as corretas: I. Verbal: dificuldades em nomear quantidades/números/símbolos. II. Léxica: dificuldades na leitura de símbolos matemáticos. III. Ideognóstica e operacional tratam de operações mentais. IV. Gráfica: dificuldades na escrita de símbolos matemáticos. V. Enumerar/manipular objetos pertence à gráfica.",
+        "opcoes": ["I apenas.", "III e IV, apenas.", "III e V, apenas.", "I e IV, apenas.", "I, II e IV, apenas."],
+        "correta": 4,
+        "comentario": "I, II e IV são corretas. Operacional trata de cálculos numéricos, e manipular objetos é practognóstica."
+      },
+      {
+        "enunciado": "Associe os tipos de TEAp: I. Dislexia | II. Discalculia | III. Disortografia — A. Léxica, verbal, gráfica, operacional, practognóstica, ideognóstica | B. Temporal, perceptivo-cinestésica, cinética, visuoespacial, dinâmica, semântica, cultural | C. Visual, auditiva e mista.",
+        "opcoes": ["I-C; II-A; III-B.", "I-B; II-A; III-C.", "I-A; II-C; III-B.", "I-C; II-B; III-A.", "I-A; II-B; III-C."],
+        "correta": 0,
+        "comentario": "I-C (Dislexia), II-A (Discalculia), III-B (Disortografia)."
+      },
+      {
+        "enunciado": "No Brasil, o número atual de pessoas com _________ é de aproximadamente _________ de brasileiros. Cerca de 35% das famílias viajam para conseguir _________. Esse dado _________ foi divulgado em 2021.",
+        "opcoes": ["TEAp; 1 milhão; atendimento; tranquilizador.", "Dislexia; 12 milhões; ajuda; tranquilizador.", "TEAp; 10 milhões; atendimento; alarmante.", "TEAp; 10 milhões; ajuda; tranquilizador.", "Discalculia; 13 milhões; ajuda; tranquilizador."],
+        "correta": 2,
+        "comentario": "TEAp; 10 milhões; atendimento; alarmante."
+      },
+      {
+        "enunciado": "Sobre disfunções que causam problemas de aprendizagem, identifique as corretas: I. TEAp relaciona-se a disfunção cerebral. II. Problemas perceptivos visuais incluem figura-fundo. III. Afecções biológicas relacionam-se ao SNC e sistema sensorial. IV. Hiperatividade e imaturidade emocional são problemas psicomotores. V. Postura e lateralidade são problemas de comportamento.",
+        "opcoes": ["II e III, apenas.", "I, II e III, apenas.", "III e IV, apenas.", "IV e V, apenas.", "V, apenas."],
+        "correta": 1,
+        "comentario": "I, II e III são corretas. IV e V inverteram comportamento e psicomotricidade."
+      },
+      {
+        "enunciado": "Sobre o Transtorno do Desenvolvimento da Linguagem, assinale V ou F: ( ) Demora na aquisição da fala e frases deficitárias são sintomas. ( ) Debates e contação de histórias ajudam. ( ) Conversar em altura maior ajuda a comunicação. ( ) Compreensão prejudicada e demora para ler/escrever. ( ) Contração de palavras ajuda a aprender.",
+        "opcoes": ["F – V – F – V – F.", "V – V – V – V – V.", "V – V – F – V – F.", "V – F – F – V – F.", "F – F – F – V – F."],
+        "correta": 2,
+        "comentario": "1ª, 2ª e 4ª são verdadeiras. Deve-se conversar em altura similar e evitar contração das palavras."
+      }
+    ],
+    "Psicologia do desenvolvimento e da aprendizagem": [
+      {
+        "enunciado": "Sobre fatores psicoemocionais na aprendizagem, assinale V ou F: ( ) Não se configuram como transtornos, mas como dificuldade. ( ) Podem ser superadas com acolhimento familiar, profissional adequado e intervenção. ( ) Tratamento depende exclusivamente do psicopedagogo. ( ) São frutos de traumas, situações cotidianas ou condições pessoais. ( ) É um pedido de distanciamento cognitivo.",
+        "opcoes": ["V – V – F – V – F.", "F – F – V – F – V.", "F – V – V – V – F.", "V – F – V – V – F.", "F – V – F – V – F."],
+        "correta": 0,
+        "comentario": "1ª, 2ª e 4ª são verdadeiras. Depende também da escola e do educando, e é um pedido de socorro."
+      },
+      {
+        "enunciado": "Segundo Aberastury e Knobel (2003), associe os 'direitos' dos adolescentes: I. Direito de ir e vir | II. Direito de usar o tempo | III. Direito de viver um amor — A. Independência na organização da rotina | B. Liberdade de escolha sobre relacionamentos com intensidade/intimidade | C. Independência quanto a locais e horários sem supervisão.",
+        "opcoes": ["I – B; II – C; III – A.", "I – B; II – A; III – C.", "I – C; II – A; III – B.", "I – A; II – B; III – C.", "I – C; II – B; III – A."],
+        "correta": 2,
+        "comentario": "I-C (Ir e vir), II-A (Usar o tempo), III-B (Viver um amor)."
+      },
+      {
+        "enunciado": "Sobre a adolescência, assinale V ou F: ( ) O cérebro está em amadurecimento intenso e veloz. ( ) A identidade de gênero é uma situação simples. ( ) Curiosidade sexual surge com descargas hormonais. ( ) O ECA garante proteção integral. ( ) Pelo ECA, adolescência é entre 15 e 24 anos.",
+        "opcoes": ["V – V – F – V – F.", "F – V – F – V – F.", "F – V – V – V – F.", "V – F – V – V – F.", "F – F – V – F – V."],
+        "correta": 3,
+        "comentario": "1ª, 3ª e 4ª são verdadeiras. Identidade de gênero é complexa, e pelo ECA adolescência é de 12 a 18 anos."
+      },
+      {
+        "enunciado": "Associe os estágios de Piaget: I. Sensório-motor (0-2 anos) | II. Pré-operatório (2-6 anos) | III. Operatório concreto (7-11 anos) | IV. Operatório formal (12+ anos) — A. Operações lógicas baseadas em fatos concretos | B. Símbolos, palavras e números em perspectiva individual | C. Pensamento abstrato, hipotético e dedutivo | D. Conhecimento baseado nos sentidos e habilidades motoras.",
+        "opcoes": ["I – B; II – D; III – A; IV – C", "I – C; II – A; III – D; IV – B", "I – D; II – B; III – A; IV – C.", "I – D; II – B; III – C; IV – A.", "I – B; II – D; III – C; IV – A."],
+        "correta": 2,
+        "comentario": "I-D, II-B, III-A, IV-C."
+      },
+      {
+        "enunciado": "Sobre a adolescência, assinale a alternativa correta.",
+        "opcoes": ["Durante séculos foi pouco compreendida e respeitada, passando apenas recentemente a ser estudada e protegida como fase significativa.", "Durante séculos as famílias protegeram adolescentes do trabalho.", "Durante séculos foi preservada e respeitada.", "Durante séculos foi fase voltada às descobertas científicas.", "Continua sem compreensão até hoje."],
+        "correta": 0,
+        "comentario": "Apenas a partir da metade do século XIX a adolescência passou a receber atenção de médicos, psicólogos e educadores."
+      },
+      {
+        "enunciado": "Sobre teorias da aprendizagem, identifique as corretas: I. Behaviorismo explica que aprendizagem manifesta-se pelo cognitivismo. II. Equilíbrio cognitivo envolve assimilação e acomodação. III. Para Wallon, cognição, motricidade e afetividade caminham juntas. IV. Para Vygotsky, ZDP passa a ZDR quando realiza sozinho. V. Abordagem comportamentalista explica captação pelos sentidos e processamento cerebral.",
+        "opcoes": ["I, II e III, apenas.", "III, IV e V, apenas.", "II, III e IV, apenas.", "II, III e V, apenas.", "I, II e IV, apenas."],
+        "correta": 2,
+        "comentario": "II, III e IV são corretas. Behaviorismo manifesta-se pelo comportamento, e V refere-se à abordagem neurobiológica."
+      },
+      {
+        "enunciado": "Sobre o desenvolvimento motor relacionado à ação de escrever ou desenhar por volta dos 6 anos, assinale a correta.",
+        "opcoes": ["Prefere escrever com a mão esquerda.", "Já demonstra utilização da mão esquerda ou direita para desenhar e/ou escrever, com controle motor mais específico.", "É ambidestra.", "Não aprecia escrever ou desenhar.", "Prefere escrever com a mão direita."],
+        "correta": 1,
+        "comentario": "Por volta dos 6 anos, a criança demonstra preferência por uma das mãos com controle motor fino mais específico."
+      },
+      {
+        "enunciado": "Sobre processos psicológicos básicos, identifique as corretas: I. Circuito percepção-atenção-memória-aprendizagem envolve ativação neuronal. II. Motivação surge apenas aos 7 anos. III. Motivação associa-se a fatores internos e externos. IV. Pensamento e linguagem significam gestão das emoções. V. Inteligência analisa situações complexas e cria respostas.",
+        "opcoes": ["II, IV e V, apenas.", "I, III e V, apenas.", "I, II e V, apenas.", "I, II e IV, apenas.", "II, III e IV, apenas."],
+        "correta": 1,
+        "comentario": "I, III e V são verdadeiras. Motivação está presente desde bebês, e gestão das emoções é afetividade."
+      },
+      {
+        "enunciado": "Para Piaget (1967), qual a função do emprego da assimilação e da acomodação?",
+        "opcoes": ["A interação social.", "A maturação cerebral.", "O equilíbrio cognitivo.", "O desequilíbrio cognitivo.", "O reforço do comportamento."],
+        "correta": 2,
+        "comentario": "Assimilação e acomodação visam retornar ao equilíbrio cognitivo diante de novidades."
+      },
+      {
+        "enunciado": "Os fatores _________ não são considerados transtornos de _________, pois não estão associados diretamente a distúrbios __________. Porém, precisam ser _________ e tratados.",
+        "opcoes": ["Psicossociais; aprendizagem; psicoemocionais; ignorados.", "Psicoemocionais; aprendizagem; neurobiológicos; diagnosticados.", "Psicossociais; mentais; escolares; ignorados.", "Psicofuncionais; psicossociais; psicoemocionais; diagnosticados.", "Psicoemocionais; mentais; neurobiológicos; vivenciados."],
+        "correta": 1,
+        "comentario": "Psicoemocionais; aprendizagem; neurobiológicos; diagnosticados."
+      }
+    ],
+    "Psicomotricidade e desenvolvimento motor": [
+      {
+        "enunciado": "Sobre fala, leitura e escrita, identifique as corretas: I. Na fala, a área de Broca ativa as cordas vocais. II. Na escrita, movimento ocular e habilidades manuais são relevantes. III. Na leitura, o ritmo é fundamental. IV. Na fala não é necessária noção espaço-temporal. V. Na leitura, lateralidade oferece poucos benefícios.",
+        "opcoes": ["I, IV e V, apenas.", "I, III e IV, apenas.", "II, III e V, apenas.", "I, II e IV, apenas.", "I, II e III, apenas."],
+        "correta": 4,
+        "comentario": "I, II e III são verdadeiras. Noção espaço-temporal na fala e lateralidade na leitura são fundamentais."
+      },
+      {
+        "enunciado": "Associe os movimentos: I. Movimento voluntário | II. Movimento automático | III. Movimento involuntário — A. Escovar dentes, andar de bicicleta | B. Movimentos do intestino, bocejar | C. Escrever um texto, pegar um objeto.",
+        "opcoes": ["I – A; II – C; III – B.", "I – A; II – B; III – C.", "I – B; II – A; III – C.", "I – C; II – A; III – B.", "I – B; II – C; III – A."],
+        "correta": 3,
+        "comentario": "I-C (Voluntário), II-A (Automático), III-B (Involuntário)."
+      },
+      {
+        "enunciado": "Sobre experiências motoras, assinale V ou F: ( ) Trazem percepções corporais e sensoriais. ( ) Processo cognitivo ocorre por meio da corporeidade. ( ) Maior diversificação e qualidade geram mais aprendizado. ( ) Não trazem informações sobre relação com o mundo. ( ) Mudanças ocorrem apenas em perspectiva morfofisiológica.",
+        "opcoes": ["V – F – V – F – V.", "F – F – F – V – V.", "V – V – F – V – F.", "V – V – V – F – F.", "F – V – F – V – F."],
+        "correta": 3,
+        "comentario": "1ª, 2ª e 3ª são verdadeiras."
+      },
+      {
+        "enunciado": "Sobre o córtex motor, assinale V ou F: ( ) No córtex motor primário inicia-se a produção de movimentos voluntários. ( ) Córtex de associação motora coordena movimentos mais complexos. ( ) Área motora suplementar é responsável por movimentos posturais. ( ) Córtex motor primário não consegue usar apenas um neurônio para um grupo muscular. ( ) Córtex pré-motor recebe programas motores do córtex motor primário.",
+        "opcoes": ["F – V – F – V – F.", "V – V – V – F – F.", "V – F – V – F – V.", "F – F – F – V – V.", "V – V – F – V – F."],
+        "correta": 1,
+        "comentario": "1ª, 2ª e 3ª são verdadeiras."
+      },
+      {
+        "enunciado": "Denomina-se praxia a capacidade de realizar qualquer movimento __________, aprendido __________, da melhor forma possível. Compreende o aspecto __________ (observado) e o aspecto __________ (não observado).",
+        "opcoes": ["Involuntário; antecipadamente; físico; motor.", "Proposital; posteriormente; físico; cognitivo.", "Intencional; anteriormente; motor; cognitivo.", "Espontâneo; previamente; cognitivo; motor.", "Automático; futuramente; motor; físico."],
+        "correta": 2,
+        "comentario": "Intencional; anteriormente; motor; cognitivo."
+      },
+      {
+        "enunciado": "Atividades organizadas da percepção sensorial que têm a intervenção de apenas um estímulo perceptivo chamam-se:",
+        "opcoes": ["Gnosias simples.", "Agnosias.", "Praxias.", "Dispraxias.", "Gnosias complexas."],
+        "correta": 0,
+        "comentario": "Gnosias simples envolvem apenas um estímulo perceptivo."
+      },
+      {
+        "enunciado": "Cinco fatores da aprendizagem: captação de estímulos (__________), atribuição de significados (__________), armazenamento (__________), processo seletivo que ignora dispersivos (__________) e interesse que estimula a atividade (__________).",
+        "opcoes": ["Atenção; motivação; percepção; memorização; sensação.", "Memorização; atenção; sensação; percepção; motivação.", "Sensação; percepção; memorização; atenção; motivação.", "Percepção; sensação; motivação; memorização; atenção.", "Motivação; memorização; atenção; sensação; percepção."],
+        "correta": 2,
+        "comentario": "Sensação; percepção; memorização; atenção; motivação."
+      },
+      {
+        "enunciado": "Associe as agnosias: I. Simultagnosia | II. Agnosia associativa | III. Prosopagnosia — A. Não reconhece vários objetos ao mesmo tempo | B. Não consegue nomear e saber o uso de objetos | C. Não consegue reconhecer rostos.",
+        "opcoes": ["I – A; II – B; III – C.", "I – B; II – A; III – C.", "I – B; II – C; III – A.", "I – C; II – B; III – A.", "I – C; II – A; III – B."],
+        "correta": 0,
+        "comentario": "I-A (Simultagnosia), II-B (Agnosia associativa), III-C (Prosopagnosia)."
+      },
+      {
+        "enunciado": "Associe as etapas do esquema corporal: I. Corpo vivido | II. Corpo percebido | III. Corpo representado — A. 7 a 12 anos | B. 3 a 7 anos | C. Até 3 anos.",
+        "opcoes": ["I – A; II – B; III – C.", "I – C; II – A; III – B.", "I – B; II – A; III – C.", "I – B; II – C; III – A.", "I – C; II – B; III – A."],
+        "correta": 4,
+        "comentario": "I-C (Até 3 anos), II-B (3 a 7 anos), III-A (7 a 12 anos)."
+      },
+      {
+        "enunciado": "A via motora separa-se em quatro fases: __________ (decisão), __________ (seleção do movimento), __________ (estímulo chega ao músculo) e __________ (ajustes no movimento).",
+        "opcoes": ["Planejamento; processamento; execução; controle.", "Processamento; planejamento; controle; execução.", "Processamento; controle; execução; planejamento.", "Execução; controle; processamento; planejamento.", "Controle; execução; planejamento; processamento."],
+        "correta": 0,
+        "comentario": "Planejamento; processamento; execução; controle."
+      }
+    ]
+  }
+}

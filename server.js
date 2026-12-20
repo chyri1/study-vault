@@ -7,32 +7,28 @@ const os = require('os');
 const PORT = parseInt(process.env.PORT || '3000', 10);
 const ROOT_DIR = __dirname;
 const CURSOS_DIR = path.join(ROOT_DIR, 'cursos');
-const LEGACY_MEDIA_ROOT = path.join(ROOT_DIR, 'Neuropsicopedagogia');
+const DEMO_DIR = path.join(ROOT_DIR, 'demo');
 
-function listAvailableCourses() {
+function listAvailableCourses(demoMode = false) {
+  const baseDir = demoMode ? DEMO_DIR : CURSOS_DIR;
   const names = [];
-  if (fs.existsSync(CURSOS_DIR)) {
-    for (const e of fs.readdirSync(CURSOS_DIR, { withFileTypes: true })) {
+  if (fs.existsSync(baseDir)) {
+    for (const e of fs.readdirSync(baseDir, { withFileTypes: true })) {
       if (e.isDirectory() && !e.name.startsWith('.')) names.push(e.name);
     }
   }
-  if (!names.length && fs.existsSync(LEGACY_MEDIA_ROOT)) {
-    names.push('Neuropsicopedagogia');
-  }
-  if (!names.length) names.push('Neuropsicopedagogia');
   return names.sort((a, b) => a.localeCompare(b, 'pt-BR'));
 }
 
-function getCourseMediaRoot(courseName) {
-  const name = courseName || listAvailableCourses()[0] || 'Neuropsicopedagogia';
-  const inCursos = path.join(CURSOS_DIR, name);
-  if (fs.existsSync(inCursos)) return inCursos;
-  if (name === 'Neuropsicopedagogia' && fs.existsSync(LEGACY_MEDIA_ROOT)) return LEGACY_MEDIA_ROOT;
-  return inCursos;
+function getCourseMediaRoot(courseName, demoMode = false) {
+  const baseDir = demoMode ? DEMO_DIR : CURSOS_DIR;
+  const name = courseName || listAvailableCourses(demoMode)[0] || '';
+  return name ? path.join(baseDir, name) : baseDir;
 }
 
-let ACTIVE_COURSE = listAvailableCourses()[0] || 'Neuropsicopedagogia';
-let MEDIA_ROOT = getCourseMediaRoot(ACTIVE_COURSE);
+let ACTIVE_COURSE = listAvailableCourses(false)[0] || '';
+let ACTIVE_DEMO = false;
+let MEDIA_ROOT = getCourseMediaRoot(ACTIVE_COURSE, false);
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 
 const DATA_FILE_ALIASES = {
@@ -45,8 +41,9 @@ const DATA_FILE_ALIASES = {
   transcricoes: { pt: ['transcricoes.json'], en: ['transcripts.json'], es: ['transcripciones.json'] }
 };
 
-function getCourseDataPath(courseName, typeOrFile, lang = 'pt') {
+function getCourseDataPath(courseName, typeOrFile, lang = 'pt', demoMode = false) {
   const c = courseName || ACTIVE_COURSE;
+  const baseDir = demoMode ? DEMO_DIR : CURSOS_DIR;
   const aliases = DATA_FILE_ALIASES[typeOrFile];
   const l = ['pt', 'en', 'es'].includes(lang) ? lang : 'en';
   const langOrder = [l, ...['pt', 'en', 'es'].filter(x => x !== l)];
@@ -55,10 +52,9 @@ function getCourseDataPath(courseName, typeOrFile, lang = 'pt') {
     : [typeOrFile];
 
   const dataDirs = [
-    path.join(CURSOS_DIR, c, 'Arquivos'),
-    path.join(CURSOS_DIR, c, 'Files'),
-    path.join(CURSOS_DIR, c, 'Archivos'),
-    ROOT_DIR
+    path.join(baseDir, c, 'Arquivos'),
+    path.join(baseDir, c, 'Files'),
+    path.join(baseDir, c, 'Archivos')
   ];
 
   for (const fn of candidates) {
@@ -67,7 +63,7 @@ function getCourseDataPath(courseName, typeOrFile, lang = 'pt') {
       if (fs.existsSync(full)) return full;
     }
   }
-  return path.join(CURSOS_DIR, c, 'Arquivos', candidates[0]);
+  return path.join(baseDir, c, 'Arquivos', candidates[0]);
 }
 
 let CATALOG_PATH = getCourseDataPath(ACTIVE_COURSE, 'catalog');
@@ -76,14 +72,15 @@ let TRANSCRICOES_PATH = getCourseDataPath(ACTIVE_COURSE, 'transcricoes');
 let RESUMOS_PATH = getCourseDataPath(ACTIVE_COURSE, 'resumos');
 let HASHES_PATH = getCourseDataPath(ACTIVE_COURSE, 'hashes');
 
-function setActiveCoursePaths(courseName, lang = 'pt') {
-  ACTIVE_COURSE = courseName || listAvailableCourses()[0] || 'Neuropsicopedagogia';
-  MEDIA_ROOT = getCourseMediaRoot(ACTIVE_COURSE);
-  CATALOG_PATH = getCourseDataPath(ACTIVE_COURSE, 'catalog', lang);
-  AVALIACOES_PATH = getCourseDataPath(ACTIVE_COURSE, 'avaliacoes', lang);
-  TRANSCRICOES_PATH = getCourseDataPath(ACTIVE_COURSE, 'transcricoes', lang);
-  RESUMOS_PATH = getCourseDataPath(ACTIVE_COURSE, 'resumos', lang);
-  HASHES_PATH = getCourseDataPath(ACTIVE_COURSE, 'hashes', lang);
+function setActiveCoursePaths(courseName, lang = 'pt', demoMode = false) {
+  ACTIVE_DEMO = !!demoMode;
+  ACTIVE_COURSE = courseName || listAvailableCourses(ACTIVE_DEMO)[0] || '';
+  MEDIA_ROOT = getCourseMediaRoot(ACTIVE_COURSE, ACTIVE_DEMO);
+  CATALOG_PATH = getCourseDataPath(ACTIVE_COURSE, 'catalog', lang, ACTIVE_DEMO);
+  AVALIACOES_PATH = getCourseDataPath(ACTIVE_COURSE, 'avaliacoes', lang, ACTIVE_DEMO);
+  TRANSCRICOES_PATH = getCourseDataPath(ACTIVE_COURSE, 'transcricoes', lang, ACTIVE_DEMO);
+  RESUMOS_PATH = getCourseDataPath(ACTIVE_COURSE, 'resumos', lang, ACTIVE_DEMO);
+  HASHES_PATH = getCourseDataPath(ACTIVE_COURSE, 'hashes', lang, ACTIVE_DEMO);
   _hashesCache = null;
 }
 
@@ -216,8 +213,8 @@ function toMediaUrl(fullPath) {
   return '/media/' + segs.join('/');
 }
 
-function buildCatalog(courseName, lang = 'pt') {
-  setActiveCoursePaths(courseName, lang);
+function buildCatalog(courseName, lang = 'pt', demoMode = false) {
+  setActiveCoursePaths(courseName, lang, demoMode);
   let catalog = null;
   if (fs.existsSync(CATALOG_PATH)) {
     catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf8'));
@@ -564,12 +561,15 @@ const server = http.createServer((req, res) => {
     }
 
     if (reqPath === '/api/cursos') {
-      const cursos = listAvailableCourses();
+      const u = new URL(req.url, 'http://localhost');
+      const demo = u.searchParams.get('demo') === '1';
+      const cursos = listAvailableCourses(demo);
+      const hasDemo = listAvailableCourses(true).length > 0;
       res.writeHead(200, {
         'Content-Type': 'application/json; charset=utf-8',
         'Cache-Control': 'no-store'
       });
-      res.end(JSON.stringify({ cursos }));
+      res.end(JSON.stringify({ cursos, hasDemo }));
       return;
     }
 
@@ -577,7 +577,8 @@ const server = http.createServer((req, res) => {
       const u = new URL(req.url, 'http://localhost');
       const curso = u.searchParams.get('curso') || '';
       const lang = u.searchParams.get('lang') || 'pt';
-      const json = JSON.stringify(buildCatalog(curso, lang));
+      const demo = u.searchParams.get('demo') === '1';
+      const json = JSON.stringify(buildCatalog(curso, lang, demo));
       res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
       res.end(json);
       return;
@@ -705,7 +706,7 @@ server.listen(PORT, '0.0.0.0', () => {
   const ip = getLocalIP();
   console.log('');
   console.log('====================================================');
-  console.log('  Portal Neuropsicopedagogia (Node.js Multi-Acesso)');
+  console.log('  Study Vault / Cofre EAD (Node.js Multi-Acesso)');
   console.log('====================================================');
   console.log(`  PC (Local):   http://localhost:${PORT}`);
   console.log(`  Rede (Wi-Fi): http://${ip}:${PORT}`);

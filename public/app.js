@@ -186,9 +186,9 @@ function updateTopBarBrand(showDiscInfo) {
       iconEl.textContent = firstChar || 'N';
     }
   } else {
-    titleEl.textContent = 'Neuropsicopedagogia';
-    subEl.textContent = 'Pós-Graduação';
-    if (iconEl) iconEl.textContent = 'N';
+    titleEl.textContent = selectedCourseName || (typeof getAppBrandName === 'function' ? getAppBrandName() : 'Study Vault');
+    subEl.textContent = '';
+    if (iconEl) iconEl.textContent = (selectedCourseName || 'S').trim().charAt(0).toUpperCase() || 'S';
   }
 }
 
@@ -3927,10 +3927,11 @@ function updateDiplomaView() {
   document.querySelector('.settings-tabs .tab-btn[data-stab="diploma"]')?.classList.remove('hidden');
 }
 
-document.getElementById('input-demo-mode')?.addEventListener('change', e => {
+document.getElementById('input-demo-mode')?.addEventListener('change', async e => {
   state.theme.forceDemoMode = e.target.checked;
   saveTheme();
   updateDiplomaView();
+  await reloadCoursesAndLessons();
   if (currentDiscipline && currentVideoIndex >= 0) {
     playVideo(currentVideoIndex, false);
   }
@@ -4255,10 +4256,21 @@ function updateBrandForCourse(name) {
   }
 }
 
+async function enableDemoModeAndLoad() {
+  state.theme.forceDemoMode = true;
+  saveTheme();
+  const demoInput = document.getElementById('input-demo-mode');
+  if (demoInput) demoInput.checked = true;
+  localStorage.removeItem('portal_selected_course');
+  await reloadCoursesAndLessons();
+}
+window.enableDemoModeAndLoad = enableDemoModeAndLoad;
+
 async function reloadCoursesAndLessons() {
   try {
     const prevSet = new Set(availableCourses);
-    const resCursos = await fetch('/api/cursos', { cache: 'no-store' });
+    const demoQs = state.theme.forceDemoMode ? '?demo=1' : '';
+    const resCursos = await fetch(`/api/cursos${demoQs}`, { cache: 'no-store' });
     if (resCursos.ok) {
       const cData = await resCursos.json();
       availableCourses = Array.isArray(cData.cursos) ? cData.cursos : [];
@@ -4358,7 +4370,8 @@ async function loadCourseCatalog(courseName = '', addedSet = null) {
   renderCourseDropdown(addedSet);
   if (courseChanged) triggerAnim(document.getElementById('brand-home'), 'view-animate');
   const activeLang = window.portalI18n?.getLang?.() || 'en';
-  const qs = `?curso=${encodeURIComponent(courseName || '')}&lang=${encodeURIComponent(activeLang)}`;
+  const demoQs = state.theme.forceDemoMode ? '&demo=1' : '';
+  const qs = `?curso=${encodeURIComponent(courseName || '')}&lang=${encodeURIComponent(activeLang)}${demoQs}`;
   const [resCat, resAval, resRes, resHash] = await Promise.all([
     fetch(`/api/catalog${qs}`, { cache: 'no-store' }),
     fetch('/api/avaliacoes', { cache: 'no-store' }).catch(() => null),
@@ -4488,10 +4501,13 @@ async function init() {
   _restoringHash = true;
   applyTheme();
   try {
-    const resCursos = await fetch('/api/cursos', { cache: 'no-store' }).catch(() => null);
+    const demoQs = state.theme.forceDemoMode ? '?demo=1' : '';
+    const resCursos = await fetch(`/api/cursos${demoQs}`, { cache: 'no-store' }).catch(() => null);
+    let hasDemo = false;
     if (resCursos && resCursos.ok) {
       const cData = await resCursos.json();
       availableCourses = Array.isArray(cData.cursos) ? cData.cursos : [];
+      hasDemo = !!cData.hasDemo;
     }
     const savedCourse = localStorage.getItem('portal_selected_course');
     let initialCourse = '';
@@ -4511,7 +4527,10 @@ async function init() {
       document.getElementById('overall-stats').textContent = 'Nenhum curso encontrado';
       const grid = document.getElementById('disciplines-grid');
       if (grid) {
-        grid.innerHTML = `<div class="course-empty-banner"><strong>Nenhum curso encontrado</strong>Adicione uma pasta de curso dentro de <code>cursos/</code> para começar.<div style="margin-top:14px;"><button type="button" class="pill-btn tonal" onclick="reloadCoursesAndLessons()">↻ Recarregar cursos</button></div></div>`;
+        const demoBtnHtml = hasDemo && !state.theme.forceDemoMode
+          ? ` <button type="button" class="pill-btn filled" onclick="enableDemoModeAndLoad()">🧪 Ativar Modo Demonstração</button>`
+          : '';
+        grid.innerHTML = `<div class="course-empty-banner"><strong>Nenhum curso encontrado</strong>Adicione uma pasta de curso dentro de <code>cursos/</code> para começar.<div style="margin-top:14px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"><button type="button" class="pill-btn tonal" onclick="reloadCoursesAndLessons()">↻ Recarregar cursos</button>${demoBtnHtml}</div></div>`;
       }
       _restoringHash = false;
       return;

@@ -1,0 +1,1269 @@
+{
+  "curso": "30007265 - Neuropsicopedagogia",
+  "disciplinas": [
+    {
+      "pasta": "Ambientação",
+      "titulo": "Ambientação",
+      "periodo": "10/02/2026 - 08/12/2026",
+      "modulos": [
+        {
+          "titulo": "Boas-vindas da coordenação",
+          "aulas": [
+            {
+              "titulo": "Bloco 01 - Boas-vindas da coordenação",
+              "arquivo": "Ambiente Virtual de Aprendizagem.mp4"
+            }
+          ]
+        },
+        {
+          "titulo": "Comece por aqui",
+          "aulas": [
+            { "titulo": "Comece por aqui", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Cosmos",
+          "aulas": [
+            { "titulo": "Cosmos e principais recursos", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Acadêmico",
+          "aulas": [
+            { "titulo": "Disciplinas e Avaliação", "arquivo": "" },
+            { "titulo": "Biblioteca Virtual", "arquivo": "" },
+            { "titulo": "Estágio não obrigatório", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Mediação Pedagógica",
+          "aulas": [
+            { "titulo": "Sobre a Mediação Pedagógica", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Secretaria",
+          "aulas": [
+            { "titulo": "Envio de documentos obrigatórios", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Certificação",
+          "aulas": [
+            { "titulo": "Certificado Digital", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Conheça o TCC Optativo",
+          "aulas": [
+            { "titulo": "Conheça o TCC Optativo", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Parceria Microsoft",
+          "aulas": [
+            { "titulo": "Parceria Microsoft", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        {
+          "titulo": "Comece por aqui",
+          "arquivo": ""
+        },
+        {
+          "titulo": "Projeto Pedagógico de Curso - PPC",
+          "arquivo": ""
+        },
+        {
+          "titulo": "Guia acadêmico",
+          "arquivo": ""
+        }
+      ]
+    },
+    {
+      "pasta": "Fundamentos da Neuropsicopedagogia ética e Atuação Profissional",
+      "titulo": "Fundamentos da Neuropsicopedagogia: ética e Atuação Profissional",
+      "periodo": "11/02/2026 - 06/03/2026",
+      "professora": "Juliana Zantut Nutti",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Contextualização", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Aprendizagem na Perspectiva Neurobiológica", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - O Desenvolvimento do Sistema Nervoso", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Neurônio", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Plasticidade Cerebral", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Plasticidade e Desenvolvimento", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Contextualização", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Campos de Atuação", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Instrumentos Avaliativos", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - O Código de Ética - Objetivos e Definição", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Código de Ética - Áreas de Atuação", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Atuação, Recursos, Pesquisa e Protocolos", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Desafio Profissional",
+          "aulas": [
+            { "titulo": "Bloco 01 - Fundamentos da Neuropsicopedagogia: Ética e Atuação Profissional", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (11/02/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de resolução desafio profissional", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Neurociências e o processo de aprendizagem",
+      "titulo": "Neurociências e o processo de aprendizagem",
+      "periodo": "06/03/2026 - 29/03/2026",
+      "professora": "Michele Aparecida Cerqueira",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Introdução à Neurociência e Neuroanatomia", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Introdução à Neurociência e Neuroanatomia", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Introdução à Neurociência e Neuroanatomia", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Neurociências e a Contribuição para a Educação", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Neurociências e a Contribuição para a Educação", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Neurociências e a Contribuição para a Educação", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Princípios da Aprendizagem: Principais Teorias", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Princípios da Aprendizagem: Principais Teorias", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Princípios da Aprendizagem: Principais Teorias", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Dificuldades de Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Dificuldades de Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Dificuldades de Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Desafio profissional de Neurociências e o processo de aprendizagem",
+          "aulas": [
+            { "titulo": "Bloco 01 - Neurociências e o Processo de Aprendizagem", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (06/03/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Neurodidática",
+      "titulo": "Neurodidática",
+      "periodo": "29/03/2026 - 21/04/2026",
+      "professora": "Neide Rodriguez Barea",
+      "modulos": [
+        {
+          "titulo": "Aprendizagem em Foco",
+          "aulas": [
+            { "titulo": "Aprendizagem em Foco", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Tema 01 (Conteúdo Web)", "arquivo": "" },
+            { "titulo": "Bloco 01 - Tema 01 - Neurociência, Educação e Didática: Neurodidática", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Neurociência, Educação e Didática: Neurodidática", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Neurociência, Educação e Didática: Neurodidática", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Neurociência, Educação e Didática: Neurodidática - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Neurociência, Educação e Didática: Neurodidática - Dica da Professora", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Tema 02 (Conteúdo Web)", "arquivo": "" },
+            { "titulo": "Bloco 01 - Tema 02 - Estímulos e Desenvolvimento Cerebral", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Estímulos e Desenvolvimento Cerebral", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Estímulos e Desenvolvimento Cerebral", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Estímulos e Desenvolvimento Cerebral - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Estímulos e Desenvolvimento Cerebral - Dica da Professora", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Tema 03 (Conteúdo Web)", "arquivo": "" },
+            { "titulo": "Bloco 01 - Tema 03 - Os Recursos Tecnológicos Promovendo a Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Os Recursos Tecnológicos Promovendo a Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Os Recursos Tecnológicos Promovendo a Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Os Recursos Tecnológicos Promovendo a Aprendizagem - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Os Recursos Tecnológicos Promovendo a Aprendizagem - Dica da Professora", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Tema 04 (Conteúdo Web)", "arquivo": "" },
+            { "titulo": "Bloco 01 - Tema 04 - Desenvolvimento Psicomotor e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Desenvolvimento Psicomotor e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Desenvolvimento Psicomotor e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Desenvolvimento Psicomotor e Aprendizagem - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Desenvolvimento Psicomotor e Aprendizagem - Dica da Professora", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (29/03/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Abordagens da Neuropsicopedagogia clínica e Institucional",
+      "titulo": "Abordagens da Neuropsicopedagogia clínica e Institucional",
+      "periodo": "21/04/2026 - 14/05/2026",
+      "professora": "Michele Aparecida Cerqueira",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Fundamentos de Neuropsicopedagogia Clínica", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Fundamentos de Neuropsicopedagogia Clínica", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Fundamentos de Neuropsicopedagogia Clínica", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Avaliação e Intervenção Neuropsicopedagógica", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Avaliação e Intervenção Neuropsicopedagógica", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Avaliação e Intervenção Neuropsicopedagógica", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Fundamentos de Neuropsicopedagogia Institucional", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Fundamentos de Neuropsicopedagogia Institucional", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Fundamentos de Neuropsicopedagogia Institucional", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Avaliação e Intervenção em Neuropsicopedagogia Institucional", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Avaliação e Intervenção em Neuropsicopedagogia Institucional", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Avaliação e Intervenção em Neuropsicopedagogia Institucional", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Roteiros e vídeos para os cursos de Psicopedagogia Clínica e Institucional",
+          "aulas": [
+            { "titulo": "Bloco 01 - Roteiro: Análise das Queixas", "arquivo": "" },
+            { "titulo": "Bloco 02 - Roteiro: Anamnese", "arquivo": "" },
+            { "titulo": "Bloco 03 - Roteiro: Entrevista Operativa Centrada na Aprendizagem (EOCA)", "arquivo": "" },
+            { "titulo": "Bloco 04 - Roteiro: Parecer Profissional", "arquivo": "" },
+            { "titulo": "Bloco 05 - Roteiro: Provas para o Diagnóstico do Comportamento Operatório", "arquivo": "" },
+            { "titulo": "Bloco 06 - Roteiro: Prova de Análise e Síntese (Figuras Incompletas)", "arquivo": "" },
+            { "titulo": "Bloco 07 - Roteiro: Prova de Identificação de Figuras Sobrepostas", "arquivo": "" },
+            { "titulo": "Bloco 08 - Roteiro: Exploração da Agnosia Visual (Desenhos de Dificuldade Crescente)", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Desafio profissional de Abordagens da Neuropsicopedagogia clínica e Institucional",
+          "aulas": [
+            { "titulo": "Bloco 01 - Demonstração Prática - Abordagens da Neuropsicopedagogia Clínica e Institucional", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (21/04/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Fundamental", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Resolução desafio profissional", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 01", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 02", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 03", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 04", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 05", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 06", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 07", "arquivo": "" },
+        { "titulo": "Slides - Roteiro 08", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Psicologia do desenvolvimento e da aprendizagem",
+      "titulo": "Psicologia do desenvolvimento e da aprendizagem",
+      "periodo": "14/05/2026 - 06/06/2026",
+      "professora": "Neide Rodriguez Barea",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Desenvolvimento da Criança de Zero a Dez Anos", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Desenvolvimento da Criança de Zero a Dez Anos", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Desenvolvimento da Criança de Zero a Dez Anos", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - O Desenvolvimento do Pré-Adolescente e do Adolescente", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - O Desenvolvimento do Pré-Adolescente e do Adolescente", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - O Desenvolvimento do Pré-Adolescente e do Adolescente", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Teorias Psicológicas da Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Teorias Psicológicas da Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Teorias Psicológicas da Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04", "arquivo": "" },
+            { "titulo": "Bloco 05", "arquivo": "" },
+            { "titulo": "Podcast 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01", "arquivo": "" },
+            { "titulo": "Bloco 02", "arquivo": "" },
+            { "titulo": "Bloco 03", "arquivo": "" },
+            { "titulo": "Bloco 04", "arquivo": "" },
+            { "titulo": "Bloco 05", "arquivo": "" },
+            { "titulo": "Podcast 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Intervenção precoce",
+          "aulas": [
+            { "titulo": "Bloco 01 - Acolhimento da Criança e da Família", "arquivo": "" },
+            { "titulo": "Bloco 02 - Estimular o Brincar", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tapete Sensorial", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Desafio profissional de Psicologia do desenvolvimento e da aprendizagem",
+          "aulas": [
+            { "titulo": "Bloco 01 - Demonstração Prática - Psicologia do Desenvolvimento e da Aprendizagem", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (14/05/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Aquisição da linguagem e escrita",
+      "titulo": "Aquisição da linguagem e escrita",
+      "periodo": "06/06/2026 - 29/06/2026",
+      "professora": "Tamires Pereira Duarte",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Aquisição da Linguagem e Pensamento", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Aquisição da Linguagem e Pensamento", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Aquisição da Linguagem e Pensamento", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Linguagem Oral e Escrita: Neurociência a Favor do Conhecimento", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Linguagem Oral e Escrita: Neurociência a Favor do Conhecimento", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Linguagem Oral e Escrita: Neurociência a Favor do Conhecimento", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Alfabetização em Foco: da Teoria à Prática", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Alfabetização em Foco: da Teoria à Prática", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Alfabetização em Foco: da Teoria à Prática", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Aquisição da Escrita: Dificuldades e Distúrbios", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Aquisição da Escrita: Dificuldades e Distúrbios", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Aquisição da Escrita: Dificuldades e Distúrbios", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Saiba Mais na Prática",
+          "aulas": [
+            { "titulo": "Saiba Mais na Prática", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Desafio Profissional de Aquisição da Linguagem e Escrita",
+          "aulas": [
+            { "titulo": "Bloco 01 - Desafio Profissional - Aquisição da Linguagem e Escrita", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (06/06/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Desenvolvimento do pensamento lógico-matemático",
+      "titulo": "Desenvolvimento do pensamento lógico-matemático",
+      "periodo": "29/06/2026 - 22/07/2026",
+      "professora": "Ana Cecilia Moz Alves",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Tipos de Pensamento nas Habilidades Matemáticas", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Tipos de Pensamento nas Habilidades Matemáticas", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Tipos de Pensamento nas Habilidades Matemáticas", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Teorias Contemporâneas e o Pensamento Lógico-Matemático", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Teorias Contemporâneas e o Pensamento Lógico-Matemático", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Teorias Contemporâneas e o Pensamento Lógico-Matemático", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Dificuldades de Aprendizagem e Habilidades Matemáticas", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Dificuldades de Aprendizagem e Habilidades Matemáticas", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Dificuldades de Aprendizagem e Habilidades Matemáticas", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - A Formação do Professor de Matemática", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - A Formação do Professor de Matemática", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - A Formação do Professor de Matemática", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Estratégias para o Ensino de Matemática",
+          "aulas": [
+            { "titulo": "Bloco 01 - Jogos e Práticas na Educação Infantil", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" },
+            { "titulo": "Bloco 02 - Jogos e Práticas no Ensino Fundamental", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Saiba mais na Prática",
+          "aulas": [
+            { "titulo": "Saiba mais na Prática", "arquivo": "" },
+            { "titulo": "Bloco 03 - Jogos e Práticas no Ensino Médio", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Desafio profissional de Desenvolvimento do pensamento lógico-matemático",
+          "aulas": [
+            { "titulo": "Bloco 01 - Desafio Profissional - Desenvolvimento do Pensamento Lógico-Matemático", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (29/06/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Problemas e distúrbios de aprendizagem",
+      "titulo": "Problemas e distúrbios de aprendizagem",
+      "periodo": "22/07/2026 - 14/08/2026",
+      "professora": "Michele Aparecida Cerqueira",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - A Visão do Professor", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Ações para o Trabalho em Sala de Aula", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - TEAP Verbal e Não Verbal", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - A Dislexia Além da Escola", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - A Disortografia e a Intervenção Psicopedagógica", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Problemas que Afetam a Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Matemática: da Resistência às Dificuldades de Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - A Discalculia nas Diferentes Fases da Vida", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Discalculia e Neurociência", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Transtornos da Comunicação", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Transtorno do Espectro Autista (TEA)", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Transtorno do Déficit de Atenção e Hiperatividade (TDAH)", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Aulas Práticas - Problemas e distúrbios de aprendizagem",
+          "aulas": [
+            { "titulo": "Bloco 01 - Demonstração Prática - Problemas e Distúrbios de Aprendizagem - TEA", "arquivo": "" },
+            { "titulo": "Bloco 02 - Demonstração Prática - Problemas e Distúrbios de Aprendizagem - Habilidades Sociais", "arquivo": "" },
+            { "titulo": "Bloco 03 - Demonstração Prática - Problemas e Distúrbios de Aprendizagem - Habilidades Comportamentais", "arquivo": "" },
+            { "titulo": "Bloco 04 - Demonstração Prática - Problemas e Distúrbios de Aprendizagem - Habilidades de Comunicação", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Desafio profissional de Problemas e distúrbios de aprendizagem",
+          "aulas": [
+            { "titulo": "Bloco 01 - Demonstração Prática - Problemas e Distúrbios de Aprendizagem", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (22/07/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Slides - Aulas Práticas - Problemas e distúrbios de aprendizagem", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Funções cognitivas no processo de aprendizagem",
+      "titulo": "Funções cognitivas no processo de aprendizagem",
+      "periodo": "14/08/2026 - 06/09/2026",
+      "professora": "Tamires Araujo Zanão",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Introdução às Funções Cognitivas e Unidades de Luria", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Introdução às Funções Cognitivas e Unidades de Luria", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Introdução às Funções Cognitivas e Unidades de Luria", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Percepção, Atenção, Linguagem, Memória e Funções Executivas", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Percepção, Atenção, Linguagem, Memória e Funções Executivas", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Percepção, Atenção, Linguagem, Memória e Funções Executivas", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dica do Professor", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Transtornos Relacionados às Funções Cognitivas", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Transtornos Relacionados às Funções Cognitivas", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Transtornos Relacionados às Funções Cognitivas", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Transtornos de Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Transtornos de Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Transtornos de Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria e Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (14/08/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Psicomotricidade e desenvolvimento motor",
+      "titulo": "Psicomotricidade e desenvolvimento motor",
+      "periodo": "06/09/2026 - 29/09/2026",
+      "professora": "Dirceu Costa Junior",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Psicomotricidade, Desenvolvimento Cognitivo e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Psicomotricidade, Desenvolvimento Cognitivo e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Psicomotricidade, Desenvolvimento Cognitivo e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - O Movimento Humano", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - O Movimento Humano", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - O Movimento Humano", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Habilidades Psicomotoras - Observação e Diagnóstico", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Habilidades Psicomotoras - Observação e Diagnóstico", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Habilidades Psicomotoras - Observação e Diagnóstico", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Principais Distúrbios e Possibilidades na Prevenção e Educação", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Principais Distúrbios e Possibilidades na Prevenção e Educação", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Principais Distúrbios e Possibilidades na Prevenção e Educação", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Estímulos à coordenação motora",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Prática", "arquivo": "" },
+            { "titulo": "Bloco 02 - Coordenação Motora Fina", "arquivo": "" },
+            { "titulo": "Bloco 03 - Coordenação Motora Global e Esquema Corporal", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (06/09/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Bases morfológicas e funcionais do sistema nervoso",
+      "titulo": "Bases morfológicas e funcionais do sistema nervoso",
+      "periodo": "29/09/2026 - 22/10/2026",
+      "professora": "Priscila Camile Barion",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Aspectos Microscópicos do Sistema Nervoso: o Neurônio", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Aspectos Microscópicos do Sistema Nervoso: o Neurônio", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Aspectos Microscópicos do Sistema Nervoso: o Neurônio", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Aspectos Microscópicos do Sistema Nervoso: o Neurônio - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Aspectos Microscópicos do Sistema Nervoso: o Neurônio - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Sistema Nervoso: Aspectos Macroscópicos", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Sistema Nervoso: Aspectos Macroscópicos", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Sistema Nervoso: Aspectos Macroscópicos", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Sistema Nervoso: Aspectos Macroscópicos - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Sistema Nervoso: Aspectos Macroscópicos - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Lobos do Cérebro", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Lobos do Cérebro", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Lobos do Cérebro", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Lobos do Cérebro - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Lobos do Cérebro - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Estruturas Cerebrais e Funções Cognitivas", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Estruturas Cerebrais e Funções Cognitivas", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Estruturas Cerebrais e Funções Cognitivas", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Estruturas Cerebrais e Funções Cognitivas - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Estruturas Cerebrais e Funções Cognitivas - Dicas do(a) Professor(a)", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Saiba mais na Prática",
+          "aulas": [
+            { "titulo": "Bloco 01 - Navegação no Atlas de Neuroanatomofisiologia", "arquivo": "" },
+            { "titulo": "Saiba Mais na Prática", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração prática",
+          "aulas": [
+            { "titulo": "Bloco 01 - Demonstração Prática - Anatomia e Bases Funcionais do Sistema Nervoso", "arquivo": "" },
+            { "titulo": "Bloco 02 - Demonstração Prática - Anatomia e Bases Funcionais do Sistema Nervoso", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Demonstração Prática - Desafio profissional de Bases morfológicas e funcionais do sistema nervoso",
+          "aulas": [
+            { "titulo": "Bloco 01 - Demonstração Prática - Desafio Profissional", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (29/09/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Aprendizagem em Foco", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Neuropsicofarmacologia",
+      "titulo": "Neuropsicofarmacologia",
+      "periodo": "22/10/2026 - 14/11/2026",
+      "professora": "Giulia De Andrade Mari",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Introdução à Neuropsicofarmacologia", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Introdução à Neuropsicofarmacologia", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Introdução à Neuropsicofarmacologia", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Introdução à Neuropsicofarmacologia - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Introdução à Neuropsicofarmacologia - Consolidando o Aprendizado", "arquivo": "" },
+            { "titulo": "Podcast 01 - Tema 01", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Fármacos Utilizados no Tratamento de Transtornos Neurológicos e Psiquiátricos que Afetam a Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Fármacos Utilizados no Tratamento de Transtornos Neurológicos e Psiquiátricos que Afetam a Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Fármacos Utilizados no Tratamento de Transtornos Neurológicos e Psiquiátricos que Afetam a Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Fármacos Utilizados no Tratamento de Transtornos Neurológicos e Psiquiátricos que Afetam a Aprendizagem - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Fármacos Utilizados no Tratamento de Transtornos Neurológicos e Psiquiátricos que Afetam a Aprendizagem - Consolidando o Aprendizado", "arquivo": "" },
+            { "titulo": "Podcast 02 - Tema 02", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Efeitos dos Psicofármacos no Comportamento, Cognição e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Efeitos dos Psicofármacos no Comportamento, Cognição e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Efeitos dos Psicofármacos no Comportamento, Cognição e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Efeitos dos Psicofármacos no Comportamento, Cognição e Aprendizagem", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Efeitos dos Psicofármacos no Comportamento, Cognição e Aprendizagem", "arquivo": "" },
+            { "titulo": "Podcast 03 - Tema 03", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Intervenção Neuropsicopedagógica Considerando os Aspectos Neurofarmacológicos do Estudante", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Intervenção Neuropsicopedagógica Considerando os Aspectos Neurofarmacológicos do Estudante", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Intervenção Neuropsicopedagógica Considerando os Aspectos Neurofarmacológicos do Estudante", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Intervenção Neuropsicopedagógica Considerando os Aspectos Neurofarmacológicos do Estudante - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Intervenção Neuropsicopedagógica Considerando os Aspectos Neurofarmacológicos do Estudante - Consolidando o Aprendizado", "arquivo": "" },
+            { "titulo": "Podcast 04 - Tema 04", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Saiba Mais na Prática",
+          "aulas": [
+            { "titulo": "Saiba Mais na Prática", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Desafio Profissional",
+          "aulas": [
+            { "titulo": "Bloco 01 - Desafio Profissional de Neuropsicofarmacologia", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (22/10/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Leitura Digital", "arquivo": "" },
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "Podcast Tema 01 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 02 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 03 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Podcast Tema 04 - Audiodescrição", "arquivo": "" },
+        { "titulo": "Desafio Profissional", "arquivo": "" },
+        { "titulo": "Proposta de Resolução", "arquivo": "" },
+        { "titulo": "Slides - Desafio Profissional", "arquivo": "" }
+      ]
+    },
+    {
+      "pasta": "Inteligência Artificial - Conceitos, Ferramentas e Aplicações",
+      "titulo": "Inteligência Artificial: Conceitos, Ferramentas e Aplicações",
+      "periodo": "14/11/2026 - 07/12/2026",
+      "professora": "Henrique Eduardo Souza",
+      "modulos": [
+        {
+          "titulo": "Apresentação da Disciplina",
+          "aulas": [
+            { "titulo": "Bloco 01 - Apresentação da Disciplina", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 01",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 01 - Introdução à Inteligência Artificial", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 01 - Introdução à Inteligência Artificial", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 01 - Introdução à Inteligência Artificial", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 01 - Introdução à Inteligência Artificial - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 01 - Introdução à Inteligência Artificial - Consolidando o Aprendizado", "arquivo": "" },
+            { "titulo": "Bloco 06 - Tema 01 - Explorando os Conceitos Fundamentais e o Histórico da IA", "arquivo": "" },
+            { "titulo": "Bloco 07 - Tema 01 - Evolução da IA, Desde Suas Origens até os Dias Atuais", "arquivo": "" },
+            { "titulo": "Bloco 08 - Tema 01 - Explorando as Aplicações Avançadas de IA", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 02",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 02 - Tipos, Ferramentas e Plataformas de IA", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 02 - Tipos, Ferramentas e Plataformas de IA", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 02 - Tipos, Ferramentas e Plataformas de IA", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 02 - Tipos, Ferramentas e Plataformas de IA - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 02 - Tipos, Ferramentas e Plataformas de IA - Consolidando o Aprendizado", "arquivo": "" },
+            { "titulo": "Bloco 06 - Tema 02 - Transformadores da Tecnologia Moderna, o Machine Learning, ou Aprendizado de Máquina", "arquivo": "" },
+            { "titulo": "Bloco 07 - Tema 02 - Redes Convolucionais", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 03",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 03 - Implementação de Soluções de IA", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 03 - Implementação de Soluções de IA", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 03 - Implementação de Soluções de IA", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 03 - Implementação de Soluções de IA - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 03 - Implementação de Soluções de IA - Consolidando o Aprendizado", "arquivo": "" },
+            { "titulo": "Bloco 06 - Tema 03 - Dados e Inteligência Artificial", "arquivo": "" },
+            { "titulo": "Bloco 07 - Tema 03 - Treinamento de um Modelo de IA", "arquivo": "" },
+            { "titulo": "Bloco 08 - Tema 03 - Implantação e Monitoramento de IA", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 04",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 04 - Futuro e Desafios da IA", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 04 - Futuro e Desafios da IA", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 04 - Futuro e Desafios da IA", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 04 - Futuro e Desafios da IA - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 04 - Futuro e Desafios da IA - Consolidando o Aprendizado", "arquivo": "" },
+            { "titulo": "Bloco 06 - Futuro e Desafios da IA", "arquivo": "" },
+            { "titulo": "Bloco 07 - Impacto da IA na Sociedade", "arquivo": "" },
+            { "titulo": "Bloco 08 - Ascensão da Inteligência Artificial", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Tema 05",
+          "aulas": [
+            { "titulo": "Bloco 01 - Tema 05 - Como Usar IA no Seu Dia a Dia", "arquivo": "" },
+            { "titulo": "Bloco 02 - Tema 05 - Como Usar IA no Seu Dia a Dia", "arquivo": "" },
+            { "titulo": "Bloco 03 - Tema 05 - Como Usar IA no Seu Dia a Dia", "arquivo": "" },
+            { "titulo": "Bloco 04 - Tema 05 - Como Usar IA no Seu Dia a Dia - Teoria em Prática", "arquivo": "" },
+            { "titulo": "Bloco 05 - Tema 05 - Como Usar IA no Seu Dia a Dia - Consolidando o Aprendizado", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Saiba Mais na Prática",
+          "aulas": [
+            { "titulo": "Bloco 01 - Videocast - Inteligência Artificial", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Aulas Práticas",
+          "aulas": [
+            { "titulo": "Bloco 01 - Videocast", "arquivo": "" },
+            { "titulo": "Bloco 02 - Videocast", "arquivo": "" },
+            { "titulo": "Bloco 03 - Videocast", "arquivo": "" },
+            { "titulo": "Bloco 04 - Videocast", "arquivo": "" },
+            { "titulo": "Bloco 05 - Videocast", "arquivo": "" }
+          ]
+        },
+        {
+          "titulo": "Avaliação",
+          "aulas": [
+            { "titulo": "Avaliação Virtual (14/11/2026 a 07/12/2026)", "arquivo": "" }
+          ]
+        }
+      ],
+      "pdfs": [
+        { "titulo": "Slides 01", "arquivo": "" },
+        { "titulo": "Slides 02", "arquivo": "" },
+        { "titulo": "Slides 03", "arquivo": "" },
+        { "titulo": "Slides 04", "arquivo": "" },
+        { "titulo": "E-book", "arquivo": "" },
+        { "titulo": "Ebook - Aula Prática", "arquivo": "" },
+        { "titulo": "Slide Aula Prática 01", "arquivo": "" },
+        { "titulo": "Slide Aula Prática 02", "arquivo": "" },
+        { "titulo": "Slide Aula Prática 03", "arquivo": "" },
+        { "titulo": "Slide Aula Prática 04", "arquivo": "" },
+        { "titulo": "Slide Aula Prática 05", "arquivo": "" }
+      ]
+    }
+  ]
+}
