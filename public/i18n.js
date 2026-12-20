@@ -51,6 +51,15 @@
     '📖 Modo Demonstração (sem mídia local) — dê': '📖 Demo Mode (no local media) — press',
     'ou clique na': 'or click on',
     'para simular.': 'to simulate.',
+    '⇅ Ordem': '⇅ Order',
+    'Ordem de exibição das categorias:': 'Category display order:',
+    'Matéria': 'Discipline',
+    'Matérias': 'Disciplines',
+    'Professor(a)': 'Professor',
+    'Professores': 'Professors',
+    'Aulas e Podcasts': 'Lessons & Podcasts',
+    'Provas': 'Exams',
+    'Transcrições': 'Transcripts',
     'Atualização automática da pasta cursos': 'Auto-watch courses folder',
     'Intervalo de verificação (segundos)': 'Check interval (seconds)',
     'Certificado / Diploma': 'Certificate / Diploma',
@@ -222,6 +231,15 @@
     '📖 Modo Demonstração (sem mídia local) — dê': '📖 Modo Demostración (sin archivos locales) — pulsa',
     'ou clique na': 'o haz clic en',
     'para simular.': 'para simular.',
+    '⇅ Ordem': '⇅ Orden',
+    'Ordem de exibição das categorias:': 'Orden de visualización de categorías:',
+    'Matéria': 'Materia',
+    'Matérias': 'Materias',
+    'Professor(a)': 'Profesor(a)',
+    'Professores': 'Profesores',
+    'Aulas e Podcasts': 'Clases y Podcasts',
+    'Provas': 'Exámenes',
+    'Transcrições': 'Transcripciones',
     'Atualização automática da pasta cursos': 'Actualización automática de la carpeta cursos',
     'Intervalo de verificação (segundos)': 'Intervalo de verificación (segundos)',
     'Certificado / Diploma': 'Certificado / Diploma',
@@ -442,6 +460,36 @@
       if (currentLang === 'en') return `${mPodDemo[1]} • Demo Mode (no local audio)`;
       if (currentLang === 'es') return `${mPodDemo[1]} • Modo Demostración (sin audio local)`;
     }
+    const mSearchCat = key.match(/^(Todos|Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)\s*\((\d+)\)$/i);
+    if (mSearchCat) {
+      const catKey = mSearchCat[1].toLowerCase();
+      const cnt = mSearchCat[2];
+      if (currentLang === 'en') {
+        const map = { todos: 'All', matérias: 'Disciplines', professores: 'Professors', 'aulas e podcasts': 'Lessons & Podcasts', provas: 'Exams', transcrições: 'Transcripts' };
+        return `${map[catKey] || mSearchCat[1]} (${cnt})`;
+      }
+      if (currentLang === 'es') {
+        const map = { todos: 'Todos', matérias: 'Materias', professores: 'Profesores', 'aulas e podcasts': 'Clases y Podcasts', provas: 'Exámenes', transcrições: 'Transcripciones' };
+        return `${map[catKey] || mSearchCat[1]} (${cnt})`;
+      }
+    }
+    const mSearchOrd = key.match(/^(\d+)\.\s*(Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)$/i);
+    if (mSearchOrd) {
+      const catKey = mSearchOrd[2].toLowerCase();
+      if (currentLang === 'en') {
+        const map = { matérias: 'Disciplines', professores: 'Professors', 'aulas e podcasts': 'Lessons & Podcasts', provas: 'Exams', transcrições: 'Transcripts' };
+        return `${mSearchOrd[1]}. ${map[catKey] || mSearchOrd[2]}`;
+      }
+      if (currentLang === 'es') {
+        const map = { matérias: 'Materias', professores: 'Profesores', 'aulas e podcasts': 'Clases y Podcasts', provas: 'Exámenes', transcrições: 'Transcripciones' };
+        return `${mSearchOrd[1]}. ${map[catKey] || mSearchOrd[2]}`;
+      }
+    }
+    const mTransBadge = key.match(/^Transcrição\s*•\s*(.+)$/i);
+    if (mTransBadge) {
+      if (currentLang === 'en') return `Transcript • ${mTransBadge[1]}`;
+      if (currentLang === 'es') return `Transcripción • ${mTransBadge[1]}`;
+    }
     return ptStr;
   }
 
@@ -458,7 +506,10 @@
       || /^\d+\/\d+\s+respondidas\s*\(\d+%\)$/i.test(s)
       || /^(?:⏱\s*)?Tempo total:\s*.+$/i.test(s)
       || /^Velocidade:\s*.+$/i.test(s)
-      || /^.+?\s*•\s*Modo Demonstração \(sem áudio local\)$/.test(s);
+      || /^.+?\s*•\s*Modo Demonstração \(sem áudio local\)$/.test(s)
+      || /^(Todos|Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)\s*\(\d+\)$/i.test(s)
+      || /^\d+\.\s*(Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)$/i.test(s)
+      || /^Transcrição\s*•\s*.+$/i.test(s);
   }
 
   function translateNode(root) {
@@ -516,6 +567,12 @@
     {
       date: '20/12/2026',
       items: [
+        {
+          time: '17:50',
+          pt: '<strong>Tradução 100% na Busca Global (PT / EN / ES)</strong> — abas de categoria (<em>Todos, Matérias, Professores, Aulas e Podcasts, Provas, Transcrições</em>), botão <em>⇅ Ordem</em>, painel de ordenação e badges traduzidos.',
+          en: '<strong>100% Translated Global Search (PT / EN / ES)</strong> — category tabs (<em>All, Disciplines, Professors, Lessons &amp; Podcasts, Exams, Transcripts</em>), <em>⇅ Order</em> button, order panel, and result badges.',
+          es: '<strong>Búsqueda Global 100% traducida (PT / EN / ES)</strong> — pestañas de categoría (<em>Todos, Materias, Profesores, Clases y Podcasts, Exámenes, Transcripciones</em>), botón <em>⇅ Orden</em>, panel de orden y etiquetas.'
+        },
         {
           time: '17:45',
           pt: '<strong>Tradução do aviso de simulação no Modo Demo</strong> — texto de dica do player simulado traduzido em PT, EN e ES.',
