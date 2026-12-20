@@ -433,7 +433,30 @@ function buildCatalog(courseName, lang = 'pt', demoMode = false) {
         const resumosMem = fs.existsSync(RESUMOS_PATH) ? JSON.parse(fs.readFileSync(RESUMOS_PATH, 'utf8')) : {};
         const prefix = d.pasta + '/';
         const modulos = Array.isArray(d.modulos) ? d.modulos : [];
-        const keys = Object.keys(resumosMem).filter(k => k.startsWith(prefix)).sort();
+        const getDemoModuleOrder = (modName) => {
+          if (!modName || modName === 'Geral') return '0000';
+          const targetKey = normalizeModKey(modName);
+          const idx = modulos.findIndex(m => normalizeModKey(m.titulo) === targetKey);
+          if (idx >= 0) return String(idx + 1).padStart(4, '0');
+          if (/Apresenta/i.test(modName)) return '0001';
+          if (/^Tema\s+\d+/i.test(modName)) return '0500_' + naturalSortKey(modName);
+          return '0900_' + naturalSortKey(modName);
+        };
+        const keys = Object.keys(resumosMem).filter(k => k.startsWith(prefix)).sort((a, b) => {
+          const pa = a.slice(prefix.length).split('/');
+          const pb = b.slice(prefix.length).split('/');
+          const fa = pa.pop();
+          const fb = pb.pop();
+          const ma = pa.length ? pa.join(' / ') : 'Geral';
+          const mb = pb.length ? pb.join(' / ') : 'Geral';
+          const oa = getDemoModuleOrder(ma);
+          const ob = getDemoModuleOrder(mb);
+          if (oa !== ob) return oa.localeCompare(ob);
+          const ea = path.extname(fa).toLowerCase() === '.mp3' ? 1 : 0;
+          const eb = path.extname(fb).toLowerCase() === '.mp3' ? 1 : 0;
+          if (ea !== eb) return ea - eb;
+          return naturalSortKey(fa).localeCompare(naturalSortKey(fb));
+        });
         const modVideoCounts = {};
         const modPodCounts = {};
         let pIdx = 0;
