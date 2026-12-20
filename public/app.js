@@ -490,11 +490,12 @@ function renderPdfs() {
       btn.style.border = 'none';
       btn.style.cursor = 'pointer';
       btn.style.textAlign = 'left';
+      const sizeTxt = (!state.theme.forceDemoMode && pdf.tamanho && pdf.hasMedia !== false) ? ` (${formatSize(pdf.tamanho)})` : '';
       btn.innerHTML = `
         <div class="pdf-icon">QUIZ</div>
         <div>
           <div class="pdf-title">${pdf.titulo}</div>
-          <div class="pdf-size">Abrir Quiz / PDF (${formatSize(pdf.tamanho)})</div>
+          <div class="pdf-size">Abrir Quiz / PDF${sizeTxt}</div>
         </div>
       `;
       btn.addEventListener('click', () => openQuizModal(pdf));
@@ -3928,12 +3929,23 @@ function updateDiplomaView() {
 }
 
 document.getElementById('input-demo-mode')?.addEventListener('change', async e => {
+  const prevDiscKey = currentDiscipline?.pasta || currentDiscipline?.titulo || '';
+  const prevVidIdx = currentVideoIndex;
+  const wasInDisc = !document.getElementById('view-discipline')?.classList.contains('hidden');
   state.theme.forceDemoMode = e.target.checked;
   saveTheme();
   updateDiplomaView();
   await reloadCoursesAndLessons();
-  if (currentDiscipline && currentVideoIndex >= 0) {
-    playVideo(currentVideoIndex, false);
+  if (wasInDisc && prevDiscKey && catalog?.disciplinas?.length) {
+    const refreshedDisc = catalog.disciplinas.find(d => d.pasta === prevDiscKey || d.titulo === prevDiscKey);
+    if (refreshedDisc) {
+      currentDiscipline = refreshedDisc;
+      renderVideoList();
+      renderPdfs();
+      if (prevVidIdx >= 0 && prevVidIdx < (refreshedDisc.videos || []).length) {
+        playVideo(prevVidIdx, false);
+      }
+    }
   }
 });
 
@@ -4271,9 +4283,37 @@ async function reloadCoursesAndLessons() {
     const prevSet = new Set(availableCourses);
     const demoQs = state.theme.forceDemoMode ? '?demo=1' : '';
     const resCursos = await fetch(`/api/cursos${demoQs}`, { cache: 'no-store' });
+    let hasDemo = false;
     if (resCursos.ok) {
       const cData = await resCursos.json();
       availableCourses = Array.isArray(cData.cursos) ? cData.cursos : [];
+      hasDemo = !!cData.hasDemo;
+    }
+    if (!availableCourses.length) {
+      player.pause();
+      player.removeAttribute('src');
+      audioPlayer.pause();
+      audioPlayer.removeAttribute('src');
+      if (!document.getElementById('view-discipline')?.classList.contains('hidden')) {
+        goHome(true);
+      }
+      selectedCourseName = '';
+      currentDiscipline = null;
+      currentVideoIndex = -1;
+      catalog = { curso: '', certificado: null, disciplinas: [] };
+      updateBrandForCourse('');
+      renderCourseDropdown();
+      document.getElementById('overall-stats').textContent = 'Nenhum curso encontrado';
+      const grid = document.getElementById('disciplines-grid');
+      if (grid) {
+        const demoBtnHtml = hasDemo && !state.theme.forceDemoMode
+          ? ` <button type="button" class="pill-btn filled" onclick="enableDemoModeAndLoad()">🧪 Ativar Modo Demonstração</button>`
+          : '';
+        grid.classList.remove('hidden');
+        grid.innerHTML = `<div class="course-empty-banner"><strong>Nenhum curso encontrado</strong>Adicione uma pasta de curso dentro de <code>cursos/</code> para começar.<div style="margin-top:14px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"><button type="button" class="pill-btn tonal" onclick="reloadCoursesAndLessons()">↻ Recarregar cursos</button>${demoBtnHtml}</div></div>`;
+      }
+      syncRouteHash();
+      return;
     }
     const addedSet = new Set(availableCourses.filter(c => !prevSet.has(c)));
     const keep = selectedCourseName || localStorage.getItem('portal_selected_course') || '';
