@@ -511,6 +511,12 @@
       date: '20/12/2026',
       items: [
         {
+          time: '16:55',
+          pt: '<strong>Ordenação pela Ementa no Modo Demonstração</strong> — módulos no Modo Demo agora seguem exatamente a ordem definida na Ementa (<code>d.modulos</code>) em vez de ordem alfabética.',
+          en: '<strong>Syllabus-order modules in Demo Mode</strong> — Demo Mode modules now follow the exact syllabus order (<code>d.modulos</code>) instead of alphabetical sorting.',
+          es: '<strong>Orden por temario en Modo Demostración</strong> — los módulos en Modo Demo ahora siguen el orden exacto del temario (<code>d.modulos</code>) en lugar de orden alfabético.'
+        },
+        {
           time: '08:50',
           pt: '<strong>Reprodução simulada interativa no Modo Demonstração</strong> — barra de progresso, tempo, legendas CC, destaque palavra por palavra na transcrição e clique para pular funcionam ao vivo em vídeos e podcasts mesmo sem mídia local.',
           en: '<strong>Interactive simulated playback in Demo Mode</strong> — seek bar, timer, live CC captions, word-by-word transcript highlighting, and click-to-seek now work on videos and podcasts even without local media.',
