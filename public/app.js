@@ -157,7 +157,7 @@ function applyTheme() {
   const autoWatchInput = document.getElementById('input-auto-watch-courses');
   if (autoWatchInput) autoWatchInput.checked = state.theme.autoWatchCourses !== false;
   const autoWatchIntInput = document.getElementById('input-auto-watch-interval');
-  if (autoWatchIntInput) autoWatchIntInput.value = Math.max(1, Number(state.theme.autoWatchIntervalSec) || 1);
+  if (autoWatchIntInput) autoWatchIntInput.value = state.theme.autoWatchCourses === false ? 0 : Math.max(1, Number(state.theme.autoWatchIntervalSec) || 1);
   const autoWatchRow = document.getElementById('auto-watch-interval-row');
   if (autoWatchRow) autoWatchRow.style.opacity = state.theme.autoWatchCourses !== false ? '1' : '0.45';
   const hashInput = document.getElementById('input-match-by-hash');
@@ -326,7 +326,7 @@ function openDiscipline(disc, fromPopState = false) {
   const autoWatchInput = document.getElementById('input-auto-watch-courses');
   if (autoWatchInput) autoWatchInput.checked = state.theme.autoWatchCourses !== false;
   const autoWatchIntInput = document.getElementById('input-auto-watch-interval');
-  if (autoWatchIntInput) autoWatchIntInput.value = Math.max(1, Number(state.theme.autoWatchIntervalSec) || 1);
+  if (autoWatchIntInput) autoWatchIntInput.value = state.theme.autoWatchCourses === false ? 0 : Math.max(1, Number(state.theme.autoWatchIntervalSec) || 1);
   const autoWatchRow = document.getElementById('auto-watch-interval-row');
   if (autoWatchRow) autoWatchRow.style.opacity = state.theme.autoWatchCourses !== false ? '1' : '0.45';
   const hashInput = document.getElementById('input-match-by-hash');
@@ -3985,6 +3985,14 @@ function startCourseAutoWatcher() {
 
 document.getElementById('input-auto-watch-courses')?.addEventListener('change', e => {
   state.theme.autoWatchCourses = e.target.checked;
+  const intInp = document.getElementById('input-auto-watch-interval');
+  if (e.target.checked) {
+    const cur = Math.max(1, parseInt(state.theme.autoWatchIntervalSec, 10) || 1);
+    state.theme.autoWatchIntervalSec = cur;
+    if (intInp) intInp.value = cur;
+  } else {
+    if (intInp) intInp.value = 0;
+  }
   saveTheme();
   const row = document.getElementById('auto-watch-interval-row');
   if (row) row.style.opacity = e.target.checked ? '1' : '0.45';
@@ -3992,9 +4000,21 @@ document.getElementById('input-auto-watch-courses')?.addEventListener('change', 
 });
 
 document.getElementById('input-auto-watch-interval')?.addEventListener('change', e => {
-  const val = Math.max(1, Math.min(3600, parseInt(e.target.value, 10) || 1));
+  const parsed = parseInt(e.target.value, 10);
+  const val = isNaN(parsed) ? 1 : Math.max(0, Math.min(3600, parsed));
   e.target.value = val;
-  state.theme.autoWatchIntervalSec = val;
+  const toggleInp = document.getElementById('input-auto-watch-courses');
+  const row = document.getElementById('auto-watch-interval-row');
+  if (val === 0) {
+    state.theme.autoWatchCourses = false;
+    if (toggleInp) toggleInp.checked = false;
+    if (row) row.style.opacity = '0.45';
+  } else {
+    state.theme.autoWatchCourses = true;
+    state.theme.autoWatchIntervalSec = val;
+    if (toggleInp) toggleInp.checked = true;
+    if (row) row.style.opacity = '1';
+  }
   saveTheme();
   startCourseAutoWatcher();
 });
