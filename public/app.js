@@ -3119,9 +3119,9 @@ function renderQuizStep() {
           .q { font-weight: 600; font-size: 13px; margin-bottom: 6px; text-align: justify; }
           .meta { font-size: 12px; color: #333; }
         </style></head><body>
-        <h1>Gabarito — ${esc(currentDiscipline?.titulo)}</h1>
-        <div class="sub">Neuropsicopedagogia • Pós-Graduação</div>
-        <div class="score">Resultado Final: ${acertos} / ${questoes.length} (${pct}%) • Tempo total: ${totalTimeStr}</div>
+        <h1>${window.portalI18n ? window.portalI18n.t('Gabarito') : 'Gabarito'} — ${esc(currentDiscipline?.titulo)}</h1>
+        <div class="sub">${esc(selectedCourseName || (typeof getAppBrandName === 'function' ? getAppBrandName() : 'Study Vault'))}</div>
+        <div class="score">${window.portalI18n ? window.portalI18n.t('Resultado Final') : 'Resultado Final'}: ${acertos} / ${questoes.length} (${pct}%) • ${window.portalI18n ? window.portalI18n.t('Tempo total:') : 'Tempo total:'} ${totalTimeStr}</div>
         ${itemsHtml}
       </body></html>`;
     };
@@ -3182,7 +3182,7 @@ function renderQuizStep() {
       y += 34;
       ctx.fillStyle = '#555555';
       ctx.font = '16px system-ui, sans-serif';
-      ctx.fillText('Neuropsicopedagogia • Pós-Graduação', pad, y + 16);
+      ctx.fillText(selectedCourseName || (typeof getAppBrandName === 'function' ? getAppBrandName() : 'Study Vault'), pad, y + 16);
       y += 30;
 
       ctx.fillStyle = '#e8f1ff';
@@ -3191,7 +3191,9 @@ function renderQuizStep() {
       ctx.fill();
       ctx.fillStyle = '#003a70';
       ctx.font = '700 18px system-ui, sans-serif';
-      ctx.fillText(`Resultado Final: ${acertos} / ${questoes.length} (${pct}%) • Tempo: ${totalTimeStr}`, pad + 18, y + 28);
+      const rfLbl = window.portalI18n ? window.portalI18n.t('Resultado Final') : 'Resultado Final';
+      const tmLbl = window.portalI18n ? window.portalI18n.t('Tempo:') : 'Tempo:';
+      ctx.fillText(`${rfLbl}: ${acertos} / ${questoes.length} (${pct}%) • ${tmLbl} ${totalTimeStr}`, pad + 18, y + 28);
       y += 62;
 
       for (const b of blocks) {
@@ -3407,7 +3409,7 @@ function renderQuizStep() {
           y += 32;
           ctx.fillStyle = '#555555';
           ctx.font = '15px system-ui, sans-serif';
-          ctx.fillText('Neuropsicopedagogia • Pós-Graduação', pad, y + 14);
+          ctx.fillText(selectedCourseName || (typeof getAppBrandName === 'function' ? getAppBrandName() : 'Study Vault'), pad, y + 14);
           y += 28;
 
           ctx.fillStyle = '#e8f1ff';
@@ -3416,7 +3418,9 @@ function renderQuizStep() {
           ctx.fill();
           ctx.fillStyle = '#003a70';
           ctx.font = '700 17px system-ui, sans-serif';
-          ctx.fillText(`Resultado Final: ${acertos} / ${questoes.length} (${pct}%) • Tempo: ${totalTimeStr}`, pad + 16, y + 26);
+          const rfLblP = window.portalI18n ? window.portalI18n.t('Resultado Final') : 'Resultado Final';
+          const tmLblP = window.portalI18n ? window.portalI18n.t('Tempo:') : 'Tempo:';
+          ctx.fillText(`${rfLblP}: ${acertos} / ${questoes.length} (${pct}%) • ${tmLblP} ${totalTimeStr}`, pad + 16, y + 26);
           y += 58;
         }
 
@@ -4707,7 +4711,7 @@ async function init() {
   _restoringHash = true;
   applyTheme();
   const statsEl = document.getElementById('overall-stats');
-  if (statsEl) statsEl.textContent = 'Carregando catálogo...';
+  if (statsEl) statsEl.textContent = window.portalI18n ? window.portalI18n.t('Carregando catálogo...') : 'Carregando catálogo...';
   try {
     const demoQs = state.theme.forceDemoMode ? '?demo=1' : '';
     const resCursos = await fetch(`/api/cursos${demoQs}`, { cache: 'no-store' }).catch(() => null);
