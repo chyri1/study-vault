@@ -165,6 +165,12 @@
     'QUIZ': 'EXAM',
     'Abrir Quiz / PDF': 'Open Exam / PDF',
     'Carregando disciplinas...': 'Loading disciplines...',
+    'Carregando catálogo...': 'Loading catalog...',
+    'Visualizar PDF': 'View PDF',
+    'Abrir PDF da Avaliação': 'Open Exam PDF',
+    '📄 Salvar Gabarito ▾': '📄 Save Answer Key ▾',
+    '📄 Salvar Gabarito ▴': '📄 Save Answer Key ▴',
+    '↻ Refazer Avaliação': '↻ Retake Exam',
     '← Anterior': '← Previous',
     'Próxima →': 'Next →',
     'Finalizar': 'Finish',
@@ -350,9 +356,15 @@
     'Coloque um arquivo Certificado.pdf na pasta do curso e ele aparecerá aqui.': 'Coloca un archivo Certificado.pdf o Diploma.pdf en la carpeta del curso y aparecerá aquí.',
     'Certificados e diplomas ficam ocultos no Modo Demonstração.': 'Los certificados y diplomas están ocultos en el Modo Demostración.',
     'Avaliação da Disciplina': 'Examen de la Materia',
-    'QUIZ': 'EXAMEN',
+    'QUIZ': 'EXAM',
     'Abrir Quiz / PDF': 'Abrir Examen / PDF',
     'Carregando disciplinas...': 'Cargando materias...',
+    'Carregando catálogo...': 'Cargando catálogo...',
+    'Visualizar PDF': 'Ver PDF',
+    'Abrir PDF da Avaliação': 'Abrir PDF del Examen',
+    '📄 Salvar Gabarito ▾': '📄 Guardar Respuestas ▾',
+    '📄 Salvar Gabarito ▴': '📄 Guardar Respuestas ▴',
+    '↻ Refazer Avaliação': '↻ Rehacer Examen',
     '← Anterior': '← Anterior',
     'Próxima →': 'Siguiente →',
     'Finalizar': 'Finalizar',
@@ -519,6 +531,7 @@
       || /^Avaliação\s*—\s*.+$/.test(s)
       || /^Abrir Quiz\s*\/\s*PDF\s*\(.+\)$/i.test(s)
       || /^Questão\s+\d+\s+de\s+\d+$/i.test(s)
+      || /^(✓|✗|—)\s*(Correta|Incorreta|Não respondida)\s*•\s*Questão\s+\d+/i.test(s)
       || /^\d+\/\d+\s+respondidas\s*\(\d+%\)$/i.test(s)
       || /^(?:⏱\s*)?Tempo total:\s*.+$/i.test(s)
       || /^Velocidade:\s*.+$/i.test(s)
@@ -733,12 +746,14 @@
         {
           time: '11:24',
           pt: '<strong>Multi-idioma (PT / EN / ES) + Changelog inteligente</strong> — tradução completa da interface com inglês como padrão para outros idiomas e verificador automático de itens não traduzidos no Changelog.',
-          en: '<strong>Multi-language (PT / EN / ES) + Smart Changelog</strong> — full UI translation with English as default fallback and automatic untranslated-entry checker in the Changelog.'
+          en: '<strong>Multi-language (PT / EN / ES) + Smart Changelog</strong> — full UI translation with English as default fallback and automatic untranslated-entry checker in the Changelog.',
+          es: '<strong>Multi-idioma (PT / EN / ES) + Changelog inteligente</strong> — traducción completa de la interfaz con inglés como idioma predeterminado y verificador automático de entradas sin traducir en el Changelog.'
         },
         {
           time: '07:04',
           pt: '<strong>Seleção refinada de cursos</strong> — desseleção apenas clicando no ícone ✓ e toast Material You 3 ao clicar no curso já aberto.',
-          en: '<strong>Refined course switcher</strong> — deselect only by clicking the ✓ icon, plus a Material You 3 toast when clicking the already-active course.'
+          en: '<strong>Refined course switcher</strong> — deselect only by clicking the ✓ icon, plus a Material You 3 toast when clicking the already-active course.',
+          es: '<strong>Selector de cursos refinado</strong> — deselección solo al hacer clic en el ícono ✓ y aviso Material You 3 al hacer clic en el curso ya abierto.'
         }
       ]
     },
@@ -748,17 +763,20 @@
         {
           time: '12:01',
           pt: '<strong>Portal Universal (<code>cursos/&lt;Curso&gt;/Arquivos/</code>) + Menu de Cursos à esquerda</strong> — todos os JSONs isolados dentro de <code>Arquivos/</code> em cada curso e menu suspenso Material You 3 no canto superior esquerdo.',
-          en: '<strong>Universal Portal (<code>cursos/&lt;Course&gt;/Arquivos/</code>) + Left Course Menu</strong> — all JSON data isolated inside each course\'s <code>Arquivos/</code> folder with a Material You 3 dropdown on the top-left.'
+          en: '<strong>Universal Portal (<code>cursos/&lt;Course&gt;/Arquivos/</code>) + Left Course Menu</strong> — all JSON data isolated inside each course\'s <code>Arquivos/</code> folder with a Material You 3 dropdown on the top-left.',
+          es: '<strong>Portal Universal (<code>cursos/&lt;Curso&gt;/Arquivos/</code>) + Menú de Cursos a la izquierda</strong> — todos los JSON aislados dentro de <code>Arquivos/</code> en cada curso y menú desplegable Material You 3 en la esquina superior izquierda.'
         },
         {
           time: '11:42',
           pt: '<strong>Modo Demonstração (GitHub) + Hash + README</strong> — modo demonstração automático sem mídias locais, identificação opcional por hash SHA-256 parcial e documentação completa.',
-          en: '<strong>Demo Mode (GitHub) + Hash Matching + README</strong> — automatic Demo Mode without local media, optional partial SHA-256 hash matching, and full documentation.'
+          en: '<strong>Demo Mode (GitHub) + Hash Matching + README</strong> — automatic Demo Mode without local media, optional partial SHA-256 hash matching, and full documentation.',
+          es: '<strong>Modo Demostración (GitHub) + Hash + README</strong> — modo demostración automático sin medios locales, emparejamiento opcional por hash SHA-256 parcial y documentación completa.'
         },
         {
           time: '11:03',
           pt: '<strong>Tela de Changelog nas Configurações</strong> — linha do tempo completa com datas e horários reais de toda a evolução do portal.',
-          en: '<strong>Changelog tab in Settings</strong> — complete timeline with real dates and timestamps of the portal\'s evolution.'
+          en: '<strong>Changelog tab in Settings</strong> — complete timeline with real dates and timestamps of the portal\'s evolution.',
+          es: '<strong>Pestaña de Novedades en Configuración</strong> — línea de tiempo completa con fechas y horarios reales de toda la evolución del portal.'
         }
       ]
     },
@@ -768,27 +786,32 @@
         {
           time: '20:21',
           pt: '<strong>Compactação inteligente &amp; Degradê sutil</strong> — transcrição (2 linhas) e Resumo IA (1º parágrafo) recolhem ao rolar; degradê com relances da cor do tema.',
-          en: '<strong>Smart compact mode &amp; Subtle gradient</strong> — transcript (2 lines) and AI Summary (1st paragraph) collapse on scroll; ambient accent gradient.'
+          en: '<strong>Smart compact mode &amp; Subtle gradient</strong> — transcript (2 lines) and AI Summary (1st paragraph) collapse on scroll; ambient accent gradient.',
+          es: '<strong>Modo compacto inteligente y Degradado sutil</strong> — transcripción (2 líneas) y Resumen IA (1.er párrafo) se contraen al desplazar; degradado ambiental con el color del tema.'
         },
         {
           time: '20:10',
           pt: '<strong>Carregamento ~100x mais rápido no celular</strong> — transcrições sob demanda por aula e busca global direto na memória do servidor (47 MB → &lt; 0,6 MB).',
-          en: '<strong>~100x faster mobile loading</strong> — on-demand per-lesson transcripts and server-side global search (47 MB → &lt; 0.6 MB).'
+          en: '<strong>~100x faster mobile loading</strong> — on-demand per-lesson transcripts and server-side global search (47 MB → &lt; 0.6 MB).',
+          es: '<strong>Carga ~100x más rápida en móvil</strong> — transcripciones bajo demanda por clase y búsqueda global en memoria del servidor (47 MB → &lt; 0,6 MB).'
         },
         {
           time: '20:02',
           pt: '<strong>Gestos YouTube + Animações + Favicon dinâmico</strong> — duplo clique nas laterais (±10s) e no meio (tela cheia), clique na minutagem oculta controles e ícone da aba seguindo a cor do tema.',
-          en: '<strong>YouTube gestures + Animations + Dynamic favicon</strong> — double-tap sides (±10s) and center (fullscreen), tap time to hide controls, and theme-colored tab icon.'
+          en: '<strong>YouTube gestures + Animations + Dynamic favicon</strong> — double-tap sides (±10s) and center (fullscreen), tap time to hide controls, and theme-colored tab icon.',
+          es: '<strong>Gestos estilo YouTube + Animaciones + Favicon dinámico</strong> — doble toque en los laterales (±10s) y centro (pantalla completa), toque en el tiempo oculta controles e ícono de pestaña del color del tema.'
         },
         {
           time: '18:23',
           pt: '<strong>559 Resumos de IA (✨)</strong> — resumos estruturados com pontos-chave e tags para todas as 334 videoaulas, 44 podcasts e 181 PDFs.',
-          en: '<strong>559 AI Summaries (✨)</strong> — structured summaries with key takeaways and tags for all 334 videos, 44 podcasts, and 181 PDFs.'
+          en: '<strong>559 AI Summaries (✨)</strong> — structured summaries with key takeaways and tags for all 334 videos, 44 podcasts, and 181 PDFs.',
+          es: '<strong>559 Resúmenes de IA (✨)</strong> — resúmenes estructurados con puntos clave y etiquetas para las 334 videoclases, 44 podcasts y 181 PDFs.'
         },
         {
           time: '15:37',
           pt: '<strong>100% do curso legendado</strong> — conclusão da transcrição Whisper palavra por palavra de todas as 14 disciplinas (378 aulas e podcasts).',
-          en: '<strong>100% of the course captioned</strong> — completed word-level Whisper transcription for all 14 subjects (378 lessons &amp; podcasts).'
+          en: '<strong>100% of the course captioned</strong> — completed word-level Whisper transcription for all 14 subjects (378 lessons &amp; podcasts).',
+          es: '<strong>100% del curso subtitulado</strong> — transcripción Whisper palabra por palabra completada para las 14 materias (378 clases y podcasts).'
         }
       ]
     },
@@ -798,17 +821,20 @@
         {
           time: '23:20',
           pt: '<strong>Player Liquid Glass M3 + Mini-Player flutuante</strong> — novo player translúcido para vídeos, player customizado para podcasts e mini-player no canto inferior direito.',
-          en: '<strong>Liquid Glass M3 Player + Floating Mini-Player</strong> — translucent video controls, custom podcast player, and YouTube-style bottom-right mini-player.'
+          en: '<strong>Liquid Glass M3 Player + Floating Mini-Player</strong> — translucent video controls, custom podcast player, and YouTube-style bottom-right mini-player.',
+          es: '<strong>Reproductor Liquid Glass M3 + Mini-Reproductor flotante</strong> — controles translúcidos para videos, reproductor personalizado para podcasts y mini-reproductor flotante.'
         },
         {
           time: '21:56',
           pt: '<strong>Pesquisa Inteligente Global</strong> — expansão horizontal na primeira letra buscando em matérias, professores, aulas, provas e transcrições.',
-          en: '<strong>Smart Global Search</strong> — horizontal expansion on first character searching across subjects, teachers, lessons, exams, and transcripts.'
+          en: '<strong>Smart Global Search</strong> — horizontal expansion on first character searching across subjects, teachers, lessons, exams, and transcripts.',
+          es: '<strong>Búsqueda Inteligente Global</strong> — expansión horizontal en la primera letra buscando en materias, profesores, clases, exámenes y transcripciones.'
         },
         {
           time: '15:06',
           pt: '<strong>Legendas CC nos vídeos &amp; Podcasts sincronizados</strong> — botão CC no player, destaque palavra por palavra e sincronismo via Whisper.',
-          en: '<strong>Video CC Captions &amp; Synced Podcasts</strong> — CC toggle, word-by-word karaoke highlight, and Whisper alignment.'
+          en: '<strong>Video CC Captions &amp; Synced Podcasts</strong> — CC toggle, word-by-word karaoke highlight, and Whisper alignment.',
+          es: '<strong>Subtítulos CC en videos y Podcasts sincronizados</strong> — botón CC, resaltado palabra por palabra y sincronización vía Whisper.'
         }
       ]
     },
@@ -818,12 +844,14 @@
         {
           time: '23:31',
           pt: '<strong>Prévia integrada de PDFs e Gabaritos</strong> — visualizador unificado e exportação de gabaritos em PDF (A4), PNG e HTML com cronômetro.',
-          en: '<strong>Built-in PDF &amp; Answer Key Preview</strong> — unified viewer and exam answer-key export to PDF (A4), PNG, and HTML with timer.'
+          en: '<strong>Built-in PDF &amp; Answer Key Preview</strong> — unified viewer and exam answer-key export to PDF (A4), PNG, and HTML with timer.',
+          es: '<strong>Vista previa integrada de PDFs y Solucionarios</strong> — visor unificado y exportación de resultados en PDF (A4), PNG y HTML con temporizador.'
         },
         {
           time: '19:39',
           pt: '<strong>Experiência Mobile Liquid Glass + Color Picker M3</strong> — barra inferior flutuante, seletor HSL/HEX próprio, gesto de pinça e tema AMOLED.',
-          en: '<strong>Mobile Liquid Glass UX + M3 Color Picker</strong> — floating pill bottom nav, custom HSL/HEX picker, pinch-to-zoom, and AMOLED theme.'
+          en: '<strong>Mobile Liquid Glass UX + M3 Color Picker</strong> — floating pill bottom nav, custom HSL/HEX picker, pinch-to-zoom, and AMOLED theme.',
+          es: '<strong>Experiencia Móvil Liquid Glass + Selector de Color M3</strong> — barra inferior flotante, selector HSL/HEX propio, gesto de pinza y tema AMOLED.'
         }
       ]
     },
@@ -833,7 +861,8 @@
         {
           time: '00:20',
           pt: '<strong>Início do Projeto</strong> — extração completa das 14 disciplinas, servidor local Node.js (<code>server.js</code>) e primeira versão do Portal Offline.',
-          en: '<strong>Project Kickoff</strong> — full extraction of all 14 subjects, local Node.js server (<code>server.js</code>), and v1 of the Offline Portal.'
+          en: '<strong>Project Kickoff</strong> — full extraction of all 14 subjects, local Node.js server (<code>server.js</code>), and v1 of the Offline Portal.',
+          es: '<strong>Inicio del Proyecto</strong> — extracción completa de las 14 materias, servidor local Node.js (<code>server.js</code>) y primera versión del Portal Offline.'
         }
       ]
     }

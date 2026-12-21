@@ -4029,7 +4029,7 @@ function updateDiplomaView() {
       const msgKey = isDemo
         ? 'Certificados e diplomas ficam ocultos no Modo Demonstração.'
         : 'Coloque um arquivo Certificado.pdf na pasta do curso e ele aparecerá aqui.';
-      certEmpty.textContent = window.portalI18n ? window.portalI18n.t(msgKey) : msgKey;
+      certEmpty.textContent = msgKey;
       certEmpty.classList.remove('hidden');
     }
   }
@@ -4706,6 +4706,8 @@ async function init() {
   const initialHash = location.hash || '';
   _restoringHash = true;
   applyTheme();
+  const statsEl = document.getElementById('overall-stats');
+  if (statsEl) statsEl.textContent = 'Carregando catálogo...';
   try {
     const demoQs = state.theme.forceDemoMode ? '?demo=1' : '';
     const resCursos = await fetch(`/api/cursos${demoQs}`, { cache: 'no-store' }).catch(() => null);
