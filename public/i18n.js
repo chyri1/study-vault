@@ -544,6 +544,11 @@
       if (currentLang === 'en') return `Transcript • ${mTransBadge[1]}`;
       if (currentLang === 'es') return `Transcripción • ${mTransBadge[1]}`;
     }
+    const mAlreadyIn = key.match(/^Você já está em\s+"(.+)"$/i);
+    if (mAlreadyIn) {
+      if (currentLang === 'en') return `You are already in "${mAlreadyIn[1]}"`;
+      if (currentLang === 'es') return `Ya estás en "${mAlreadyIn[1]}"`;
+    }
     return ptStr;
   }
 
@@ -564,7 +569,8 @@
       || /^.+?\s*•\s*Modo Demonstração \(sem áudio local\)$/.test(s)
       || /^(Todos|Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)\s*\(\d+\)$/i.test(s)
       || /^\d+\.\s*(Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)$/i.test(s)
-      || /^Transcrição\s*•\s*.+$/i.test(s);
+      || /^Transcrição\s*•\s*.+$/i.test(s)
+      || /^Você já está em\s+".+"$/i.test(s);
   }
 
   function translateNode(root) {
