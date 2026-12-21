@@ -3087,26 +3087,28 @@ function renderQuizStep() {
 
     const buildGabaritoHtml = (orientation = 'portrait') => {
       const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const tExp = s => (window.portalI18n ? window.portalI18n.t(s) : s);
+      const htmlLang = window.portalI18n?.getLang?.() === 'en' ? 'en' : (window.portalI18n?.getLang?.() === 'es' ? 'es' : 'pt-BR');
       const itemsHtml = questoes.map((q, i) => {
         const userAns = answers[i];
         const isUnanswered = userAns === undefined;
         const ok = !isUnanswered && userAns === q.correta;
         const badgeCls = isUnanswered ? 'unanswered' : (ok ? 'ok' : 'err');
-        const badgeTxt = isUnanswered ? '— Não respondida' : (ok ? '✓ Correta' : '✗ Incorreta');
+        const badgeTxt = tExp(isUnanswered ? '— Não respondida' : (ok ? '✓ Correta' : '✗ Incorreta'));
         return `
           <div class="item">
-            <div class="badge ${badgeCls}">${badgeTxt} • Questão ${i + 1} (${fmtTime(quizState.qTimes[i] || 0)})</div>
+            <div class="badge ${badgeCls}">${badgeTxt} • ${tExp('Questão')} ${i + 1} (${fmtTime(quizState.qTimes[i] || 0)})</div>
             <div class="q">${esc(q.enunciado)}</div>
             <div class="meta">
-              <strong>Gabarito:</strong> ${String.fromCharCode(65 + q.correta)}) ${esc(q.opcoes[q.correta])}
-              ${!ok && !isUnanswered ? `<br><strong>Sua resposta:</strong> ${String.fromCharCode(65 + userAns)}) ${esc(q.opcoes[userAns])}` : ''}
-              ${q.comentario ? `<br><strong>Comentário:</strong> ${esc(q.comentario)}` : ''}
+              <strong>${tExp('Gabarito:')}</strong> ${String.fromCharCode(65 + q.correta)}) ${esc(q.opcoes[q.correta])}
+              ${!ok && !isUnanswered ? `<br><strong>${tExp('Sua resposta:')}</strong> ${String.fromCharCode(65 + userAns)}) ${esc(q.opcoes[userAns])}` : ''}
+              ${q.comentario ? `<br><strong>${tExp('Comentário:')}</strong> ${esc(q.comentario)}` : ''}
             </div>
           </div>
         `;
       }).join('');
 
-      return `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><title>Gabarito — ${esc(currentDiscipline?.titulo)}</title>
+      return `<!DOCTYPE html><html lang="${htmlLang}"><head><meta charset="UTF-8"><title>${tExp('Gabarito')} — ${esc(currentDiscipline?.titulo)}</title>
         <style>
           @page { size: ${orientation}; margin: 14mm; }
           body { font-family: system-ui, -apple-system, sans-serif; color: #1a1c1e; margin: 0; padding: 18px; line-height: 1.45; background: #fff; }
@@ -3155,12 +3157,13 @@ function renderQuizStep() {
         const isUnanswered = userAns === undefined;
         const ok = !isUnanswered && userAns === q.correta;
         const qLines = wrapLines(q.enunciado, '600 18px system-ui, sans-serif', innerW - 36);
-        const gLines = wrapLines(`Gabarito: ${String.fromCharCode(65 + q.correta)}) ${q.opcoes[q.correta]}`, '16px system-ui, sans-serif', innerW - 36);
+        const tExp = s => (window.portalI18n ? window.portalI18n.t(s) : s);
+        const gLines = wrapLines(`${tExp('Gabarito:')} ${String.fromCharCode(65 + q.correta)}) ${q.opcoes[q.correta]}`, '16px system-ui, sans-serif', innerW - 36);
         const uLines = (!ok && !isUnanswered)
-          ? wrapLines(`Sua resposta: ${String.fromCharCode(65 + userAns)}) ${q.opcoes[userAns]}`, '16px system-ui, sans-serif', innerW - 36)
+          ? wrapLines(`${tExp('Sua resposta:')} ${String.fromCharCode(65 + userAns)}) ${q.opcoes[userAns]}`, '16px system-ui, sans-serif', innerW - 36)
           : [];
         const cLines = q.comentario
-          ? wrapLines(`Comentário: ${q.comentario}`, '15px system-ui, sans-serif', innerW - 36)
+          ? wrapLines(`${tExp('Comentário:')} ${q.comentario}`, '15px system-ui, sans-serif', innerW - 36)
           : [];
         const h = 44 + qLines.length * 24 + 8 + (gLines.length + uLines.length + cLines.length) * 22 + 20;
         return { i, ok, isUnanswered, qLines, gLines, uLines, cLines, h };
@@ -3178,7 +3181,7 @@ function renderQuizStep() {
       let y = pad;
       ctx.fillStyle = '#1a1c1e';
       ctx.font = '700 24px system-ui, sans-serif';
-      ctx.fillText(`Gabarito — ${currentDiscipline?.titulo || ''}`, pad, y + 22);
+      ctx.fillText(`${window.portalI18n ? window.portalI18n.t('Gabarito') : 'Gabarito'} — ${currentDiscipline?.titulo || ''}`, pad, y + 22);
       y += 34;
       ctx.fillStyle = '#555555';
       ctx.font = '16px system-ui, sans-serif';
@@ -3203,8 +3206,9 @@ function renderQuizStep() {
         ctx.roundRect(pad, y, innerW, b.h, 14);
         ctx.stroke();
 
-        const bLabel = b.isUnanswered ? '— Não respondida' : (b.ok ? '✓ Correta' : '✗ Incorreta');
-        const badgeText = `${bLabel} • Questão ${b.i + 1} (${fmtTime(quizState.qTimes[b.i] || 0)})`;
+        const tExp = s => (window.portalI18n ? window.portalI18n.t(s) : s);
+        const bLabel = tExp(b.isUnanswered ? '— Não respondida' : (b.ok ? '✓ Correta' : '✗ Incorreta'));
+        const badgeText = `${bLabel} • ${tExp('Questão')} ${b.i + 1} (${fmtTime(quizState.qTimes[b.i] || 0)})`;
         ctx.font = '700 13px system-ui, sans-serif';
         const badgeW = Math.ceil(ctx.measureText(badgeText).width) + 24;
         ctx.fillStyle = b.isUnanswered ? '#d97706' : (b.ok ? '#2e7d32' : '#c62828');
@@ -3364,12 +3368,13 @@ function renderQuizStep() {
         const isUnanswered = userAns === undefined;
         const ok = !isUnanswered && userAns === q.correta;
         const qLines = wrapLines(q.enunciado, '600 17px system-ui, sans-serif', innerW - 36);
-        const gLines = wrapLines(`Gabarito: ${String.fromCharCode(65 + q.correta)}) ${q.opcoes[q.correta]}`, '15px system-ui, sans-serif', innerW - 36);
+        const tExp = s => (window.portalI18n ? window.portalI18n.t(s) : s);
+        const gLines = wrapLines(`${tExp('Gabarito:')} ${String.fromCharCode(65 + q.correta)}) ${q.opcoes[q.correta]}`, '15px system-ui, sans-serif', innerW - 36);
         const uLines = (!ok && !isUnanswered)
-          ? wrapLines(`Sua resposta: ${String.fromCharCode(65 + userAns)}) ${q.opcoes[userAns]}`, '15px system-ui, sans-serif', innerW - 36)
+          ? wrapLines(`${tExp('Sua resposta:')} ${String.fromCharCode(65 + userAns)}) ${q.opcoes[userAns]}`, '15px system-ui, sans-serif', innerW - 36)
           : [];
         const cLines = q.comentario
-          ? wrapLines(`Comentário: ${q.comentario}`, '14px system-ui, sans-serif', innerW - 36)
+          ? wrapLines(`${tExp('Comentário:')} ${q.comentario}`, '14px system-ui, sans-serif', innerW - 36)
           : [];
         const h = 44 + qLines.length * 22 + 8 + (gLines.length + uLines.length + cLines.length) * 20 + 18;
         return { i, ok, isUnanswered, qLines, gLines, uLines, cLines, h };
@@ -3405,7 +3410,7 @@ function renderQuizStep() {
         if (pIdx === 0) {
           ctx.fillStyle = '#1a1c1e';
           ctx.font = '700 22px system-ui, sans-serif';
-          ctx.fillText(`Gabarito — ${currentDiscipline?.titulo || ''}`, pad, y + 20);
+          ctx.fillText(`${window.portalI18n ? window.portalI18n.t('Gabarito') : 'Gabarito'} — ${currentDiscipline?.titulo || ''}`, pad, y + 20);
           y += 32;
           ctx.fillStyle = '#555555';
           ctx.font = '15px system-ui, sans-serif';
@@ -3431,8 +3436,9 @@ function renderQuizStep() {
           ctx.roundRect(pad, y, innerW, b.h, 14);
           ctx.stroke();
 
-          const bLabel = b.isUnanswered ? '— Não respondida' : (b.ok ? '✓ Correta' : '✗ Incorreta');
-          const badgeText = `${bLabel} • Questão ${b.i + 1} (${fmtTime(quizState.qTimes[b.i] || 0)})`;
+          const tExp = s => (window.portalI18n ? window.portalI18n.t(s) : s);
+          const bLabel = tExp(b.isUnanswered ? '— Não respondida' : (b.ok ? '✓ Correta' : '✗ Incorreta'));
+          const badgeText = `${bLabel} • ${tExp('Questão')} ${b.i + 1} (${fmtTime(quizState.qTimes[b.i] || 0)})`;
           ctx.font = '700 13px system-ui, sans-serif';
           const badgeW = Math.ceil(ctx.measureText(badgeText).width) + 24;
 
@@ -3461,7 +3467,8 @@ function renderQuizStep() {
 
         ctx.fillStyle = '#888888';
         ctx.font = '12px system-ui, sans-serif';
-        ctx.fillText(`Página ${pIdx + 1} de ${pages.length}`, width - pad - 85, height - 16);
+        const tExpP = s => (window.portalI18n ? window.portalI18n.t(s) : s);
+        ctx.fillText(`${tExpP('Página')} ${pIdx + 1} ${tExpP('de')} ${pages.length}`, width - pad - 85, height - 16);
 
         return canvas;
       });

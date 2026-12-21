@@ -172,6 +172,12 @@
     '📄 Salvar Gabarito ▴': '📄 Save Answer Key ▴',
     '↻ Refazer Avaliação': '↻ Retake Exam',
     'Gabarito': 'Answer Key',
+    '✓ Correta': '✓ Correct',
+    '✗ Incorreta': '✗ Incorrect',
+    '— Não respondida': '— Unanswered',
+    'Questão': 'Question',
+    'Página': 'Page',
+    'de': 'of',
     'Tempo:': 'Time:',
     'Tempo total:': 'Total time:',
     'Prévia PNG (Vertical)': 'PNG Preview (Portrait)',
@@ -379,6 +385,12 @@
     '📄 Salvar Gabarito ▴': '📄 Guardar Respuestas ▴',
     '↻ Refazer Avaliação': '↻ Rehacer Examen',
     'Gabarito': 'Solucionario',
+    '✓ Correta': '✓ Correcta',
+    '✗ Incorreta': '✗ Incorrecta',
+    '— Não respondida': '— Sin responder',
+    'Questão': 'Pregunta',
+    'Página': 'Página',
+    'de': 'de',
     'Tempo:': 'Tiempo:',
     'Tempo total:': 'Tiempo total:',
     'Prévia PNG (Vertical)': 'Vista previa PNG (Vertical)',
@@ -549,6 +561,11 @@
       if (currentLang === 'en') return `You are already in "${mAlreadyIn[1]}"`;
       if (currentLang === 'es') return `Ya estás en "${mAlreadyIn[1]}"`;
     }
+    const mDlPdf = key.match(/^⬇\s*Baixar PDF\s*\((\d+)\s*pág\.\)$/i);
+    if (mDlPdf) {
+      if (currentLang === 'en') return `⬇ Download PDF (${mDlPdf[1]} pg.)`;
+      if (currentLang === 'es') return `⬇ Descargar PDF (${mDlPdf[1]} pág.)`;
+    }
     return ptStr;
   }
 
@@ -570,7 +587,8 @@
       || /^(Todos|Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)\s*\(\d+\)$/i.test(s)
       || /^\d+\.\s*(Matérias|Professores|Aulas e Podcasts|Provas|Transcrições)$/i.test(s)
       || /^Transcrição\s*•\s*.+$/i.test(s)
-      || /^Você já está em\s+".+"$/i.test(s);
+      || /^Você já está em\s+".+"$/i.test(s)
+      || /^⬇\s*Baixar PDF\s*\(\d+\s*pág\.\)$/i.test(s);
   }
 
   function translateNode(root) {
@@ -628,6 +646,12 @@
     {
       date: '20/12/2026',
       items: [
+        {
+          time: '21:20',
+          pt: '<strong>Tradução 100% nas exportações de Prova (HTML/PDF/PNG), Changelog ES completo &amp; Link da versão</strong> — título da janela HTML, gabaritos gerados em PNG/PDF, botão <em>Baixar PDF</em>, toast de curso ativo, 16 novidades antigas em espanhol e link <code>v. 1.0.1</code> no rodapé.',
+          en: '<strong>100% Translated Exam Exports (HTML/PDF/PNG), full ES Changelog &amp; Version link</strong> — HTML tab title, generated PNG/PDF answer keys, <em>Download PDF</em> button, active-course toast, all 16 legacy Spanish changelog entries, and <code>v. 1.0.1</code> GitHub footer link.',
+          es: '<strong>Exportaciones de Examen 100% traducidas (HTML/PDF/PNG), Changelog ES completo y enlace de versión</strong> — título de pestaña HTML, solucionarios PNG/PDF, botón <em>Descargar PDF</em>, aviso de curso activo, 16 entradas antiguas en español y enlace <code>v. 1.0.1</code> en el pie.'
+        },
         {
           time: '18:00',
           pt: '<strong>Polimento final de i18n (Busca, Provas e carregamento inicial)</strong> — badges <em>Aula/Professor</em> e <em>Nenhum resultado encontrado</em> traduzidos, terminologia <em>Exam/Examen</em> padronizada e removido o flash inicial de <em>Carregando disciplinas...</em>.',
